@@ -4061,29 +4061,23 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tampoco eres un santo"
+      "both": "Tú también sacaste los pies del plato"
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Tú también sacaste los pies del plato"
+      "both": "Cachos con cachos se pagan"
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Cachos con cachos se pagan"
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
       "both": "Y tú calladito, ¿no?"
      }
     },
     {
-     "letter": "E",
+     "letter": "D",
      "text": {
       "both": "El santo tampoco eras tú"
      }
@@ -4211,19 +4205,19 @@
     {
      "letter": "A",
      "text": {
-      "both": "Búho del tilt"
+      "both": "Gárgola del tilteo"
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Tiltero de madrugada"
+      "both": "Tilteador de madrugada"
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Sereno del tilt"
+      "both": "Serenazgo del tilteo"
      }
     }
    ]
@@ -4287,6 +4281,18 @@
      "text": {
       "both": "Ministro del Turbo"
      }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Adicto al Turbo"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Turbo o no juego"
+     }
     }
    ]
   },
@@ -4347,7 +4353,7 @@
     {
      "letter": "C",
      "text": {
-      "both": "Feeder con carnet"
+      "both": "Feeder con DNI"
      }
     }
    ]
@@ -4496,12 +4502,6 @@
     {
      "letter": "B",
      "text": {
-      "both": "Granjero en piloto automático"
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
       "both": "Jungla y silencio"
      }
     }
@@ -4521,19 +4521,19 @@
     {
      "letter": "A",
      "text": {
-      "both": "Turista de héroes"
+      "both": "Catador de héroes"
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Mochilero de picks"
+      "both": "Randomea por la vida"
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Un héroe en cada puerto"
+      "both": "No repite ni a palos"
      }
     }
    ]
@@ -9316,7 +9316,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Hecho por fans, sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota."
+      "both": "Un proyecto de mejora.me. Sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota."
      }
     }
    ]
@@ -9563,7 +9563,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tu año de Dota con tus amigos, en un reel para compartir."
+      "both": "Mira cuánto sufriste este año (y con quién). Sale un reel para el grupo."
      }
     }
    ]
@@ -9639,7 +9639,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Hecho por fans, sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
+      "both": "Un proyecto de mejora.me. Sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
      }
     }
    ]
@@ -11501,7 +11501,31 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tu año de Dota con tus amigos, en un reel para compartir."
+      "both": "Mira cuánto sufriste este año (y con quién). Sale un reel para el grupo."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Entra con Steam y saca los trapitos de tu año en Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "¿Quién carreó y quién estorbó? Tu reel te lo dice."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Horas, feeds y cachos de dúo: todo en un reel."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Tu 2026 en Dota, resumido y sin piedad."
      }
     }
    ]
@@ -11558,7 +11582,19 @@
     {
      "letter": "A",
      "text": {
-      "both": "Hecho por fans, sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
+      "both": "Un proyecto de mejora.me. Sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Lo hace mejora.me, no Valve: no hay afiliación. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Hecho en mejora.me. No estamos afiliados a Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
      }
     }
    ]
@@ -11577,7 +11613,31 @@
     {
      "letter": "A",
      "text": {
-      "both": "Dota Recap 2026 · Tu año de Dota con tus amigos"
+      "both": "Dota Recap 2026 · Tu año en Dota, sin filtro"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Dota Recap 2026 · Las pruebas contra tu dúo"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Dota Recap 2026 · ¿Quién feedeó más, tú o tu pata?"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Dota Recap 2026 · Un año de tilteo en un reel"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Dota Recap 2026 · Los trapitos de tu dúo"
      }
     }
    ]
@@ -11596,7 +11656,31 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tu año de Dota con tus amigos, en un reel para compartir."
+      "both": "Tus partidas, tus muertes y tu dúo en un reel. Mándalo al grupo y que arda."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "El reel que tu dúo no quiere que veas: partidas, muertes y cachos."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Horas, feeds y tilteos de tu año, en un reel listo para el grupo."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Entra con Steam y mira quién carreó y quién solo estorbó."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Tu 2026 en Dota en un reel: ríete, llora y compártelo."
      }
     }
    ]
@@ -11754,7 +11838,7 @@
    ]
   },
   {
-   "id": "text.index:Your year of Dota with your friends, as ",
+   "id": "text.index:See how much you suffered this year, and",
    "slide": "ui_html",
    "slideTypes": [],
    "field": "text",
@@ -11767,7 +11851,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Your year of Dota with your friends, as a shareable reel."
+      "both": "See how much you suffered this year, and with whom. One reel for the group chat."
      }
     }
    ]
@@ -11887,7 +11971,7 @@
    ]
   },
   {
-   "id": "text.index:Fan-made, not affiliated with Valve. Dot",
+   "id": "text.index:A mejora.me project. Not affiliated with",
    "slide": "ui_html",
    "slideTypes": [],
    "field": "text",
@@ -11900,7 +11984,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Fan-made, not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota and the Steam Web API."
+      "both": "A mejora.me project. Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota and the Steam Web API."
      }
     }
    ]
@@ -12039,7 +12123,7 @@
    ]
   },
   {
-   "id": "text.index:Fan-made, not affiliated with Valve. Dot",
+   "id": "text.index:A mejora.me project. Not affiliated with",
    "slide": "ui_html",
    "slideTypes": [],
    "field": "text",
@@ -12052,7 +12136,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Fan-made, not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota."
+      "both": "A mejora.me project. Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota."
      }
     }
    ]
@@ -12115,7 +12199,7 @@
    ]
   },
   {
-   "id": "text.index:Your year of Dota with your friends, as ",
+   "id": "text.index:See how much you suffered this year, and",
    "slide": "ui_html",
    "slideTypes": [],
    "field": "text",
@@ -12128,7 +12212,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Your year of Dota with your friends, as a shareable reel. dota.recap.here"
+      "both": "See how much you suffered this year, and with whom. One reel for the group chat. dota.recap.here"
      }
     }
    ]

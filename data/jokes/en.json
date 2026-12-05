@@ -4051,29 +4051,23 @@
     {
      "letter": "A",
      "text": {
-      "both": "You're no saint either"
+      "both": "You queued around too"
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "You queued around too"
+      "both": "Cheaters all round"
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Cheaters all round"
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
       "both": "And you kept quiet, huh?"
      }
     },
     {
-     "letter": "E",
+     "letter": "D",
      "text": {
       "both": "The saint wasn't you either"
      }
@@ -4201,7 +4195,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Night-owl tilter"
+      "both": "Tilt gargoyle"
      }
     },
     {
@@ -4213,7 +4207,7 @@
     {
      "letter": "C",
      "text": {
-      "both": "Moonlight tilter"
+      "both": "Tilt night patrol"
      }
     }
    ]
@@ -4276,6 +4270,18 @@
      "letter": "C",
      "text": {
       "both": "Minister of Turbo"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Turbo addict"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Turbo or nothing"
      }
     }
    ]
@@ -4486,12 +4492,6 @@
     {
      "letter": "B",
      "text": {
-      "both": "Autopilot farmer"
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
       "both": "Jungle and silence"
      }
     }
@@ -4511,19 +4511,19 @@
     {
      "letter": "A",
      "text": {
-      "both": "Hero tourist"
+      "both": "Hero sampler"
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Pick backpacker"
+      "both": "Random for life"
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "A hero in every port"
+      "both": "Never picks twice"
      }
     }
    ]
@@ -9269,7 +9269,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Fan-made, not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota."
+      "both": "A mejora.me project. Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota."
      }
     }
    ]
@@ -9516,7 +9516,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Your year of Dota with your friends, as a shareable reel."
+      "both": "See how much you suffered this year, and with whom. One reel for the group chat."
      }
     }
    ]
@@ -9592,7 +9592,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Fan-made, not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota and the Steam Web API."
+      "both": "A mejora.me project. Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota and the Steam Web API."
      }
     }
    ]
@@ -11264,7 +11264,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Your year of Dota with your friends, as a shareable reel."
+      "both": "See how much you suffered this year, and with whom. One reel for the group chat."
      }
     }
    ]
@@ -11321,7 +11321,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Fan-made, not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota and the Steam Web API."
+      "both": "A mejora.me project. Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota and the Steam Web API."
      }
     }
    ]
@@ -11340,7 +11340,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Dota Recap 2026 · Your year of Dota with your friends"
+      "both": "Dota Recap 2026 · Your Dota year, unfiltered"
      }
     }
    ]
@@ -11359,7 +11359,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Your year of Dota with your friends, as a shareable reel."
+      "both": "Your games, your deaths and your duo in one reel. Drop it in the group chat."
      }
     }
    ]
