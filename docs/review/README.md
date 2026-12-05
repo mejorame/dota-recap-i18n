@@ -1,4 +1,4 @@
-# Revisión de chistes / Joke review
+# Revisión de textos / Text review
 
 App estática para que hablantes nativos revisen los chistes de su idioma con clics.
 Static app so native speakers can review the jokes of their language with clicks only.
@@ -7,7 +7,7 @@ Static app so native speakers can review the jokes of their language with clicks
 
 Abre la app (`docs/review/index.html`), elige tu idioma, y por cada variante pulsa **👍 va**, **descartar** o **arreglar**
 (una caja para tu propuesta). Lo que no marcas se queda igual. Al terminar: **Enviar revisión** abre un issue de GitHub ya
-llenado (formulario [`revision-chistes.yml`](../../.github/ISSUE_TEMPLATE/revision-chistes.yml), etiqueta `joke-review`).
+llenado (formulario [`revision-chistes.yml`](../../.github/ISSUE_TEMPLATE/revision-chistes.yml), etiquetas `joke-review` y `text-review`).
 Si el texto es muy largo para una URL, se copia al portapapeles y lo pegas en el campo «JSON». También hay **Descargar JSON**.
 Los chistes se **adaptan** a tu cultura, no se traducen (reglas de tono en el [README](../../README.md#reglas-de-tono--tone-rules)).
 

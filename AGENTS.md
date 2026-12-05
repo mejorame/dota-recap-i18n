@@ -8,7 +8,7 @@ Guía para agentes de IA (y personas) que mantienen este repo público de textos
 - Los chistes se **adaptan** a cada cultura, no se traducen. Tono en el [README](README.md#reglas-de-tono--tone-rules).
 - Nada se publica sin que una persona lo apruebe.
 
-## Revisiones de chistes (`joke-review`)
+## Revisiones de textos (`joke-review`, `text-review`)
 
 Los issues con la etiqueta `joke-review` los genera la [app de revisión](docs/review/) con un JSON compacto
 (`ok` / `drop` / `fix`). Cómo procesarlos, qué hace el agente y el **prompt exacto** a usar están en

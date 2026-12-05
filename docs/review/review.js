@@ -1,4 +1,4 @@
-// Joke review app: static, no build. Data: data/jokes/<lang>.json (see scripts/export-from-app.mjs).
+// Text review app: static, no build. Data: data/jokes/<lang>.json (see scripts/export-from-app.mjs).
 // State lives in localStorage; "Enviar revisión" opens a prefilled GitHub issue (form: revision-chistes.yml).
 (() => {
   "use strict";
@@ -8,7 +8,7 @@
 
   const T = {
     es: {
-      title: "Revisión de chistes",
+      title: "Revisión de textos",
       intro: `<p><b>Revisa los chistes de Dota Recap en tu idioma.</b> Solo clics: por cada variante elige <b>👍 va</b>, <b>descartar</b> o <b>arreglar</b> (escribes tu propuesta).</p>
         <p>Los chistes se <b>adaptan a tu cultura</b>, no se traducen. Informal, adultos de 24 a 35, sin insultos ni política ni estereotipos.
         Lo que no marques se queda como está. <b>DÚO</b> = "ustedes", <b>SOLO</b> = "tú". Los <mark>resaltados</mark> son datos que pone la app (valores de ejemplo). Lo marcado con 🔒 no se traduce.</p>
@@ -30,7 +30,7 @@
       slides: { intro: "Portada", private: "Historial privado", zero: "Cero partidas juntos", "zero-outro": "Cierre sin partidas", games: "Partidas juntos", time: "Tiempo juntos", infidelity: "Test de infidelidad", youToo: "Tampoco eres un santo", words: "Palabra del año", compare: "O dicho de otra forma", partner: "Pareja por noche", career: "Carrera universitaria", gym: "Gym", wl: "Marcador (victorias)", modes: "Modos de juego", lowprio: "Cárcel (low priority)", mmr: "MMR en ranked", streaks: "Rachas", late_night_tilt: "Tilt de madrugada", combo: "Combo de héroes", goto: "Héroe favorito", heroes: "Héroes", deaths: "Muertes juntas", schedule: "Cuándo jugaron", break: "Donde todo se fue al carajo", gap: "La gran pausa", longest: "Partida más larga", faced: "Cuando se enfrentaron", rank: "Camino de rango", account_age: "Edad de cuenta", lifetime_hours: "Horas de toda la vida", stuck_veteran: "Veterano estancado", satire_gta: "Sátira: GTA VI", satire_ai_bkb: "Sátira: IA", satire_climate: "Sátira: huella de carbono", satire_therapy: "Sátira: terapia", outro: "Cierre «GG WP»", ui_closing: "Tarjeta final", ui_archetypes: "Arquetipos", ui_stamps: "Sellos", ui_loading: "Intro y carga", ui_labels: "Títulos y etiquetas de slides", ui_engine: "Textos sueltos del reel", ui_units: "Unidades y palabras", ui_landing: "Landing", ui_interface: "Interfaz", ui_faq: "Preguntas frecuentes", ui_notices: "Avisos, feedback y nube", ui_donations: "Gracias y donaciones", ui_privacy: "Privacidad" },
     },
     en: {
-      title: "Joke review",
+      title: "Text review",
       intro: `<p><b>Review the Dota Recap jokes in your language.</b> Clicks only: for each variant pick <b>👍 keep</b>, <b>discard</b> or <b>fix</b> (you write your proposal).</p>
         <p>Jokes are <b>adapted to your culture</b>, not translated. Informal, adults aged 24-35, no slurs, politics or national stereotypes.
         Anything you don't mark stays as it is. <b>DUO</b> = "you all", <b>SOLO</b> = "you". <mark>Highlighted</mark> parts are filled in by the app (example values). 🔒 parts are never translated.</p>
@@ -190,7 +190,7 @@
   }
   const msg = (s) => { $("msg").textContent = s; };
   const issueUrl = (fields) => {
-    const p = new URLSearchParams({ template: "revision-chistes.yml", title: `[${lang}] Revisión de chistes`, labels: "joke-review", language: lang, ...fields });
+    const p = new URLSearchParams({ template: "revision-chistes.yml", title: `[${lang}] Revisión de textos`, labels: "joke-review,text-review", language: lang, ...fields });
     return `https://github.com/${REPO}/issues/new?${p}`;
   };
 

@@ -1,6 +1,6 @@
 # Dota Recap: textos, traducciones y feedback
 
-> **What:** repo público de textos, traducciones y feedback de Dota Recap, con una app estática para revisar chistes por idioma ([`docs/review/`](docs/review/)).
+> **What:** repo público de textos, traducciones y feedback de Dota Recap, con una app estática de revisión de textos por idioma ([`docs/review/`](docs/review/)).
 > **Next:** probar la app con 1-2 revisores nativos (en y ru), activar GitHub Pages (main / root) y correr el prompt de [`docs/review/README.md`](docs/review/README.md) sobre su primer issue `joke-review`.
 
 **Español** | [English](#english)
@@ -20,7 +20,7 @@ El código de la app es privado. **Este repo es público** y sirve para que cual
 lo que no es código:
 
 - **Textos y traducciones**: los textos de la web y del reel ([`texts/`](texts/)).
-- **Chistes**: revísalos con clics en la [app de revisión](docs/review/) (en tu idioma), o propón ideas nuevas y cambios, para tu país ([`docs/slides.md`](docs/slides.md) explica cuándo sale cada slide).
+- **Chistes y textos**: revísalos con clics en la [revisión de textos](docs/review/) (en tu idioma), o propón ideas nuevas y cambios, para tu país ([`docs/slides.md`](docs/slides.md) explica cuándo sale cada slide).
 - **Música**: las 23 canciones ([`docs/musica.md`](docs/musica.md)) y las probabilidades por país ([`docs/ODDS.md`](docs/ODDS.md)).
 - **Problemas de la web**.
 
@@ -45,7 +45,7 @@ contra `main`. Un PR por idioma o tema. Lee [`texts/README.md`](texts/README.md)
 ## Dónde viven los textos
 
 La fuente de cada texto son los paquetes de idioma de la app; aquí se exportan a `data/jokes/<idioma>.json` (lo que ves en la
-[app de revisión](docs/review/)). Cada elemento de `data` tiene un campo `slide`:
+[revisión de textos](docs/review/)). Cada elemento de `data` tiene un campo `slide`:
 
 | Texto | `slide` en `data/jokes/<idioma>.json` |
 |---|---|
@@ -116,7 +116,7 @@ Site: <https://dota.recap.here>
 ### What is this repo for?
 
 The app's code is private. **This repo is public** so anyone can help with everything that is not code:
-texts and translations ([`texts/`](texts/)), joke ideas ([`docs/slides.md`](docs/slides.md)),
+texts and translations ([`texts/`](texts/)), the [Text review](docs/review/) app, joke ideas ([`docs/slides.md`](docs/slides.md)),
 music feedback ([`docs/musica.md`](docs/musica.md), [`docs/ODDS.md`](docs/ODDS.md)) and website problems.
 
 ### How to give feedback (no Git needed)
