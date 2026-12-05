@@ -1,0 +1,54 @@
+name: "Música"
+description: "Una canción suena rara, se corta, no encaja con tu país o quieres sugerir otra."
+title: "[Música] "
+labels: ["musica"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cuéntanos qué pasó con la música del reel. Las canciones y sus probabilidades están en [`docs/musica.md`](https://github.com/mejorame/dota-recap-i18n/blob/main/docs/musica.md) y [`docs/ODDS.md`](https://github.com/mejorame/dota-recap-i18n/blob/main/docs/ODDS.md).
+        **No pongas datos personales** (ni tu nombre real ni tu Steam ID).
+  - type: input
+    id: song
+    attributes:
+      label: ID de la canción
+      description: "Se llena solo si llegaste desde el botón de la web."
+      placeholder: salsa-dura-b
+  - type: input
+    id: second
+    attributes:
+      label: Segundo del reel
+      description: "En qué segundo pasó (se llena solo desde la web)."
+      placeholder: "42"
+  - type: input
+    id: pool
+    attributes:
+      label: País / pool
+      description: "El país con que se eligió la canción (se llena solo desde la web), por ejemplo `PE`, `CL`, `*`."
+      placeholder: PE
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Tipo de problema
+      options:
+        - Suena raro / corte
+        - Volumen
+        - No encaja con mi país
+        - Sugerencia de canción o género
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Detalles
+      description: "¿Qué escuchaste? ¿Dónde estás (país)? ¿Qué canción o género esperabas?"
+    validations:
+      required: true
+  - type: textarea
+    id: licence
+    attributes:
+      label: Licencia de la canción sugerida
+      description: |
+        **Obligatorio si sugieres una canción.** Solo podemos usar música **CC0, CC BY o dominio público**. Pon la licencia y el link a la fuente (OpenGameArt, Free Music Archive, Musopen, Wikimedia Commons...).
+        **Las canciones famosas o comerciales no se pueden usar**, aunque sean unos segundos. Si no sugieres canción, escribe "No aplica".
+      placeholder: "CC BY 4.0 - https://opengameart.org/..."

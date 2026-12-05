@@ -1,0 +1,140 @@
+{
+ "lib-blackmoor-colossus": {
+  "title": "Blackmoor Colossus",
+  "genre": "global",
+  "credit": "\"Blackmoor Colossus\" - Matthew Pablo - OpenGameArt - CC BY 3.0, edited",
+  "durationSec": 80.0
+ },
+ "lib-epic-boss-battle": {
+  "title": "Epic Boss Battle",
+  "genre": "global",
+  "credit": "\"Epic Boss Battle\" - Juhani Junkala - OpenGameArt - CC0, edited",
+  "durationSec": 80.0
+ },
+ "lib-fantasy-choir-2": {
+  "title": "Fantasy Choir 2",
+  "genre": "global",
+  "credit": "\"Fantasy Choir 2\" - Cesar da Rocha - OpenGameArt - CC0, edited",
+  "durationSec": 80.0
+ },
+ "dark-choir-b": {
+  "title": "Dark Choir B",
+  "genre": "global",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "lib-mountain-king-end-a": {
+  "title": "In the Hall of the Mountain King",
+  "genre": "global",
+  "credit": "\"In the Hall of the Mountain King\" (Grieg) - Musopen Symphony - Public Domain",
+  "durationSec": 80.0
+ },
+ "lib-mozart-lacrimosa-restored-a": {
+  "title": "Mozart - Lacrimosa",
+  "genre": "global",
+  "credit": "\"Lacrimosa\" (Mozart) - Krips, Vienna Hofmusikkapelle - Public Domain",
+  "durationSec": 80.0
+ },
+ "lib-mozart-dies-irae": {
+  "title": "Mozart - Dies Irae",
+  "genre": "global",
+  "credit": "\"Dies Irae\" (Mozart) - Krips, Vienna Hofmusikkapelle - Public Domain",
+  "durationSec": 80.0
+ },
+ "salsa-dura-b": {
+  "title": "Salsa dura B",
+  "genre": "salsa",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "compare-lyria3pro-salsa": {
+  "title": "Salsa dura (Lyria 3 Pro)",
+  "genre": "salsa",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "salsa-orquestal": {
+  "title": "Salsa orquestal",
+  "genre": "salsa",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "pro-merengue-a": {
+  "title": "Merengue A",
+  "genre": "merengue",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "cumbia-peruana-b": {
+  "title": "Cumbia peruana B",
+  "genre": "cumbia-peruana",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "cumbia-villera-b": {
+  "title": "Cumbia villera B",
+  "genre": "cumbia-villera",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "cl-reggaeton-a": {
+  "title": "Reggaeton chileno A",
+  "genre": "reggaeton-cl",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "reggaeton-g": {
+  "title": "Reggaeton G",
+  "genre": "reggaeton-cl",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "mx-c": {
+  "title": "Mexico C",
+  "genre": "mexico",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "brasil-pro-pagode-c": {
+  "title": "Pagode C",
+  "genre": "brasil",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "v2-hardbass-a": {
+  "title": "Hardbass A",
+  "genre": "hardbass",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "v2-guofeng-b": {
+  "title": "Guofeng B",
+  "genre": "guofeng",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "v2-budots-b": {
+  "title": "Budots B",
+  "genre": "budots",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "v2-funkot-b": {
+  "title": "Funkot B",
+  "genre": "funkot",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "v2-molam-a": {
+  "title": "Molam A",
+  "genre": "molam",
+  "credit": null,
+  "durationSec": 80.0
+ },
+ "v2-vinahouse-c": {
+  "title": "Vinahouse C",
+  "genre": "vinahouse",
+  "credit": null,
+  "durationSec": 80.0
+ }
+}

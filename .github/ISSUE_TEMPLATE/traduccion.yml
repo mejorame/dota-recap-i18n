@@ -1,0 +1,53 @@
+name: "Traducción / texto raro"
+description: "Un texto está mal traducido, suena raro, no se entiende o no es de tu país."
+title: "[Texto] "
+labels: ["traduccion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar. No necesitas saber Git: llena el formulario y listo.
+        Los textos son **de código abierto (CC BY 4.0)**, así que lo que escribas aquí se publica con esa licencia y con tu usuario de GitHub.
+        **No pongas datos personales** (ni tu nombre real ni tu Steam ID).
+  - type: dropdown
+    id: language
+    attributes:
+      label: Idioma / Language
+      description: "¿En qué idioma está el texto que quieres corregir (o la traducción que propones)?"
+      options:
+        - es-PE
+        - es-CL
+        - es-AR
+        - es-MX
+        - es-419
+        - en
+        - pt-BR
+        - ru
+        - zh-CN
+        - other
+    validations:
+      required: true
+  - type: input
+    id: text_id
+    attributes:
+      label: ID del texto
+      description: "Se llena solo si llegaste desde el botón de la web. Si no, déjalo vacío o copia la clave de `texts/` (por ejemplo `joke.wl.wl_60.sub`)."
+      placeholder: joke.wl.wl_60.sub
+  - type: textarea
+    id: current_text
+    attributes:
+      label: Texto actual
+      description: "Lo que dice hoy. Se llena solo si llegaste desde la web."
+      render: text
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Tu sugerencia
+      description: "¿Cómo lo dirías tú? Adapta el chiste a tu país, no lo traduzcas literal."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: ¿Por qué? / Contexto
+      description: "Por ejemplo \"en mi país nadie dice así\", \"no se entiende el chiste\", \"suena a robot\"."

@@ -1,0 +1,29 @@
+name: "Problema en la web"
+description: "Algo no carga, se ve mal, se traba o no hace lo que debería."
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Este repositorio es público.** Todo lo que escribas aquí lo puede leer cualquiera.
+        No pongas tu Steam ID, tu correo ni tu nombre real. El link de un recap puede contener apodos, por eso es opcional.
+  - type: textarea
+    id: what
+    attributes:
+      label: ¿Qué pasó?
+      description: "Qué esperabas y qué pasó en cambio. Si puedes, los pasos para repetirlo."
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Dispositivo y navegador
+      description: "Por ejemplo \"iPhone 14, Safari\" o \"PC, Chrome 130\"."
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link del recap (opcional, es público)
+      description: "Solo si ayuda a ver el problema. Los links compartidos pueden contener apodos: bórralos o no lo pongas."

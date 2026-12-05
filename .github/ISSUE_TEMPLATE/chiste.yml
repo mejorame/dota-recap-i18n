@@ -1,0 +1,46 @@
+name: "Idea de chiste o slide"
+description: "Tienes un chiste, un dato o una situación de Dota que debería estar en el recap."
+title: "[Chiste] "
+labels: ["chiste"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mira primero [`docs/slides.md`](https://github.com/mejorame/dota-recap-i18n/blob/main/docs/slides.md) para ver cuándo sale cada slide, y las reglas de tono del README (informal, adultos de 24 a 35, nada de insultos, política ni estereotipos de países; la jerga de Dota es bienvenida).
+        Lo que envíes se publica con licencia CC BY 4.0. **No pongas datos personales.**
+  - type: dropdown
+    id: language
+    attributes:
+      label: Idioma / Language
+      options:
+        - es-PE
+        - es-CL
+        - es-AR
+        - es-MX
+        - es-419
+        - en
+        - pt-BR
+        - ru
+        - zh-CN
+        - other
+    validations:
+      required: true
+  - type: input
+    id: trigger
+    attributes:
+      label: ¿Qué estadística o situación lo dispara?
+      description: "Por ejemplo \"más de 60 % de partidas en turbo\", \"perdieron 5 seguidas de madrugada\", \"jugaron en Navidad\"."
+    validations:
+      required: true
+  - type: textarea
+    id: joke
+    attributes:
+      label: La idea del chiste
+      description: "El texto como lo dirías tú. Para dúo (\"ustedes\") y para solo (\"tú\") si se puede."
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Ejemplos
+      description: "Otras versiones, números de ejemplo o referencias que lo hagan más claro."

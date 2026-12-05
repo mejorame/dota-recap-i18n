@@ -1,0 +1,363 @@
+{
+ "_doc": "Copy of the private app's lab/music-sync/distribution.json. Music distribution per country (owner rules, 2026-12-04). A recap picks a pool by weight, then a genre (equal share inside the pool), then a song (equal share inside the genre). Countries are ISO 3166-1 alpha-2. Songs = ids from the review site (keep verdicts).",
+ "genres": {
+  "global": [
+   "lib-blackmoor-colossus",
+   "lib-epic-boss-battle",
+   "lib-fantasy-choir-2",
+   "dark-choir-b",
+   "lib-mountain-king-end-a",
+   "lib-mozart-lacrimosa-restored-a",
+   "lib-mozart-dies-irae"
+  ],
+  "salsa": [
+   "salsa-dura-b",
+   "compare-lyria3pro-salsa",
+   "salsa-orquestal"
+  ],
+  "merengue": [
+   "pro-merengue-a"
+  ],
+  "cumbia-peruana": [
+   "cumbia-peruana-b"
+  ],
+  "cumbia-villera": [
+   "cumbia-villera-b"
+  ],
+  "reggaeton-cl": [
+   "cl-reggaeton-a",
+   "reggaeton-g"
+  ],
+  "mexico": [
+   "mx-c"
+  ],
+  "brasil": [
+   "brasil-pro-pagode-c"
+  ],
+  "hardbass": [
+   "v2-hardbass-a"
+  ],
+  "guofeng": [
+   "v2-guofeng-b"
+  ],
+  "budots": [
+   "v2-budots-b"
+  ],
+  "funkot": [
+   "v2-funkot-b"
+  ],
+  "molam": [
+   "v2-molam-a"
+  ],
+  "vinahouse": [
+   "v2-vinahouse-c"
+  ]
+ },
+ "rules": [
+  {
+   "name": "Perú y Bolivia",
+   "countries": [
+    "PE",
+    "BO"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "cumbia-peruana",
+      "merengue",
+      "salsa"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Argentina, Uruguay y Paraguay",
+   "countries": [
+    "AR",
+    "UY",
+    "PY"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "cumbia-villera"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Chile",
+   "countries": [
+    "CL"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "reggaeton-cl"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "México",
+   "countries": [
+    "MX"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "mexico",
+      "merengue",
+      "salsa"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Resto de Latinoamérica hispana (norte de Perú, Centroamérica, Caribe)",
+   "countries": [
+    "EC",
+    "CO",
+    "VE",
+    "PA",
+    "CR",
+    "NI",
+    "HN",
+    "SV",
+    "GT",
+    "BZ",
+    "CU",
+    "DO",
+    "PR"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "merengue",
+      "salsa"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Norteamérica + Europa",
+   "countries": [
+    "US",
+    "CA",
+    "EU"
+   ],
+   "pools": [
+    {
+     "weight": 95,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 5,
+     "genres": [
+      "salsa"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Brasil",
+   "countries": [
+    "BR"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "brasil"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rusia y CIS (sin Ucrania)",
+   "countries": [
+    "RU",
+    "BY",
+    "KZ"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "hardbass"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "China",
+   "countries": [
+    "CN"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "guofeng"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Filipinas",
+   "countries": [
+    "PH"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "budots"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Indonesia",
+   "countries": [
+    "ID"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "funkot"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tailandia",
+   "countries": [
+    "TH"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "molam"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vietnam",
+   "countries": [
+    "VN"
+   ],
+   "pools": [
+    {
+     "weight": 75,
+     "genres": [
+      "global"
+     ]
+    },
+    {
+     "weight": 25,
+     "genres": [
+      "vinahouse"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Resto del mundo",
+   "countries": [
+    "*"
+   ],
+   "pools": [
+    {
+     "weight": 100,
+     "genres": [
+      "global"
+     ]
+    }
+   ]
+  }
+ ],
+ "_eu": "\"EU\" = every European country (incl. AT, NO, DE, ES...). An empty genre (mexico) is skipped and its share goes to the other genres of the pool.",
+ "songWeights": {
+  "_doc": "Fixed % of a song inside its genre; the remaining % is split equally among the other songs of that genre.",
+  "global": {
+   "lib-mozart-dies-irae": 5
+  }
+ }
+}
