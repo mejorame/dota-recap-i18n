@@ -2,7 +2,8 @@
 // Exports the jokes of one or more languages into data/jokes/<lang>.json for the review app (docs/review/).
 // Usage: node scripts/export-from-app.mjs /path/to/dota-recap [es-PE en ru ...]
 // Reads ONLY app/public/jokes/<lang>/{jokes,tokens,outro}.js (joke texts + metadata) and, read-only,
-// the slide names/types from app/public/scene/patterns.js. Writes only: slide, slot id, mode, slide type,
+// the slide names/types from app/public/scene/patterns.js. The other user-visible texts (closing card,
+// archetypes, stamps, UI) come from the app's lab/i18n/visible-strings.mjs. Writes only: slide, slot id, mode, slide type,
 // the condition in plain words, variants (text + placeholders with example values). Nothing else is copied.
 import { writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -95,7 +96,14 @@ const COUNTS = {
 const KIND = (k) =>
   /heroes/.test(k) ? "heroes" : /flights/.test(k) ? "flights" : /movies/.test(k) ? "movies" : /^days/.test(k) ? "days" : /hours/.test(k) ? "hours"
   : /people/.test(k) ? "people" : /wins/.test(k) ? "wins" : /shared_count|toxic_count/.test(k) ? "times" : /lotr/.test(k) ? "lotr" : /late_games_pl/.test(k) ? "lategames" : /games|break_(avg|mine|theirs)/.test(k) ? "games" : null;
+// example values of the placeholders only the fixed copy uses
+const COPY_EXAMPLES = {
+  "es-PE": { against_pl: "12 partidas", combo_title: "Lion + Juggernaut", compare_unit: "maratones completas de Breaking Bad", fed_who: "Causa", flights_word: "4 vuelos", games_word: "partidas", hero_name: "Pudge", medal_start: "Arconte 3", medal_end: "Leyenda 1", outro_phrase: "El MMR no se sube solo.", ranked_share_pct: "64", top_hero: "Pudge", verdict: "Fiel hasta el final" },
+  en: { against_pl: "12 games", combo_title: "Lion + Juggernaut", compare_unit: "full Breaking Bad marathons", fed_who: "Sam", flights_word: "4 flights", games_word: "games", hero_name: "Pudge", medal_start: "Archon 3", medal_end: "Legend 1", outro_phrase: "MMR won't climb by itself.", ranked_share_pct: "64", top_hero: "Pudge", verdict: "Loyal to the end" },
+  ru: { against_pl: "12 матчей", combo_title: "Lion + Juggernaut", compare_unit: "марафонов всего Breaking Bad", fed_who: "Миша", flights_word: "4 перелёта", games_word: "матчей", hero_name: "Pudge", medal_start: "Архонт 3", medal_end: "Легенда 1", outro_phrase: "ММР сам себя не поднимет.", ranked_share_pct: "64", top_hero: "Pudge", verdict: "Верность до конца" },
+};
 function exampleOf(k, lang, tokens) {
+  if (COPY_EXAMPLES[lang]?.[k] != null) return COPY_EXAMPLES[lang][k];
   if (typeof tokens[k] === "string") return tokens[k];
   if (NAMES[lang]?.[k] != null) return NAMES[lang][k];
   const kind = KIND(k);
@@ -112,6 +120,11 @@ const patternsOf = (j) => PATTERNS.filter((p) => Object.entries(p.jokes ?? {}).s
 const letter = (i) => String.fromCharCode(65 + i);
 const modeOf = (modes) => (modes.length === 2 ? "both" : modes[0]);
 const VARIANTS_KEY = (j) => j.variants ?? [j.text];
+
+const strings = await import(pathToFileURL(join(src, "lab/i18n/visible-strings.mjs")).href);
+const everything = await strings.collect();
+const SECTION_IDS = ["closing", "archetypes", "stamps", "loading", "labels", "engine", "units", "player", "home", "faq", "notices", "donations", "share", "html", "privacy"];
+const sectionOf = (group) => `ui_${SECTION_IDS[strings.REVIEW_GROUPS.indexOf(group)]}`;
 
 for (const lang of langs) {
   const pack = (await imp(`jokes/${lang}/index.js`)).default;
@@ -147,6 +160,15 @@ for (const lang of langs) {
     variants: [{ letter: "A", text: { both: phrase } }],
   }));
   for (const s of outro) for (const m of s.matchAll(/\{(\w+)\}/g)) used.add(m[1]);
+  const ui = lang === "es-PE" ? "es" : lang;
+  for (const x of strings.reviewable(everything, ui)) {
+    slots.push({
+      id: `text.${x.id}`, slide: sectionOf(x.group), slideTypes: [], field: "text", mode: "both",
+      condition: { es: x.file, en: x.file },
+      variants: x.variants.map((s, i) => ({ letter: letter(i), text: { both: s } })),
+    });
+  }
+  for (const x of everything) if (x.lang === ui && !x.legacy && !x.kind) for (const s of x.variants) for (const m of s.matchAll(/(?<!\$)\{(\w+)\}/g)) used.add(m[1]);
   const placeholders = Object.fromEntries([...used].sort().map((k) => [k, exampleOf(k, lang, tokens)]));
   const file = { lang, exportedFrom: "app/public/jokes", slots: slots.length, placeholders, data: slots };
   writeFileSync(new URL(`${lang}.json`, out), JSON.stringify(file, null, 1) + "\n");

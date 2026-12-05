@@ -1,7 +1,7 @@
 {
  "lang": "ru",
  "exportedFrom": "app/public/jokes",
- "slots": 114,
+ "slots": 523,
  "placeholders": {
   "F": "Миша",
   "M": "Саша",
@@ -9,23 +9,31 @@
   "TOXIC": "нуб",
   "X": "Игорь",
   "Y": "Олег",
+  "against_pl": "12 матчей",
   "brag_who": "Саша",
   "break_mine_pl": "40 матчей",
   "break_month": "июнь",
   "break_theirs_pl": "40 матчей",
   "break_together": "3",
+  "career_hours_pl": "60 часов",
   "charity": "благотворительный фонд",
   "climb_who": "Миша",
   "combo_games_pl": "40 матчей",
+  "combo_title": "Lion + Juggernaut",
   "combo_wins_pl": "48 побед",
+  "compare_unit": "марафонов всего Breaking Bad",
   "days_pl": "17 суток",
+  "fed_who": "Миша",
   "first_match_year": "2012",
   "flights_pl": "4 перелёта",
+  "flights_word": "4 перелёта",
+  "games_word": "матчей",
   "gap_from": "3 апреля",
   "gap_to": "19 июня",
   "grey_hours_pl": "60 часов",
   "gym_sessions": "212",
   "hero_games_pl": "40 матчей",
+  "hero_name": "Pudge",
   "hero_wins_pl": "48 побед",
   "hours_fmt": "412",
   "late_games_pl": "38 матчей начались",
@@ -37,32 +45,41 @@
   "lp_l": "9",
   "lp_stints": "3",
   "lp_w": "4",
+  "medal_end": "Легенда 1",
   "medal_name": "Архонт 3",
+  "medal_start": "Архонт 3",
   "mmr_signed": "-180",
   "mmr_tail": " и набрали 12 MMR",
   "movies_pl": "206 фильмов",
   "my_x_games_pl": "40 матчей",
+  "outro_phrase": "ММР сам себя не поднимет.",
   "pair_games": "40",
   "peak_hour": "2 ночи",
+  "peak_month": "март",
   "peak_tilt_hour": "3 ночи",
   "pension": "ипотека",
   "people_pl": "14 человек",
   "ranked_pct": "93",
+  "ranked_share_pct": "64",
   "share_pct": "34",
   "shared_count_pl": "85 раз",
   "stuck_name": "Саша",
   "stuck_years": "9",
   "tilt_n": "4",
   "together_games_pl": "40 матчей",
+  "top_hero": "Pudge",
   "total_hours": "5,200",
   "total_minutes": "24,720",
   "toxic_count_pl": "85 раз",
   "turbo_pct": "82",
   "unique_heroes_pl": "9 разных героев",
+  "verdict": "Верность до конца",
   "win_streak": "8",
+  "winrate_fmt": "48",
   "work": "планёрка",
   "x_games": "40 матчей",
   "x_games_pl": "40 матчей",
+  "year": "2026",
   "years_playing": "13"
  },
  "data": [
@@ -2350,14 +2367,14 @@
     {
      "letter": "D",
      "text": {
-      "duo": "{grey_hours_pl} серого экрана на двоих: альт-таб, лента, обратно, смерть.",
-      "solo": "{grey_hours_pl} серого экрана: альт-таб, лента, обратно, смерть."
+      "duo": "{grey_hours_pl} в таверне на двоих: альт-таб, лента, обратно, смерть.",
+      "solo": "{grey_hours_pl} в таверне: альт-таб, лента, обратно, смерть."
      }
     },
     {
      "letter": "E",
      "text": {
-      "both": "Выкуп был вариантом. {grey_hours_pl} серого экрана намекают на обратное."
+      "both": "Выкуп был вариантом. {grey_hours_pl} в таверне намекают на обратное."
      }
     }
    ]
@@ -3958,6 +3975,8305 @@
      "letter": "A",
      "text": {
       "both": "Через год — в той же очереди."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.verdict.loyal",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Верность до конца"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Ни одной измены за год"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Настоящая любовь, мой король"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Верное дуо"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.verdict.cheated",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{F} изменяет с {X}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{F} меняет тебя на {X}"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{X} уводит у тебя {F}"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "У {F} есть другое дуо: {X}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.verdict.youToo",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "У тебя тоже рыльце в пуху"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Ты тоже ходил налево"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Измена за измену"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "А ты молчал, да?"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Святым был не ты"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.zero_outro.title",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{outro_phrase}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.outro.kicker",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap {year}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.outro.title",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{M} и {F}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{M}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.outro.go",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ГО?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.outro.summary",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{hours_fmt} ч · {winrate_fmt} % WR · {verdict}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{hours_fmt} ч · {winrate_fmt} % WR · {top_hero}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.night_owl_tilter",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ночной тильтер"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Тильт в три ночи"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Лунный тильтер"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.low_prio_bandit",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Беглец из лоу прио"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Рецидивист лоу прио"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Жилец лоу прио"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.turbo_racer",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Турбо-гонщик"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Турбо без тормозов"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Министр турбо"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.loyal_one_trick",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Верный ван-трик"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "В браке с героем"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Однолюб пика"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.grey_screen_regular",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Абонемент на респаун"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Жилец фонтана"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Фидер со стажем"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.chill_carry",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Керри на чиле"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Керри без стресса"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Фармит и кайфует"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.ranked_menace",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Гроза ранкеда"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Ужас рейтинга"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Ранкед или ничего"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.sixty_min_veteran",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ветеран 60-й минуты"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Дед 60-й минуты"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Профессор лейта"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.selfless_support",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Святой саппорт"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Покупатель вардов"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Покровитель пятёрки"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.afk_farmer",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "АФК-фармер"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Фарм на автопилоте"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Лес и тишина"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.hero_tourist",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Турист по героям"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Бэкпекер пиков"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Герой в каждом порту"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.nine_to_five_grinder",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Гриндер 9 to 5"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Дота по графику"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Отмечается в Доте"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.LOST_STAMP",
+   "slide": "ui_stamps",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ПРОИГРАЛИ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:PERDISTE",
+   "slide": "ui_stamps",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "СЛИВ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.intro.kicker",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap {year}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.intro.title",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{M} & {F}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{M}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.loading",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Загружаем рекап..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.queued",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Готовим твой рекап..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.profile",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ищем твой профиль в Steam и OpenDota..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.my-matches",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Качаем все твои матчи за год..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.friend-matches",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ищем ваши общие катки..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.lifetime",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Листаем всю историю аккаунта..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.peers",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Смотрим, с кем ещё ты страдаешь и что пишешь в чат..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.compute",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Считаем смерти (будет больно)..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.scene",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Пишем шутки..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.store",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Сохраняем рекап..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepScene",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Собираем ролик..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepPlan",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Выбираем трек..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepImages",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Грузим картинки и шрифты..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepMusic",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Готовим музыку..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepFx",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Разжигаем огонь..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepReady",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Готово"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.me-matches",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Качаем твои матчи…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.friend-matches",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Качаем матчи: ${n ?? \"друг\"}…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.profile",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ищем профили…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.history",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Читаем всю историю…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.peers",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Смотрим, с кем ещё ты играешь…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.chat",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Читаем чат…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.shared",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ищем ваши общие катки…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.upload",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Отправляем всё на сборку…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.fallback",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "OpenDota не отвечает из твоей сети: спрашиваем через наш сервер…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.INTRO_SUB.duo",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Год общих страданий"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.INTRO_SUB.solo",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Твой год на войне Древних"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.private.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Внимание"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.private.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{F} играет инкогнито"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{F} прячет историю"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{F} уходит в тень"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.zero.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Игры вместе"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.zero.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ноль игр вместе"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.games.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Сыграно вместе"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Сыграно"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.games.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{games_word}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.time.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Время вместе"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Время в Доте"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Часы на двоих"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Твоё время в очереди"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Это время не вернуть"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.infidelity.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Тест на измену"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Изменометр"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Проверка на верность"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Полиция пати"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.youtoo.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "А ты?"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "А сам-то?"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Внезапный поворот"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.words.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Что вы писали в чат"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Что было в твоём чате"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.words.topTag",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "★ ЧАЩЕ ВСЕГО"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "★ КОРОЛЬ ЧАТА"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "★ СПАМ ГОДА"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.compare.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Или по-другому"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.compare.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{compare_unit}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.partner.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Каждый вечер с {F}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.career.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "На двоих: {career_hours_pl}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Твои {career_hours_pl}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.gym.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "В пересчёте на зал"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.wl.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Табло"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.wl.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{winrate_fmt} % побед"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.wl_big.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Табло"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.wl_big.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "% побед"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.modes.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Как вы играли"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Режимы игры"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.modes.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{ranked_share_pct} % ранкеда"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.modes.labels",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "РАНКЕД"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "ОБЫЧНЫЕ"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "ТУРБО"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "ЛОУ ПРИО"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.modes_turbo_big.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Как вы играли"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Режимы игры"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.modes_turbo_big.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "% игр в турбо"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.lowprio.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Судимости"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.mmr.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ММР в ранкеде вместе"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "ММР в ранкеде"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.mmr.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ММР"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.streaks.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Серии"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.streaks.labelA",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Лучшая серия побед"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.streaks.labelB",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Худшая серия поражений"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Серия боли"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Серия слёз"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.late_night_tilt.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ночные катки"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.late_night_tilt_bars.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ночные катки"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.late_night_tilt_bars.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{peak_month} — пик Доты"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{peak_month} — месяц гринда"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{peak_month} — дотерский пик"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.combo.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ваше фирменное комбо"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Ваша связка"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Комбо для души"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.combo.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{combo_title}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.goto.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Герой {M} в паре с {F}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.goto.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{hero_name}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.heroes.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Твои любимые герои"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.heroes.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{hero_name}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.deaths.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Смерти вместе"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.deaths.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Главный фидер: {fed_who}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Главный по фиду: {fed_who}"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{fed_who}: смертей больше. Без комментариев."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.deaths_solo.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Всего смертей"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.schedule.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Когда вы играли"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Время игры"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.schedule.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{peak_month} — пик Доты"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{peak_month} — ваш пик"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{peak_month} — твой пик"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{peak_month} — месяц гринда"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "{peak_month} — дотерский пик"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.schedule_big.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Когда вы играли"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Время игры"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.break.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Где всё пошло не так"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "День, когда всё остыло"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Тут началась драма"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Кризис отношений"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Что-то сломалось"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.break.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Всё посыпалось: {break_month}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{break_month}: что-то сломалось"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{break_month}: всё остыло"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{break_month}: кризис в пати"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "{break_month}: пошла трещина"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.gap.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Большая пауза"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Великое молчание"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Дружба в отпуске"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.longest.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Самая долгая катка вместе"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.faced.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Когда играли друг против друга"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.faced.sub",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{against_pl} в разных командах."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.rank.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Путь по рангу"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.rank.sub",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "* средний ранг лобби, медаль не указана"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.rank_solo.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Путь {M} по рангу"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.rank_solo.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{medal_start} -> {medal_end}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.account_age.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Аккаунт в Доте"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Твой аккаунт"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.lifetime_hours.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Целая жизнь"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.stuck_veteran.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Годы без повышения"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_gta.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "GTA VI"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_gta.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "год карты"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "вышла Dota 2. И мы всё ещё тут"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "карта, которую не убила даже GTA VI"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_ai_bkb.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Эпоха ИИ"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Будущее уже тут"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Чего ИИ всё ещё не может"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_climate.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Углеродный след"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_climate_flights.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Углеродный след"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_climate_flights.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{flights_word} в {local_flight}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_therapy.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/copy.js",
+    "en": "public/jokes/ru/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Психика"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.win",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ПОБЕДА"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.loss",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ПОРАЖЕНИЕ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.wins.0",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ПОБЕДА"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.wins.1",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ПОБЕДЫ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.wins.2",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ПОБЕД"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.losses.0",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ПОРАЖЕНИЕ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.losses.1",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ПОРАЖЕНИЯ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.losses.2",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ПОРАЖЕНИЙ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.brand",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "dota.recap.here"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.gg",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "GG WP"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.months",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ЯФМАМИИАСОНД"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.music",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Музыка:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:tu dúo",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "напарника"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:${pct}% juntos",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "${pct} % вместе"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:${100 - pct}% sin ${other}",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "${100 - pct} % без ${other}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:${days} de 365 días, sin parar (${pct}% del año)",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Дней из 365 без перерыва: ${days} (${pct} % года)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:USTEDES, POR NOCHE",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ВЫ ДВОЕ, ЗА ВЕЧЕР"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:PAREJA PROMEDIO",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "СРЕДНЯЯ ПАРА"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:min",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "мин"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:${n} de ${s.degree} ciclos de una carrera",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Семестров диплома: ${n} из ${s.degree}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:DE VICTORIAS",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ВИНРЕЙТ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:V",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "W"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:D",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "L"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:VICTORIAS DE CADA UNO",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ПОБЕДЫ КАЖДОГО"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:partidas por mes",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матчи по месяцам"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:desde ${a.name}",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "было: ${a.name}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:tu dúo",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "напарник"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:con",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "с"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:contigo",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "с тобой"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:tan tranqui",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "на чиле"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:picón",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "горит"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.pl:victoria ranked",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "победа в ранкеде / победы в ранкеде / побед в ранкеде"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.pl:derrota",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "поражение / поражения / поражений"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.pl:partida",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матч / матча / матчей"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.pl:partida",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матч / матча / матчей"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:[Todos] ",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/kit.js",
+    "en": "public/engine/kit.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "[Всем] "
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.time.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "час"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.time.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часа"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.time.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часов"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gym.duo.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "тренировка на каждого"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gym.duo.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "тренировки на каждого"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gym.duo.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "тренировок на каждого"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gym.solo.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "тренировка"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gym.solo.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "тренировки"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gym.solo.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "тренировок"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.lowprio.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матч в лоу прио"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.lowprio.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матча в лоу прио"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.lowprio.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матчей в лоу прио"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.late_night_tilt.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "поражение подряд"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.late_night_tilt.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "поражения подряд"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.late_night_tilt.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "поражений подряд"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.deaths_solo.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "смерть"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.deaths_solo.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "смерти"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.deaths_solo.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "смертей"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.schedule_big.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матч в пиковый час"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.schedule_big.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матча в пиковый час"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.schedule_big.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матчей в пиковый час"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gap.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "день без игр вместе"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gap.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "дня без игр вместе"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gap.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "дней без игр вместе"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.longest.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "минута"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.longest.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "минуты"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.longest.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "минут"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.account_age.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "год в Доте"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.account_age.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "года в Доте"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.account_age.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "лет в Доте"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.lifetime_hours.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "час за всё время"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.lifetime_hours.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часа за всё время"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.lifetime_hours.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часов за всё время"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.stuck_veteran.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "год опыта"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.stuck_veteran.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "года опыта"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.stuck_veteran.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "лет опыта"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "час"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часа"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часов"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_climate.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "час на 100 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_climate.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часа на 100 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_climate.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часов на 100 %"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_therapy.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "час страданий"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_therapy.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часа страданий"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_therapy.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часов страданий"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partner.hours.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "час вместе за вечер"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partner.hours.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часа вместе за вечер"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partner.hours.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часов вместе за вечер"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partner.minutes.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "минута вместе за вечер"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partner.minutes.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "минуты вместе за вечер"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partner.minutes.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "минут вместе за вечер"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.min.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "фильм"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.min.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "фильма"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.min.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "фильмов"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.short.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "сезон сериала"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.short.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "сезона сериала"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.short.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "сезонов сериала"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.mid.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "рабочая неделя"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.mid.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "рабочие недели"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.mid.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "рабочих недель"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.sem.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "семестр универа"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.sem.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "семестра универа"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.sem.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "семестров универа"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.tech.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "диплом техникума"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.tech.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "диплома техникума"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.tech.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "дипломов техникума"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.uni.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "высшее образование"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.uni.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "высших образования"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.uni.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "высших образований"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.game.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матч"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.game.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матча"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.game.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матчей"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.win.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "победа"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.win.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "победы"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.win.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "побед"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.person.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "человек"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.person.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "человека"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.person.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "человек"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.hero.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "разный герой"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.hero.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "разных героя"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.hero.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "разных героев"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.flight.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "перелёт"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.flight.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "перелёта"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.flight.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "перелётов"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.hour.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "час"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.hour.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часа"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.hour.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часов"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.day.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "полный день"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.day.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "полных дня"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.day.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "полных дней"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.movie.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "фильм"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.movie.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "фильма"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.movie.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "фильмов"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.marathon.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "марафон"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.marathon.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "марафона"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.marathon.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "марафонов"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.time.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "раз"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.time.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "раза"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.time.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "раз"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.lateGame.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ночной матч"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.lateGame.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ночных матча"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.lateGame.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ночных матчей"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.comparisons.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "марафон всего Breaking Bad / марафона всего Breaking Bad / марафонов всего Breaking Bad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.comparisons.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "перелёт в Токио с пересадками / перелёта в Токио с пересадками / перелётов в Токио с пересадками"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.comparisons.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "раз весь ЧМ-2026 (104 матча) / раза весь ЧМ-2026 (104 матча) / раз весь ЧМ-2026 (104 матча)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.comparisons.3",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "раз весь One Piece / раза весь One Piece / раз весь One Piece"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.comparisons.4",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "матч с овертаймом и пенальти / матча с овертаймом и пенальти / матчей с овертаймом и пенальти"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Herald",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Страж"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Guardian",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Хранитель"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Crusader",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Рыцарь"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Archon",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Герой"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Legend",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Легенда"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Ancient",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Властелин"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Divine",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Божество"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Immortal",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Титан"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.work",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/tokens.js",
+    "en": "public/jokes/ru/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "планёрка"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.pension",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/tokens.js",
+    "en": "public/jokes/ru/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ипотека"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.license",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/tokens.js",
+    "en": "public/jokes/ru/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "права"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.local_flight",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/tokens.js",
+    "en": "public/jokes/ru/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Казань"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.charity",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/tokens.js",
+    "en": "public/jokes/ru/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "благотворительный фонд"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.friend_slang",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/tokens.js",
+    "en": "public/jokes/ru/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "бро"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.format.mmrTail",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": " ради потери 100 ММР"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.start",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Смотреть рекап"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.restart",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Сначала"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.fullscreen",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Во весь экран"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.speed",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Скорость"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.back",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Закрыть"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.share",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Поделиться"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.copied",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ссылка скопирована"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.download",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Скачать видео"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.image",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Поделиться картинкой"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.update",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Обновить рекап"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.recording",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Записываем видео"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.keep",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "не закрывай вкладку"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.saved",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Видео готово"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.tapAgain",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Видео готово — нажми «скачать» ещё раз, чтобы сохранить"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.notFound",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Рекап не найден."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.failed",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Что-то пошло не так: ${e}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.disclaimer",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Фанатский проект, не связан с Valve. Dota 2 — товарный знак Valve Corporation. Данные OpenDota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.report",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Сообщить"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.reportMusic",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Музыка звучит странно"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.reportText",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Этот текст звучит криво"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.reportBug",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Что-то не работает"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.reportNoText",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "На этом слайде нечего репортить"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.updating",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Обновляем рекап..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.noMusic",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Музыка не загрузилась: ролик без звука."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.tooSoon",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Обновить можно будет завтра."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.updateFailed",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не получилось обновить: это прошлая версия."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.timeout",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Слишком долго. Попробуй через пару минут."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.mute",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Выключить звук"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.unmute",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Включить звук"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.lead",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Твой год в Доте с друзьями — в одном ролике, которым можно поделиться."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.signin",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Войти через Steam"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.loginHint",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Мы читаем только твой открытый SteamID. Проверь, что в Dota 2 включена «Общедоступная история матчей»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.search",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Поиск друзей..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.disclaimer",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Фанатский проект, не связан с Valve. Dota 2 — товарный знак Valve Corporation. Данные OpenDota и Steam Web API."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.logout",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Выйти"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.noMatch",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Никого не нашлось."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.privateList",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Твой список друзей в Steam скрыт, поэтому тут те, с кем OpenDota видит у тебя общие игры."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.loadFailed",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не получилось загрузить друзей. Обнови страницу."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.faqTitle",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Частые вопросы"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.you",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ты"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.soloTag",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "соло-рекап"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.showAll",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Показать всех друзей"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.showLess",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Только за этот год"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.nickSet",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Задать ник"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.nickTip",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Изменить имя, которое будет в ролике"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.nickTravels",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ник передаётся в ссылке, мы его не храним."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.langLead",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Твой рекап будет на языке:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.langLogin",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Язык:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.change",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "сменить"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.refreshList",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Обновить список"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.refreshing",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Обновляем..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.refreshed",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Список обновлён"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.refreshSoon",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Список обновлён недавно: попробуй через ${m} мин"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.refreshFailed",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не получилось обновить список"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.suggest",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Что-то звучит криво? Предложи правку"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.ready",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "готов"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.options",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Опции"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.update",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Обновить рекап"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.tooSoon",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Обновить можно будет завтра."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.updateFailed",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не получилось обновить рекап."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.playedAgo",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "играли сегодня / день / дня / дней / неделю / недели / недель / месяц / месяца / месяцев / год / года / лет / играли ${n} ${pluralRu(n, ...forms)} назад"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.q",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Почему моего друга нет в списке?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.a.0",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Сначала мы показываем тех, с кем у тебя были игры в этом году. «Показать всех друзей» внизу покажет остальных."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.a.1",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Если вы точно играли вместе, возможно, данные матчей друга закрыты. Это включается в Dota 2:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.path.0",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Настройки"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.path.1",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Сообщество"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.path.2",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Общедоступная история матчей"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.after",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "После этого OpenDota иногда нужно обновить профиль, а свежие матчи появляются не сразу."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.q",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Почему в рекапе так мало игр?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.a.0",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Если эта настройка выключена (или была выключена часть года), мы видим только часть матчей:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.path.0",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Настройки"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.path.1",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Сообщество"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.path.2",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Общедоступная история матчей"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.after",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Новые матчи тоже появляются в OpenDota не сразу."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.2.q",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Какие данные вы используете?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.2.a",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Только открытые данные OpenDota и Steam Web API. Больше ничего."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.3.q",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Это платно?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.3.a",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Нет, бесплатно."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.warnTitle",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Прежде чем начать"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.warnEstimate",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "~15 мин после одной игры"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.warnCheck",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Проверить снова"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.warnWatch",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Смотреть так"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.warnNote",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ролик соберётся из того, что есть, но будет коротким на факты."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.checking",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Обновляем твои матчи... это может занять минуту."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.checkFailed",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не получилось обновить. Перезагрузи страницу или попробуй позже."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.needLogin",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Войди, чтобы обновить данные."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.checkingDone",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Данных всё ещё мало — похоже, профиль пока закрыт."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.feedback",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Отзыв"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbTitle",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Оставить отзыв"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbKind",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Тип"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbKinds.meme",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Мем"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbKinds.story",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "История"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbKinds.bug",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Баг"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbKinds.other",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Другое"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbMonth",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Месяц слайда (необязательно)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbMonthNone",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Без месяца"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbText",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Что случилось? Что добавить?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbSend",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Отправить"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbCancel",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Отмена"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbThanks",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Спасибо! Читаем всё."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbError",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не отправилось. Попробуй через минуту."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbRequired",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Сначала напиши что-нибудь."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.kofi",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Угостить нас кофе"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudTitle",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Отрендерить в облаке"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudHint",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Этот браузер не умеет экспортировать видео. Можем собрать MP4 на сервере."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudStart",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Отрендерить в облаке"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudQueued",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "В очереди..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudRendering",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Рендер на сервере"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudDone",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Видео готово"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudDownload",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Скачать MP4"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudFailed",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Облачный рендер не удался. Попробуй позже."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudLimit",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Облачные рендеры на сегодня кончились. Заходи завтра."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudOff",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Облачный рендер сейчас недоступен."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.retry",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ещё раз"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.warn.fix",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Как исправить: Dota 2 -> Настройки (шестерёнка) -> Сообщество -> включить «Общедоступную историю матчей». Сыграйте один матч, подождите ~15 минут и нажмите «Проверить снова»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.warn.private",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Данные матчей скрыты: ${n}. Ролик получится коротким на факты."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.warn.sparse",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Игр почти не нашлось: ${n}. Ролик получится коротким на факты."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.months",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "январь, февраль, март, апрель, май, июнь, июль, август, сентябрь, октябрь, ноябрь, декабрь"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.budget",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Сегодня кончился лимит бесплатных рекапов на нашем сервере. Заходи завтра."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.budgetDonate",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "или поддержи нас донатом, и мы соберём его для тебя"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.budgetButton",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Поддержать"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.strings.lead",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Твой год в Доте с друзьями — в одном ролике, которым можно поделиться."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.strings.signin",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Войти через Steam"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.strings.loginHint",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Мы читаем только твой открытый SteamID. Проверь, что в Dota 2 включена «Общедоступная история матчей»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.strings.disclaimer",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Фанатский проект, не связан с Valve. Dota 2 — товарный знак Valve Corporation. Данные OpenDota и Steam Web API."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.siteTitle",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap 2026 · Твой год в Доте с друзьями"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.siteDescription",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Твой год в Доте с друзьями — в одном ролике."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.and",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "и"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.recapOf",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap 2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.watch",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Смотри ролик целиком."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.cardAlt",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "карточка рекапа"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.player",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Игрок"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.cardHeadline",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ТВОЙ ГОД\nВ ДОТЕ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.cardSummary",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "С друзьями, в одном ролике."
      }
     }
    ]

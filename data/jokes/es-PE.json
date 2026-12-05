@@ -1,7 +1,7 @@
 {
  "lang": "es-PE",
  "exportedFrom": "app/public/jokes",
- "slots": 115,
+ "slots": 533,
  "placeholders": {
   "F": "Causa",
   "M": "Ale",
@@ -9,23 +9,31 @@
   "TOXIC": "noob",
   "X": "Fulano",
   "Y": "Mengano",
+  "against_pl": "12 partidas",
   "brag_who": "Ale",
   "break_mine_pl": "40 partidas",
   "break_month": "Junio",
   "break_theirs_pl": "40 partidas",
   "break_together": "3",
+  "career_hours_pl": "60 horas",
   "charity": "la Teletón",
   "climb_who": "Causa",
   "combo_games_pl": "40 partidas",
+  "combo_title": "Lion + Juggernaut",
   "combo_wins_pl": "48 victorias",
+  "compare_unit": "maratones completas de Breaking Bad",
   "days_pl": "17 días completos",
+  "fed_who": "Causa",
   "first_match_year": "2012",
   "flights_pl": "4 vuelos",
+  "flights_word": "4 vuelos",
+  "games_word": "partidas",
   "gap_from": "3 de abril",
   "gap_to": "19 de junio",
   "grey_hours_pl": "60 horas",
   "gym_sessions": "212",
   "hero_games_pl": "40 partidas",
+  "hero_name": "Pudge",
   "hero_wins_pl": "48 victorias",
   "hours_fmt": "412",
   "late_games_count": "38",
@@ -36,32 +44,41 @@
   "lp_l": "9",
   "lp_stints": "3",
   "lp_w": "4",
+  "medal_end": "Leyenda 1",
   "medal_name": "Arconte 3",
+  "medal_start": "Arconte 3",
   "mmr_signed": "-180",
   "mmr_tail": " y subieron 12 MMR",
   "movies_pl": "206 películas",
   "my_x_games_pl": "40 partidas",
+  "outro_phrase": "El MMR no se sube solo.",
   "pair_games": "40",
   "peak_hour": "2 a. m.",
+  "peak_month": "Marzo",
   "peak_tilt_hour": "3 a. m.",
   "pension": "la AFP",
   "people_pl": "14 personas",
   "ranked_pct": "93",
+  "ranked_share_pct": "64",
   "share_pct": "34",
   "shared_count_pl": "85 veces",
   "stuck_name": "Ale",
   "stuck_years": "9",
   "tilt_n": "4",
   "together_games_pl": "40 partidas",
+  "top_hero": "Pudge",
   "total_hours": "5,200",
   "total_minutes": "24,720",
   "toxic_count_pl": "85 veces",
   "turbo_pct": "82",
   "unique_heroes": "87",
   "unique_heroes_pl": "9 héroes distintos",
+  "verdict": "Fiel hasta el final",
   "win_streak": "8",
+  "winrate_fmt": "48",
   "work": "chamba",
   "x_games_pl": "40 partidas",
+  "year": "2026",
   "years_playing": "13"
  },
  "data": [
@@ -3952,6 +3969,8470 @@
      "letter": "A",
      "text": {
       "both": "Que el próximo año nos agarre jugando."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.verdict.loyal",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Fiel hasta el final"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Ni un cacho en todo el año"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Amor del bueno, mi king"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Dupla fiel, causa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.verdict.cheated",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{F} te puso los cuernos con {X}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{F} te cambió por {X}"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{X} te está bajando a {F}"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{F} tiene otro dúo: {X}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.verdict.youToo",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tampoco eres un santo"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Tú también sacaste los pies del plato"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Cachos con cachos se pagan"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Y tú calladito, ¿no?"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "El santo tampoco eras tú"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.zero_outro.title",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{outro_phrase}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.outro.kicker",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap {year}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.outro.title",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{M} y {F}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{M}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.outro.go",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "GO?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.outro.summary",
+   "slide": "ui_closing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{hours_fmt}h · {winrate_fmt}% WR · {verdict}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{hours_fmt}h · {winrate_fmt}% WR · {top_hero}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.night_owl_tilter",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Búho del tilt"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Tiltero de madrugada"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Sereno del tilt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.low_prio_bandit",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Prófugo del Low"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Fugitivo del Lowcito"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Inquilino del Lowcito"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.turbo_racer",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Piloto de turbo"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Turbero sin frenos"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Ministro del Turbo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.loyal_one_trick",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "One-trick fiel"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Casado con su héroe"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Monógamo del pick"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.grey_screen_regular",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Abonado al respawn"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Casero de la fuente"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Feeder con carnet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.chill_carry",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Carry relajado"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Carry sin estrés"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Farmea y fluye"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.ranked_menace",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Amenaza de ranked"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Terror del ranked"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Ranked o nada"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.sixty_min_veteran",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Veterano de 60 minutos"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Abuelo del minuto 60"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Doctorado en late"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.selfless_support",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Support abnegado"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "El que compra las wards"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Santo patrón del cinco"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.afk_farmer",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Farmeador AFK"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Granjero en piloto automático"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Jungla y silencio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.hero_tourist",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Turista de héroes"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Mochilero de picks"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Un héroe en cada puerto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.archetype.nine_to_five_grinder",
+   "slide": "ui_archetypes",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/archetypes.js",
+    "en": "public/archetypes.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Chambeador 9 a 5"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Horario de oficina"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Marca tarjeta en Dota"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.LOST_STAMP",
+   "slide": "ui_stamps",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "PERDIERON"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:PERDISTE",
+   "slide": "ui_stamps",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "PERDISTE"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.intro.kicker",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap {year}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.intro.title",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{M} & {F}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{M}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.loading",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cargando recap..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.queued",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Preparando tu recap..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.profile",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Buscando tu perfil de Steam y OpenDota..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.my-matches",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargando todas las partidas que jugaste este año..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.friend-matches",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Buscando las partidas que jugaron juntos..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.lifetime",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Revisando tu historial de toda la vida..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.peers",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Espiando con quién más sufres y qué escribes en el chat..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.compute",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Contando muertes (esto puede doler)..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.scene",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Escribiendo los chistes..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.phases.store",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Guardando tu recap..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepScene",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Armando tu reel..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepPlan",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Eligiendo tu canción..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepImages",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cargando imágenes y fuentes..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepMusic",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Preparando la música..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepFx",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Encendiendo el fuego..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepReady",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Listo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.me-matches",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargando tus partidas…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.friend-matches",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargando las partidas de ${n ?? \"tu amigo\"}…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.profile",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Buscando los perfiles…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.history",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Leyendo todo tu historial…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.peers",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Espiando con quién más juegas…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.chat",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Leyendo el chat…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.shared",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Buscando las partidas que jugaron juntos…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.upload",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Enviando todo para armar tu recap…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.dl.fallback",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "OpenDota no responde desde tu red: lo pedimos desde nuestro servidor…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.INTRO_SUB.duo",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Un año de sufrimiento compartido"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.INTRO_SUB.solo",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu año en la guerra de los Ancestros"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.private.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Atención"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.private.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{F} juega en modo incógnito"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{F} esconde su historial"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.zero.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Partidas juntos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.zero.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cero partidas juntos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.games.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Jugaron juntos"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Jugaste"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.games.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{games_word}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.time.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Horas juntos"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Horas en Dota"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Horas compartidas"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Tu tiempo en la cola"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Tiempo que no vuelve, juntos"
+     }
+    },
+    {
+     "letter": "F",
+     "text": {
+      "both": "Tiempo que no vuelve"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.infidelity.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Test de infidelidad"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "El infieltrónomo"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "El cuernómetro"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "¿Eres cachudo?"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Detector de cuernos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.youtoo.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Y tú..."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "¿Y tú, qué?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.words.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Lo que teclearon"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Lo que tecleaste"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.words.topTag",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "★ LA MÁS DICHA"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "★ CAMPEONA DEL CHAT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.compare.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "O dicho de otra forma"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.compare.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{compare_unit}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.partner.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cada noche que jugaste con {F}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.career.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Entre los dos: {career_hours_pl}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Con tus {career_hours_pl}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.gym.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Traducido a gym"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.wl.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El marcador"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.wl.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{winrate_fmt}% de victorias"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.wl_big.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El marcador"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.wl_big.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "% de victorias"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.modes.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cómo jugaron"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Cómo jugaste"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.modes.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{ranked_share_pct}% ranked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.modes.labels",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "RANKED"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "NORMALES"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "TURBO"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "LOW"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.modes_turbo_big.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cómo jugaron"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Cómo jugaste"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.modes_turbo_big.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "% de partidas en Turbo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.lowprio.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Antecedentes penales"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.mmr.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "MMR en ranked juntos"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "MMR en ranked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.mmr.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "MMR"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.streaks.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Rachas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.streaks.labelA",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Mejor racha ganadora"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.streaks.labelB",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Racha de lágrimas"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "La del dolor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.late_night_tilt.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Madrugadas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.late_night_tilt_bars.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Madrugadas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.late_night_tilt_bars.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{peak_month}: el peak dotero"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{peak_month}: su peak dotero"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{peak_month}: tu peak dotero"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{peak_month}: el mes más dotero"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.combo.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dupla del año"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Su dupla"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.combo.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{combo_title}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.goto.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El héroe de {M} con {F}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.goto.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{hero_name}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.heroes.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tus héroes favoritos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.heroes.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{hero_name}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.deaths.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Muertes juntos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.deaths.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{fed_who} feedeó más"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "El feeder oficial: {fed_who}"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{fed_who} murió más. Sin comentarios."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.deaths_solo.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Muertes totales"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.schedule.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cuándo jugaron"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Cuándo jugaste"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.schedule.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{peak_month}: el peak dotero"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{peak_month} fue su peak de Dota"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{peak_month} fue tu peak de Dota"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{peak_month}: su peak dotero"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "{peak_month}: tu peak dotero"
+     }
+    },
+    {
+     "letter": "F",
+     "text": {
+      "both": "{peak_month}: el mes más dotero"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.schedule_big.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cuándo jugaron"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Cuándo jugaste"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.break.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Donde todo se fue al tacho"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "El día que se enfrió todo"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Aquí empezó el drama"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "La crisis de pareja"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Algo se rompió"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.break.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "En {break_month} la relación se empezó a quebrar"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "En {break_month} algo se rompió"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{break_month}: el mes que se enfrió todo"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Desde {break_month} ya no era lo mismo"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "{break_month}: crisis de pareja"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.gap.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "La gran pausa"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "El gran silencio"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Vacaciones de la amistad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.longest.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "La partida más larga juntos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.faced.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cuando jugaron en contra"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.faced.sub",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{against_pl} en equipos contrarios."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.rank.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El camino de rango"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.rank.sub",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "* media de tus partidas, sin medalla registrada"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.rank_solo.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El camino de rango de {M}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.rank_solo.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{medal_start} -> {medal_end}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.account_age.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cuenta de Dota"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Tu cuenta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.lifetime_hours.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Toda una vida"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.stuck_veteran.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Años sin ascender"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_gta.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "GTA VI"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_gta.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "el año en que salió Dota 2"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "salió Dota 2. Y aquí seguimos."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "el año del juego que no se suelta ni con GTA VI"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_ai_bkb.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Inteligencia artificial, pero no tanto"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "El futuro ya llegó"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Lo que la IA aún no puede"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_climate.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Huella de carbono"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_climate_flights.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Huella de carbono"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_climate_flights.title",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{flights_word} a {local_flight}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.satire_therapy.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Salud mental"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.win",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "VICTORIA"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.loss",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "DERROTA"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.wins",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "VICTORIAS"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.losses",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "DERROTAS"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.brand",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "dota.recap.here"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.gg",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "GG WP"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.months",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "EFMAMJJASOND"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.UI_STRINGS.music",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/text.js",
+    "en": "public/engine/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Música:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:tu dúo",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "tu dúo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:${pct}% juntos",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "${pct}% juntos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:${100 - pct}% sin ${other}",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "${100 - pct}% sin ${other}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:${days} de 365 días, sin parar (${pct}% del año)",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "${days} de 365 días, sin parar (${pct}% del año)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:USTEDES, POR NOCHE",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "USTEDES, POR NOCHE"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:PAREJA PROMEDIO",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "PAREJA PROMEDIO"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:min",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "min"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:${n} de ${s.degree} ciclos de una carrera",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "${n} de ${s.degree} ciclos de una carrera"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:DE VICTORIAS",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "DE VICTORIAS"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:V",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "V"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:D",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "D"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:VICTORIAS DE CADA UNO",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "VICTORIAS DE CADA UNO"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:partidas por mes",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partidas por mes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:desde ${a.name}",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "desde ${a.name}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:tu dúo",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "tu dúo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:con",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "con"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:contigo",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "contigo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:tan tranqui",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "tan tranqui"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:picón",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "picón"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.pl:victoria ranked",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "victoria ranked / victorias ranked"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.pl:derrota",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "derrota / derrotas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.pl:partida",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partida / partidas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.pl:partida",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/slides.js",
+    "en": "public/engine/slides.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partida / partidas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.t:[Todos] ",
+   "slide": "ui_engine",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/engine/kit.js",
+    "en": "public/engine/kit.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "[Todos] "
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.time.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "hora"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.time.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "horas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gym.duo.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "sesión de gym cada uno"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gym.duo.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "sesiones de gym cada uno"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gym.solo.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "sesión de gym"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gym.solo.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "sesiones de gym"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.lowprio.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partida en low"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.lowprio.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partidas en low"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.late_night_tilt.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "seguida"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.late_night_tilt.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "seguidas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.deaths_solo.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "muerte"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.deaths_solo.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "muertes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.schedule_big.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partida a la hora pico"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.schedule_big.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partidas a la hora pico"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gap.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "día sin jugar juntos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.gap.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "días sin jugar juntos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.longest.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "minuto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.longest.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "minutos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.account_age.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "año jugando"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.account_age.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "años jugando"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.lifetime_hours.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "hora en total"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.lifetime_hours.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "horas en total"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.stuck_veteran.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "año de experiencia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.stuck_veteran.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "años de experiencia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "hora"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "horas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_climate.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "hora al 100%"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_climate.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "horas al 100%"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_therapy.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "hora de sufrimiento"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_therapy.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "horas de sufrimiento"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partner.hours.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "hora juntos por noche"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partner.hours.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "horas juntos por noche"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partner.minutes.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "minuto juntos por noche"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partner.minutes.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "minutos juntos por noche"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.min.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "capítulo de serie"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.min.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "capítulos de serie"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.short.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "jornada de chamba"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.short.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "jornadas de chamba"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.mid.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "curso de la universidad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.mid.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "cursos de la universidad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.sem.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ciclo de universidad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.sem.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ciclos de universidad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.tech.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "carrera técnica"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.tech.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "carreras técnicas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.uni.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "carrera universitaria"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.career.uni.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "carreras universitarias"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.game.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partida"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.game.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partidas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.win.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "victoria"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.win.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "victorias"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.person.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "persona"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.person.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "personas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.hero.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "héroe distinto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.hero.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "héroes distintos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.flight.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "vuelo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.flight.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "vuelos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.hour.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "hora"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.hour.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "horas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.day.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "día completo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.day.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "días completos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.movie.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "película"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.movie.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "películas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.marathon.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "maratón"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.marathon.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "maratones"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.time.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "vez"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.time.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "veces"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.lateGame.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partida empezó"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.lateGame.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partidas empezaron"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.comparisons.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "maratón completa de Breaking Bad / maratones completas de Breaking Bad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.comparisons.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "vuelo de Lima a Tokio / vuelos de Lima a Tokio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.comparisons.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "vez el Mundial 2026 completo (104 partidos) / veces el Mundial 2026 completo (104 partidos)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.comparisons.3",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "vez todo One Piece / veces todo One Piece"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.comparisons.4",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "clásico Perú-Chile con alargue y penales / clásicos Perú-Chile con alargue y penales"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Herald",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Heraldo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Guardian",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Guardián"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Crusader",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cruzado"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Archon",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Arconte"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Legend",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Leyenda"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Ancient",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ancestral"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Divine",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Divino"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.medals.Immortal",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Inmortal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.work",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/tokens.js",
+    "en": "public/jokes/es-PE/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "chamba"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.pension",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/tokens.js",
+    "en": "public/jokes/es-PE/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "la AFP"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.license",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/tokens.js",
+    "en": "public/jokes/es-PE/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "brevete"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.local_flight",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/tokens.js",
+    "en": "public/jokes/es-PE/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cusco"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.charity",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/tokens.js",
+    "en": "public/jokes/es-PE/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "la Teletón"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.tokens.friend_slang",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/tokens.js",
+    "en": "public/jokes/es-PE/tokens.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "causa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.format.mmrTail",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": " solo para perder 100 de MMR"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.start",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ver tu recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.restart",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Reiniciar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.fullscreen",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Pantalla completa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.speed",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Velocidad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.back",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cerrar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.share",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Compartir"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.copied",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Link copiado"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.download",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargar video"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.image",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Compartir imagen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.update",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Actualizar recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.recording",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Grabando video"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.keep",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "no cierres esta pestaña"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.saved",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Video listo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.tapAgain",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Video listo - toca descargar otra vez para guardarlo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.notFound",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Recap no encontrado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.failed",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Algo falló: ${e}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.disclaimer",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hecho por fans, sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.report",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Reportar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.reportMusic",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "La música suena rara"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.reportText",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Este texto suena raro"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.reportBug",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Algo no funciona"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.reportNoText",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Esta slide no tiene texto para reportar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.updating",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Actualizando tu recap..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.noMusic",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos cargar la música: el reel se verá sin sonido."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.tooSoon",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Podrás actualizarlo mañana."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.updateFailed",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos actualizar el recap: este es el anterior."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.timeout",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Está tardando demasiado. Inténtalo en unos minutos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.mute",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Silenciar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.unmute",
+   "slide": "ui_player",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Activar sonido"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.lead",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu año de Dota con tus amigos, en un reel para compartir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.signin",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Iniciar sesión con Steam"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.loginHint",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Solo leemos tu SteamID público. Asegúrate de tener activado \"Exponer datos públicos de partidas\" en Dota 2."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.search",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Buscar amigos..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.disclaimer",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hecho por fans, sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.logout",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cerrar sesión"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.noMatch",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ningún amigo coincide."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.privateList",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu lista de amigos de Steam es privada, así que estas son las personas con las que OpenDota te vio jugar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.loadFailed",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos cargar tus amigos. Recarga para intentar de nuevo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.faqTitle",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Preguntas frecuentes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.you",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tú"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.soloTag",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "recap individual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.showAll",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ver todos mis amigos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.showLess",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ver solo los de este año"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.nickSet",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ponle un apodo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.nickTip",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cambia el nombre que aparecerá en el reel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.nickTravels",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El apodo viaja en el link que compartas; no lo guardamos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.langLead",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu recap se generará en:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.langLogin",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Idioma:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.change",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "cambiar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.refreshList",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Actualizar lista"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.refreshing",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Actualizando..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.refreshed",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Lista actualizada"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.refreshSoon",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ya la actualizaste hace poco: prueba en ${m} min"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.refreshFailed",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos actualizar la lista"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.suggest",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¿Algo suena raro? Sugiere un cambio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.ready",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "listo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.options",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Opciones"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.update",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Actualizar recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.tooSoon",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Podrás actualizarlo mañana."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.updateFailed",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos actualizar el recap."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.playedAgo",
+   "slide": "ui_home",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "jugaron hoy / día / días / semana / semanas / mes / meses / año / años / jugaron hace ${n} ${n === 1 ? one : many}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.q",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¿Por qué no veo a mi amigo en la lista?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.a.0",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Primero mostramos a la gente con la que jugaste este año. Usa \"Ver todos mis amigos\" al final para ver a todos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.a.1",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Si sí jugaron juntos, puede que sus datos no sean públicos. Tiene que activarlo en Dota 2:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.path.0",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Configuración"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.path.1",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Social"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.path.2",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Exponer datos públicos de partidas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.0.after",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Después, a veces OpenDota necesita actualizar su perfil, y las partidas recién jugadas pueden tardar en aparecer."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.q",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¿Por qué mi recap tiene pocas partidas?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.a.0",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Si esta opción está apagada (o lo estuvo parte del año), solo vemos una parte de tus partidas:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.path.0",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Configuración"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.path.1",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Social"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.path.2",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Exponer datos públicos de partidas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.1.after",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Las partidas nuevas también pueden tardar en aparecer en OpenDota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.2.q",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¿Qué datos usan?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.2.a",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Solo datos públicos de OpenDota y de la Steam Web API. Nada más."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.3.q",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¿Cuesta algo?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.faq.3.a",
+   "slide": "ui_faq",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No, es gratis."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.warnTitle",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Antes de partir: un aviso"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.warnEstimate",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "~15 min después de una partida"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.warnCheck",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Revisar de nuevo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.warnWatch",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ver igual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.warnNote",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El reel se ve igual con lo que tenemos, pero va a quedar flaco."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.checking",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Actualizando tus partidas... esto puede tardar un minuto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.checkFailed",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos actualizar. Recarga la página o inténtalo más tarde."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.needLogin",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Inicia sesión para actualizar tus datos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.checkingDone",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Sigue flaco - probablemente tu perfil todavía no es público."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.feedback",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Feedback"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbTitle",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Mandar feedback"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbKind",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tipo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbKinds.meme",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Meme"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbKinds.story",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Historia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbKinds.bug",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Bug"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbKinds.other",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Otro"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbMonth",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Mes de la slide (opcional)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbMonthNone",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Sin mes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbText",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¿Qué pasó? ¿Qué deberíamos agregar?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbSend",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Enviar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbCancel",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cancelar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbThanks",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¡Gracias! Leemos todo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbError",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No se pudo enviar. Inténtalo en un minuto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.fbRequired",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Escribe algo primero."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.kofi",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Invítanos un café"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudTitle",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Renderízalo en la nube por mí"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudHint",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Este navegador no puede exportar video. Podemos renderizar el MP4 en nuestros servidores."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudStart",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Renderízalo en la nube por mí"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudQueued",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "En cola..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudRendering",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Renderizando en el servidor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudDone",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu video está listo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudDownload",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargar MP4"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudFailed",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El render en la nube falló. Inténtalo más tarde."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudLimit",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Los renders en la nube de hoy se acabaron. Vuelve mañana."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.cloudOff",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El render en la nube no está disponible ahora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.extras.retry",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Reintentar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.warn.fix",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Arreglo: Dota 2 -> Configuración (engranaje) -> Social -> Opciones -> activar \"Exponer datos públicos de partidas\". Jueguen una partida, esperen ~15 minutos y aprieten Revisar de nuevo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.warn.private",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Los datos de partidas de ${n} son privados, así que este video va a quedar flaco."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.warn.sparse",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Casi no encontramos partidas de ${n}, así que este video va a quedar flaco."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.months",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/recap-extras.js",
+    "en": "public/recap-extras.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.worker.too-soon",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/worker.ts",
+    "en": "src/worker.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Podrás actualizarlo mañana."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.budget",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hoy llegamos al límite de recaps gratis desde nuestro servidor. Intenta de nuevo mañana."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.budgetDonate",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "o apóyanos con una donación y lo generamos para ti"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.budgetButton",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Donar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.0",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.1",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Revisando tu pago…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.2",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Actualizar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.3",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ver tu recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.4",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Volver al inicio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.5",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Usamos tu correo solo para enviarte el video."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.6",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¡Gracias! Tu video HD llegará a tu correo en unos minutos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.7",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Este pago fue reembolsado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.8",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Estamos confirmando tu pago…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.strings.lead",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu año de Dota con tus amigos, en un reel para compartir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.strings.signin",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Iniciar sesión con Steam"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.strings.loginHint",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Solo leemos tu SteamID público. Asegúrate de tener activado \"Exponer datos públicos de partidas\" en Dota 2."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.strings.disclaimer",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hecho por fans, sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.siteTitle",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap 2026 · Tu año de Dota con tus amigos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.siteDescription",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu año de Dota con tus amigos, en un reel para compartir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.and",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "&"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.recapOf",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap 2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.watch",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Mira el reel completo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.cardAlt",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "tarjeta del recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.player",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Jugador"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.cardHeadline",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "TU AÑO\nDE DOTA"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.cardSummary",
+   "slide": "ui_share",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Con tus amigos, en un reel."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Dota Recap",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Your year of Dota with your friends, as ",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Your year of Dota with your friends, as a shareable reel."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Sign in through Steam",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Sign in through Steam"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:We only read your public SteamID. Make s",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "We only read your public SteamID. Make sure \"Expose Public Match Data\" is on in Dota 2."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Tu recap se generará en:",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu recap se generará en:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Español (Perú)",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Español (Perú)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:cambiar",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "cambiar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Actualizar lista",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Actualizar lista"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Fan-made, not affiliated with Valve. Dot",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Fan-made, not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota and the Steam Web API."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Actualizar recap",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Actualizar recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Before we start",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Before we start"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:~15 min",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "~15 min"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Check again",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Check again"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Watch anyway",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Watch anyway"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Render it in the cloud for me",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Render it in the cloud for me"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Download MP4",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Download MP4"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Fan-made, not affiliated with Valve. Dot",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Fan-made, not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Buy us a coffee",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Buy us a coffee"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:privacy",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "privacy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Our Dota year, recapped",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Our Dota year, recapped"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Your year of Dota with your friends, as ",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Your year of Dota with your friends, as a shareable reel. dota.recap.here"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Search friends...",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Search friends..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Speed",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Speed"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Previous",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Previous"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Pause",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Pause"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Next",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Next"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Volume",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Volume"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Mute",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Mute"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Cerrar",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cerrar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Restart",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Restart"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Download video",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Download video"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Share",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Share"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Share image",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Share image"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Feedback",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Feedback"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Play",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Play"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Format",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Format"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.index:Fullscreen",
+   "slide": "ui_html",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/index.html",
+    "en": "public/index.html"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Fullscreen"
      }
     }
    ]
