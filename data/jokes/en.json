@@ -1,7 +1,7 @@
 {
  "lang": "en",
  "exportedFrom": "app/public/jokes",
- "slots": 520,
+ "slots": 521,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -8986,6 +8986,25 @@
    ]
   },
   {
+   "id": "text.landing.strings.tagline",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Your year in Dota is ready"
+     }
+    }
+   ]
+  },
+  {
    "id": "text.landing.strings.lead",
    "slide": "ui_landing",
    "slideTypes": [],
@@ -8999,7 +9018,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "See how much you suffered this year, and with whom. One reel for the group chat."
+      "both": "Your Dota Recap 2026 is ready.\nSign in with Steam and see what your year left behind."
      }
     }
    ]
@@ -9037,7 +9056,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "We only read your public SteamID. Make sure \"Expose Public Match Data\" is on in Dota 2."
+      "both": "We only read your public SteamID.\nMake sure \"Expose Public Match Data\"\nis on in Dota 2."
      }
     }
    ]
@@ -9075,7 +9094,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Dota Recap 2026 · A year of tilt in one reel"
+      "both": "Dota Recap 2026 · Your year in Dota is ready"
      }
     }
    ]
@@ -9094,7 +9113,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Your 2026 in Dota in one reel: laugh, cry and share it."
+      "both": "Your Dota Recap 2026 is ready. Come in and see what your year left behind."
      }
     }
    ]
@@ -9151,7 +9170,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Watch the full reel."
+      "both": "Come in and see your recap."
      }
     }
    ]
@@ -9208,26 +9227,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "YOUR YEAR\nOF DOTA"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.cardSummary",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "With your friends, in one reel."
+      "both": "YOUR RECAP\nIS OUT"
      }
     }
    ]
@@ -9784,6 +9784,25 @@
    ]
   },
   {
+   "id": "text.app.tagline",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Your year in Dota is ready"
+     }
+    }
+   ]
+  },
+  {
    "id": "text.app.lead",
    "slide": "ui_interface",
    "slideTypes": [],
@@ -9797,7 +9816,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "See how much you suffered this year, and with whom. One reel for the group chat."
+      "both": "Your Dota Recap 2026 is ready.\nSign in with Steam and see what your year left behind."
      }
     }
    ]
@@ -9835,7 +9854,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "We only read your public SteamID. Make sure \"Expose Public Match Data\" is on in Dota 2."
+      "both": "We only read your public SteamID.\nMake sure \"Expose Public Match Data\"\nis on in Dota 2."
      }
     }
    ]

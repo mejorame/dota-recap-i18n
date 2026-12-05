@@ -1,7 +1,7 @@
 {
  "lang": "es-PE",
  "exportedFrom": "app/public/jokes",
- "slots": 497,
+ "slots": 498,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -9039,6 +9039,25 @@
    ]
   },
   {
+   "id": "text.landing.strings.tagline",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu año en Dota ya está listo"
+     }
+    }
+   ]
+  },
+  {
    "id": "text.landing.strings.lead",
    "slide": "ui_landing",
    "slideTypes": [],
@@ -9052,31 +9071,31 @@
     {
      "letter": "A",
      "text": {
-      "both": "Mira cuánto sufriste este año (y con quién). Sale un reel para el grupo."
+      "both": "Tu Dota Recap 2026 ya está listo.\nEntra con Steam y mira lo que dejó tu año."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Entra con Steam y saca los trapitos de tu año en Dota."
+      "both": "Entra y mira lo que dejó tu año."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "¿Quién carreó y quién estorbó? Tu reel te lo dice."
+      "both": "Tu año en Dota ya salió.\nEntra con Steam a verlo."
      }
     },
     {
      "letter": "D",
      "text": {
-      "both": "Horas, feeds y cachos de dúo: todo en un reel."
+      "both": "Ya está tu Dota Recap.\nEntra y mira cómo te fue."
      }
     },
     {
      "letter": "E",
      "text": {
-      "both": "Tu 2026 en Dota, resumido y sin piedad."
+      "both": "Algo te estaba esperando este 2026.\nEntra con Steam."
      }
     }
    ]
@@ -9114,7 +9133,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Solo leemos tu SteamID público. Asegúrate de tener activado \"Exponer datos públicos de partidas\" en Dota 2."
+      "both": "Solo leemos tu SteamID público.\nAsegúrate de tener activado\n\"Exponer datos públicos de partidas\" en Dota 2."
      }
     }
    ]
@@ -9164,37 +9183,31 @@
     {
      "letter": "A",
      "text": {
-      "both": "Dota Recap 2026 · Un año de tilteo en un reel"
+      "both": "Dota Recap 2026 · Tu año en Dota ya está listo"
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Dota Recap 2026 · ¿Quién feedeó más, tú o tu pata?"
+      "both": "Dota Recap 2026 · Entra y mira lo que dejó tu año"
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Dota Recap 2026 · Tu año de Dota, listo para el grupo"
+      "both": "Dota Recap 2026 · Tu recap te está esperando"
      }
     },
     {
      "letter": "D",
      "text": {
-      "both": "Dota Recap 2026 · Tilteo, feeds y cachos en un reel"
+      "both": "Dota Recap 2026 · Ya salió tu Dota Recap"
      }
     },
     {
      "letter": "E",
      "text": {
-      "both": "Dota Recap 2026 · Tu 2026 en Dota, con testigos"
-     }
-    },
-    {
-     "letter": "F",
-     "text": {
-      "both": "Dota Recap 2026 · El reel de tu año para mandar al grupo"
+      "both": "Dota Recap 2026 · Tu 2026 en Dota, listo para ver"
      }
     }
    ]
@@ -9213,37 +9226,31 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tu 2026 en Dota en un reel: ríete, llora y compártelo."
+      "both": "Tu Dota Recap 2026 ya está listo. Entra y mira lo que dejó tu año."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Saca tu reel de Dota 2026 y mándaselo a tu dúo. Que sufran contigo."
+      "both": "Tu año en Dota ya salió. Entra y míralo."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Tu año en Dota en un reel para compartir: mándalo al grupo y mira quién responde."
+      "both": "Ya está listo tu Dota Recap 2026. ¿Te animas a verlo?"
      }
     },
     {
      "letter": "D",
      "text": {
-      "both": "Hazte tu reel de Dota, compártelo y deja que el grupo opine."
+      "both": "Entra con Steam y mira lo que dejó tu 2026 en Dota."
      }
     },
     {
      "letter": "E",
      "text": {
-      "both": "Tu 2026 en Dota, resumido y listo para compartir con tu pata."
-     }
-    },
-    {
-     "letter": "F",
-     "text": {
-      "both": "Comparte tu reel de Dota con el grupo: tus muertes, tus cachos y tu dúo."
+      "both": "Tu 2026 en Dota te está esperando."
      }
     }
    ]
@@ -9300,7 +9307,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Mira el reel completo."
+      "both": "Entra y mira tu recap."
      }
     }
    ]
@@ -9357,26 +9364,25 @@
     {
      "letter": "A",
      "text": {
-      "both": "TU AÑO\nDE DOTA"
+      "both": "TU RECAP\nYA SALIÓ"
      }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.cardSummary",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
+    },
     {
-     "letter": "A",
+     "letter": "B",
      "text": {
-      "both": "Con tus amigos, en un reel."
+      "both": "TU AÑO\nYA SALIÓ"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "ENTRA Y\nMÍRALO"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "YA ESTÁ\nTU RECAP"
      }
     }
    ]
@@ -9933,6 +9939,25 @@
    ]
   },
   {
+   "id": "text.app.tagline",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu año en Dota ya está listo"
+     }
+    }
+   ]
+  },
+  {
    "id": "text.app.lead",
    "slide": "ui_interface",
    "slideTypes": [],
@@ -9946,7 +9971,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Mira cuánto sufriste este año (y con quién). Sale un reel para el grupo."
+      "both": "Tu Dota Recap 2026 ya está listo.\nEntra con Steam y mira lo que dejó tu año."
      }
     }
    ]
@@ -9984,7 +10009,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Solo leemos tu SteamID público. Asegúrate de tener activado \"Exponer datos públicos de partidas\" en Dota 2."
+      "both": "Solo leemos tu SteamID público.\nAsegúrate de tener activado\n\"Exponer datos públicos de partidas\" en Dota 2."
      }
     }
    ]

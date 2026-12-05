@@ -1,7 +1,7 @@
 {
  "lang": "ru",
  "exportedFrom": "app/public/jokes",
- "slots": 524,
+ "slots": 525,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -9767,6 +9767,25 @@
    ]
   },
   {
+   "id": "text.landing.strings.tagline",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Твой год в Доте уже готов"
+     }
+    }
+   ]
+  },
+  {
    "id": "text.landing.strings.lead",
    "slide": "ui_landing",
    "slideTypes": [],
@@ -9780,7 +9799,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Смотри, сколько ты настрадался за год и с кем. Один ролик для общего чата."
+      "both": "Твой Dota Recap 2026 уже готов.\nЗаходи через Steam и посмотри, что оставил тебе год."
      }
     }
    ]
@@ -9818,7 +9837,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Мы читаем только твой открытый SteamID. Проверь, что в Dota 2 включена «Общедоступная история матчей»."
+      "both": "Мы читаем только твой открытый SteamID.\nПроверь, что в Dota 2 включена\n«Общедоступная история матчей»."
      }
     }
    ]
@@ -9856,7 +9875,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Dota Recap 2026 · Год тильта в одном ролике"
+      "both": "Dota Recap 2026 · Твой год в Доте уже готов"
      }
     }
    ]
@@ -9875,7 +9894,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Твой 2026 в Доте в одном ролике: смейся, плачь и делись."
+      "both": "Твой Dota Recap 2026 уже готов. Заходи и посмотри, что оставил тебе год."
      }
     }
    ]
@@ -9932,7 +9951,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Смотри ролик целиком."
+      "both": "Заходи и посмотри свой рекап."
      }
     }
    ]
@@ -9989,26 +10008,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "ТВОЙ ГОД\nВ ДОТЕ"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.cardSummary",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "С друзьями, в одном ролике."
+      "both": "ТВОЙ РЕКАП\nУЖЕ ТУТ"
      }
     }
    ]
@@ -10565,6 +10565,25 @@
    ]
   },
   {
+   "id": "text.app.tagline",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Твой год в Доте уже готов"
+     }
+    }
+   ]
+  },
+  {
    "id": "text.app.lead",
    "slide": "ui_interface",
    "slideTypes": [],
@@ -10578,7 +10597,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Смотри, сколько ты настрадался за год и с кем. Один ролик для общего чата."
+      "both": "Твой Dota Recap 2026 уже готов.\nЗаходи через Steam и посмотри, что оставил тебе год."
      }
     }
    ]
@@ -10616,7 +10635,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Мы читаем только твой открытый SteamID. Проверь, что в Dota 2 включена «Общедоступная история матчей»."
+      "both": "Мы читаем только твой открытый SteamID.\nПроверь, что в Dota 2 включена\n«Общедоступная история матчей»."
      }
     }
    ]
