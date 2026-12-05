@@ -1,7 +1,7 @@
 {
  "lang": "ru",
  "exportedFrom": "app/public/jokes",
- "slots": 523,
+ "slots": 524,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -4883,6 +4883,25 @@
      "letter": "A",
      "text": {
       "both": "Собираем ролик..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepFinishing",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Заканчиваем твой рекап…"
      }
     }
    ]

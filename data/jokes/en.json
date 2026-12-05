@@ -1,7 +1,7 @@
 {
  "lang": "en",
  "exportedFrom": "app/public/jokes",
- "slots": 519,
+ "slots": 520,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -4867,6 +4867,25 @@
      "letter": "A",
      "text": {
       "both": "Building your reel..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepFinishing",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Finishing your recap…"
      }
     }
    ]

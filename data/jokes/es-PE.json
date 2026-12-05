@@ -1,7 +1,7 @@
 {
  "lang": "es-PE",
  "exportedFrom": "app/public/jokes",
- "slots": 496,
+ "slots": 497,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -4057,13 +4057,31 @@
     {
      "letter": "C",
      "text": {
-      "both": "{X} te está bajando a {F}"
+      "both": "{F} tiene otro dúo: {X}"
      }
     },
     {
      "letter": "D",
      "text": {
-      "both": "{F} tiene otro dúo: {X}"
+      "both": "{X} te robó a {F}"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "{F} ahora juega más con {X}"
+     }
+    },
+    {
+     "letter": "F",
+     "text": {
+      "both": "Para {F}, el titular es {X}"
+     }
+    },
+    {
+     "letter": "G",
+     "text": {
+      "both": "{F} se fue con {X}. Así nomás"
      }
     }
    ]
@@ -4877,6 +4895,25 @@
      "letter": "A",
      "text": {
       "both": "Armando tu reel..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.stepFinishing",
+   "slide": "ui_loading",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Terminando tu recap…"
      }
     }
    ]
