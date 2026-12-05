@@ -11,7 +11,7 @@ const root = new URL("..", import.meta.url);
 const dist = JSON.parse(readFileSync(new URL("data/distribution.json", root), "utf8"));
 const songs = JSON.parse(readFileSync(new URL("data/songs.json", root), "utf8"));
 
-const live = (g) => (dist.genres[g] ?? []).filter((id) => songs[id]);
+const live = (g) => (dist.genres[g] ?? []).filter((id) => songs[id] && !songs[id].retired);
 
 function songShares(genre) {
   const ids = live(genre);
@@ -69,7 +69,7 @@ L.push("<!-- GENERADO por scripts/odds.mjs desde data/distribution.json. No lo e
 L.push("# Probabilidades de la música / Music odds", "");
 L.push("## Cómo se elige la canción", "");
 L.push("1. **País.** Se detecta así, en este orden: (1) el país del perfil público de Steam; (2) si no hay, el país del perfil en OpenDota; (3) si tampoco, la zona horaria del navegador (por ejemplo `America/Lima` -> PE, cualquier `Europe/...` -> Europa). Si no se puede saber, aplica la regla \"Resto del mundo\".");
-L.push("2. **Pool.** Cada país tiene una regla con uno o dos *pools* con un peso (por ejemplo 75 % música global, 25 % música regional).");
+L.push("2. **Pool.** Cada país tiene una regla con uno o dos *pools* con un peso (por ejemplo 45 % música global, 55 % música regional).");
 L.push("3. **Género.** Dentro del pool, todos los géneros pesan igual.");
 L.push("4. **Canción.** Dentro del género, todas las canciones pesan igual, salvo las que tienen un porcentaje fijo (`songWeights`). Un género sin canciones se salta y su parte pasa a los demás del pool.");
 L.push("5. **Misma pareja + mismo año = misma canción.** La elección es determinista: no cambia al recargar ni al abrir el link otra vez.");

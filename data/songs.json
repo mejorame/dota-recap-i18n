@@ -27,7 +27,8 @@
   "title": "In the Hall of the Mountain King",
   "genre": "global",
   "credit": "\"In the Hall of the Mountain King\" (Grieg) - Musopen Symphony - Public Domain",
-  "durationSec": 80.0
+  "durationSec": 80.0,
+  "retired": true
  },
  "lib-mozart-lacrimosa-restored-a": {
   "title": "Mozart - Lacrimosa",
@@ -87,7 +88,8 @@
   "title": "Reggaeton G",
   "genre": "reggaeton-cl",
   "credit": null,
-  "durationSec": 80.0
+  "durationSec": 80.0,
+  "retired": true
  },
  "mx-c": {
   "title": "Mexico C",

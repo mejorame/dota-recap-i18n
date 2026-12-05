@@ -62,13 +62,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "cumbia-peruana",
       "merengue",
@@ -86,13 +86,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "cumbia-villera"
      ]
@@ -106,13 +106,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "reggaeton-cl"
      ]
@@ -126,13 +126,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "mexico",
       "merengue",
@@ -160,13 +160,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "merengue",
       "salsa"
@@ -203,13 +203,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "brasil"
      ]
@@ -225,13 +225,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "hardbass"
      ]
@@ -245,13 +245,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "guofeng"
      ]
@@ -265,13 +265,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "budots"
      ]
@@ -285,13 +285,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "funkot"
      ]
@@ -305,13 +305,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "molam"
      ]
@@ -325,13 +325,13 @@
    ],
    "pools": [
     {
-     "weight": 75,
+     "weight": 45,
      "genres": [
       "global"
      ]
     },
     {
-     "weight": 25,
+     "weight": 55,
      "genres": [
       "vinahouse"
      ]

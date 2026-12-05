@@ -15,7 +15,7 @@ Hay dos tipos de canciones:
 | `lib-epic-boss-battle` | Epic Boss Battle | global | "Epic Boss Battle" - Juhani Junkala - OpenGameArt - CC0, edited | Biblioteca libre, editada para el reel |
 | `lib-fantasy-choir-2` | Fantasy Choir 2 | global | "Fantasy Choir 2" - Cesar da Rocha - OpenGameArt - CC0, edited | Biblioteca libre, editada para el reel |
 | `dark-choir-b` | Dark Choir B | global | Original (Lyria), sin crédito de autor externo | Coro oscuro orquestal. Generada con Lyria en una sesión anterior; el prompt no se conservó. |
-| `lib-mountain-king-end-a` | In the Hall of the Mountain King | global | "In the Hall of the Mountain King" (Grieg) - Musopen Symphony - Public Domain | Biblioteca libre, editada para el reel |
+| `lib-mountain-king-end-a` | In the Hall of the Mountain King (retirada: ya no sale en recaps nuevos) | global | "In the Hall of the Mountain King" (Grieg) - Musopen Symphony - Public Domain | Biblioteca libre, editada para el reel |
 | `lib-mozart-lacrimosa-restored-a` | Mozart - Lacrimosa | global | "Lacrimosa" (Mozart) - Krips, Vienna Hofmusikkapelle - Public Domain | Biblioteca libre, editada para el reel |
 | `lib-mozart-dies-irae` | Mozart - Dies Irae | global | "Dies Irae" (Mozart) - Krips, Vienna Hofmusikkapelle - Public Domain | Biblioteca libre, editada para el reel |
 | `salsa-dura-b` | Salsa dura B | salsa | Original (Lyria), sin crédito de autor externo | Salsa dura estilo Nueva York años 70. Generada con Lyria; el prompt no se conservó. |
@@ -25,7 +25,7 @@ Hay dos tipos de canciones:
 | `cumbia-peruana-b` | Cumbia peruana B | cumbia-peruana | Original (Lyria), sin crédito de autor externo | Chicha andina (cumbia amazónica con huayno), ~103 BPM: guitarra con wah-wah y fuzz más órgano; güiro, timbales y congas; quena y charango. |
 | `cumbia-villera-b` | Cumbia villera B | cumbia-villera | Original (Lyria), sin crédito de autor externo | Cumbia villera del conurbano bonaerense, ~95 BPM, cruda y lo-fi: teclado portátil con sonido deliberadamente barato, bombo seco, güiro de lata. |
 | `cl-reggaeton-a` | Reggaeton chileno A | reggaeton-cl | Original (Lyria), sin crédito de autor externo | Reggaetón clásico de los 2000 (perreo), ~95 BPM: stabs de sintetizador tipo metal con trompetas reales, dembow, sub-bajo, timbales y sirena. |
-| `reggaeton-g` | Reggaeton G | reggaeton-cl | Original (Lyria), sin crédito de autor externo | Híbrido reggaetón-reparto, ~104 BPM: sección de metales pesada al frente, dembow con claves de rumba y loop de marimba sintética. |
+| `reggaeton-g` | Reggaeton G (retirada: ya no sale en recaps nuevos) | reggaeton-cl | Original (Lyria), sin crédito de autor externo | Híbrido reggaetón-reparto, ~104 BPM: sección de metales pesada al frente, dembow con claves de rumba y loop de marimba sintética. |
 | `mx-c` | Mexico C | mexico | Original (Lyria), sin crédito de autor externo | Son jarocho de Veracruz, ~120 BPM en 6/8: arpa jarocha, requinto y jaranas, zapateado en tarima y quijada. |
 | `brasil-pro-pagode-c` | Pagode C | brasil | Original (Lyria), sin crédito de autor externo | Pagode con metales (churrasco de domingo), ~110 BPM: trompeta y trombón, cuíca, pandeiro, tantã, repique de mão y surdo. |
 | `v2-hardbass-a` | Hardbass A | hardbass | Original (Lyria), sin crédito de autor externo | Hardbass ruso/CIS, 155 BPM, menor: bajo "donk" a contratiempo, stabs de sintetizador y bombo a cuatro tiempos. |
