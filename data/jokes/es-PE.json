@@ -10,7 +10,6 @@
   "X": "Fulano",
   "Y": "Mengano",
   "brag_who": "Ale",
-  "break_avg_pl": "40 partidas",
   "break_mine_pl": "40 partidas",
   "break_month": "Junio",
   "break_theirs_pl": "40 partidas",
@@ -1051,25 +1050,35 @@
     {
      "letter": "A",
      "text": {
-      "both": "Podrías haber terminado una carrera universitaria completa. Pero no: Dota."
+      "duo": "Podrían haber terminado una carrera universitaria completa. Pero no: Dota.",
+      "solo": "Podrías haber terminado una carrera universitaria completa. Pero no: Dota."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Una carrera universitaria completa, con tesis incluida. Y tú, con el Dota."
+      "duo": "Una carrera completa, con tesis incluida. Y ustedes, dale con el Dota.",
+      "solo": "Una carrera completa, con tesis incluida. Y tú, dale con el Dota."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Eso es una carrera entera. Tu mamá lo sabe y no te lo dice."
+      "duo": "Pudieron ser ingenieros. Los dos. Pero había que sacar el BKB.",
+      "solo": "Pudiste ser ingeniero. Pero había que sacar el BKB."
      }
     },
     {
      "letter": "D",
      "text": {
-      "both": "Con ese tiempo ya tenías un título. Uno de Dota, claro."
+      "duo": "Sus mamás hicieron la cuenta y prefieren no hablar del tema.",
+      "solo": "Tu mamá hizo la cuenta y prefiere no hablar del tema."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Con honores en el Dota, no en la universidad."
      }
     }
    ]
@@ -1083,8 +1092,8 @@
    "field": "sub",
    "mode": "both",
    "condition": {
-    "es": "al menos 2160 horas de juego (equivale a carrera)",
-    "en": "at least 2160 hours played (degree equivalent)"
+    "es": "al menos 2160 horas de juego (equivale a carrera) y menos de 5400 horas de juego (equivale a carrera)",
+    "en": "at least 2160 hours played (degree equivalent) and fewer than 5400 hours played (degree equivalent)"
    },
    "variants": [
     {
@@ -1119,40 +1128,41 @@
    "field": "sub",
    "mode": "both",
    "condition": {
-    "es": "al menos 540 horas de juego (equivale a carrera)",
-    "en": "at least 540 hours played (degree equivalent)"
+    "es": "al menos 540 horas de juego (equivale a carrera) y menos de 2160 horas de juego (equivale a carrera)",
+    "en": "at least 540 hours played (degree equivalent) and fewer than 2160 hours played (degree equivalent)"
    },
    "variants": [
     {
      "letter": "A",
      "text": {
-      "duo": "Con ese tiempo, un título estaba a la vuelta de la esquina. Eligieron Dota.",
-      "solo": "Con ese tiempo, un título estaba a la vuelta de la esquina. Elegiste Dota."
+      "duo": "Ciclos enteros de universidad. Ustedes los pasaron en la cola.",
+      "solo": "Ciclos enteros de universidad. Tú los pasaste en la cola."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Medio título universitario... en Dota."
+      "both": "Los cuadernos quedaron en blanco, pero el MMR está lleno."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Los cuadernos quedaron en blanco, pero el MMR está lleno."
+      "duo": "Con esas horas ya habrían sacado créditos. Pero no: una más.",
+      "solo": "Con esas horas ya habrías sacado créditos. Pero no: una más."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "Con esas horas ya habrían sacado créditos. Pero no: una más.",
-      "solo": "Con esas horas ya habrías sacado créditos. Pero no: una más."
+      "duo": "Matriculados en Dota, asistencia perfecta.",
+      "solo": "Matriculado en Dota, asistencia perfecta."
      }
     }
    ]
   },
   {
-   "id": "career_low",
+   "id": "career_mid",
    "slide": "career",
    "slideTypes": [
     "big"
@@ -1160,26 +1170,114 @@
    "field": "sub",
    "mode": "both",
    "condition": {
-    "es": "Sin condición: siempre puede salir",
-    "en": "No condition: can always appear"
+    "es": "al menos 60 horas de juego (equivale a carrera) y menos de 540 horas de juego (equivale a carrera)",
+    "en": "at least 60 hours played (degree equivalent) and fewer than 540 hours played (degree equivalent)"
    },
    "variants": [
     {
      "letter": "A",
      "text": {
-      "both": "Con honores en el Dota, no en la universidad."
+      "duo": "Con asistencia, parciales y final. Y ustedes aprendiendo a stackear.",
+      "solo": "Con asistencia, parciales y final. Y tú aprendiendo a stackear."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "No es una carrera, pero igual son horas de práctica."
+      "duo": "Cursos que pudieron aprobar. O jalar con dignidad.",
+      "solo": "Cursos que pudiste aprobar. O jalar con dignidad."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Horas de estudio de Dota: sobresaliente. Las otras no cuentan."
+      "duo": "Eso en cursos aprobados. En Dota siguen llevando el mismo por tercera vez.",
+      "solo": "Eso en cursos aprobados. En Dota sigues llevando el mismo por tercera vez."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Todavía no es una carrera, pero el adelanto de ciclo ya lo hicieron.",
+      "solo": "Todavía no es una carrera, pero el adelanto de ciclo ya lo hiciste."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_short",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 10 horas de juego (equivale a carrera) y menos de 60 horas de juego (equivale a carrera)",
+    "en": "at least 10 hours played (degree equivalent) and fewer than 60 hours played (degree equivalent)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Chambearon gratis. Y encima feedeando.",
+      "solo": "Chambeaste gratis. Y encima feedeando."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Ni para un ciclo les alcanza. Lo suyo es part time.",
+      "solo": "Ni para un ciclo te alcanza. Lo tuyo es part time."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Turno completo en la mid, sin sueldo ni refrigerio."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Nadie les va a pagar esas horas extra. Ni Gaben.",
+      "solo": "Nadie te va a pagar esas horas extra. Ni Gaben."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_min",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "menos de 10 horas de juego (equivale a carrera)",
+    "en": "fewer than 10 hours played (degree equivalent)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Ni una temporada completa. ¿Seguro que juegan Dota?",
+      "solo": "Ni una temporada completa. ¿Seguro que juegas Dota?"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Eso se ve en una tarde de domingo. Casuales.",
+      "solo": "Eso se ve en una tarde de domingo. Casual."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Ni para un ciclo, ni para un vicio. Recién están calentando.",
+      "solo": "Ni para un ciclo, ni para un vicio. Recién estás calentando."
      }
     }
    ]
@@ -2636,78 +2734,6 @@
      "letter": "C",
      "text": {
       "duo": "{break_mine_pl} tuyas ese mes y apenas {break_together} con {F}. Se siente la distancia. Pero volvieron. El amor en los tiempos del Dota."
-     }
-    }
-   ]
-  },
-  {
-   "id": "break_drop_never",
-   "slide": "break",
-   "slideTypes": [
-    "bars"
-   ],
-   "field": "sub",
-   "mode": "duo",
-   "condition": {
-    "es": "quiebre: cayeron ambos y nunca volvieron",
-    "en": "break-up: both dropped and they never came back"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "De unas {break_avg_pl} juntos al mes a solo {break_together}. Y nunca volvió a ser lo mismo."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "El promedio era {break_avg_pl} al mes. En {break_month}: {break_together}. Se enfrió la cosa. Desde ahí, cada uno por su lado."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "duo": "Pasaron de {break_avg_pl} al mes a solo {break_together} en {break_month}. Algo pasó. Desde ahí, cada uno por su lado."
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "duo": "El promedio era {break_avg_pl} al mes. En {break_month}: {break_together}. Se enfrió la cosa. Y nunca volvió a ser lo mismo."
-     }
-    }
-   ]
-  },
-  {
-   "id": "break_drop_back",
-   "slide": "break",
-   "slideTypes": [
-    "bars"
-   ],
-   "field": "sub",
-   "mode": "duo",
-   "condition": {
-    "es": "quiebre: cayeron ambos y volvieron a jugar juntos",
-    "en": "break-up: both dropped and they came back"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "De unas {break_avg_pl} juntos al mes a solo {break_together}. Pero volvieron. El amor en los tiempos del Dota."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "El promedio era {break_avg_pl} al mes. En {break_month}: {break_together}. Se enfrió la cosa. Pero volvieron. El amor en los tiempos del Dota."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "duo": "Pasaron de {break_avg_pl} al mes a solo {break_together} en {break_month}. Algo pasó. Pero se reconciliaron: no hay pelea que aguante un \"una más\"."
      }
     }
    ]

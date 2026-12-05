@@ -1,7 +1,7 @@
 {
  "lang": "en",
  "exportedFrom": "app/public/jokes",
- "slots": 104,
+ "slots": 114,
  "placeholders": {
   "F": "Sam",
   "M": "Ale",
@@ -10,8 +10,8 @@
   "X": "Alex",
   "Y": "Jordan",
   "brag_who": "Ale",
-  "break_avg_pl": "40 games",
   "break_mine_pl": "40 games",
+  "break_month": "June",
   "break_theirs_pl": "40 games",
   "break_together": "3",
   "charity": "a GoFundMe",
@@ -30,7 +30,7 @@
   "hours_fmt": "412",
   "late_games_pl": "38 games started",
   "license": "a driver's license",
-  "local_flight": "Las Vegas",
+  "local_flight": "Vegas",
   "longest_date": "August 14",
   "loss_streak": "7",
   "lotr_pl": "12 marathons",
@@ -60,8 +60,10 @@
   "turbo_pct": "82",
   "unique_heroes": "87",
   "unique_heroes_pl": "9 different heroes",
+  "win_streak": "8",
   "work": "standup",
-  "x_games_pl": "40 games"
+  "x_games_pl": "40 games",
+  "years_playing": "13"
  },
  "data": [
   {
@@ -82,6 +84,18 @@
      "text": {
       "duo": "A year of shared suffering"
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Two friends, zero lessons learned"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Your annual co-op therapy session"
+     }
     }
    ]
   },
@@ -101,7 +115,19 @@
     {
      "letter": "A",
      "text": {
+      "solo": "Another year, same lane, new excuses"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
       "solo": "Your year in the war of the Ancients"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Just you, your hero and the consequences"
      }
     }
    ]
@@ -122,7 +148,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{F} keeps their match history private, so we only found {together_games_pl} together. Tell them to turn on \"Expose Public Match Data\" in Dota 2. What are they hiding?"
+      "duo": "{F} is playing in incognito: we only found {together_games_pl} together. Tell them to turn on \"Expose Public Match Data\" in Dota 2."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Only {together_games_pl} with {F}, because their history is private. \"Expose Public Match Data\". We'll wait."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{F} locked the evidence away: {together_games_pl} found. What are they hiding? Turn on \"Expose Public Match Data\"."
      }
     }
    ]
@@ -145,6 +183,24 @@
      "text": {
       "duo": "Did you actually play with {F} this year?"
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Not even one lobby by accident."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{F} and you: two strangers with Dota installed."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Zero games. The friendship is on cooldown."
+     }
     }
    ]
   },
@@ -164,7 +220,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Maybe this time you'll play together"
+      "duo": "Maybe actually queue together this time"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Next year. Same party. Promise?"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "The invite button still works, you know"
      }
     }
    ]
@@ -185,7 +253,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "That's {share_pct}% of {M}'s entire year of Dota."
+      "duo": "{share_pct}% of {M}'s year of Dota has {F}'s name on it."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "That's {share_pct}% of {M}'s year. The rest was solo queue, may it rest."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{F} shows up in {share_pct}% of {M}'s games. Basically a roommate."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Out of every 100 games {M} played, {share_pct} were with {F}. That's commitment."
      }
     }
    ]
@@ -208,6 +294,18 @@
      "text": {
       "solo": "{unique_heroes} different heroes. Hero pool: yes."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{unique_heroes} heroes. Nobody knows your main, including you."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "You tried {unique_heroes} heroes. Everything except the one that wins."
+     }
     }
    ]
   },
@@ -227,7 +325,19 @@
     {
      "letter": "A",
      "text": {
-      "solo": "{unique_heroes_pl}. A focused player."
+      "solo": "{unique_heroes_pl}. A focused player. Very focused."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{unique_heroes_pl}. The rest of the roster misses you."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "{unique_heroes_pl}. Why learn when you can spam?"
      }
     }
    ]
@@ -248,7 +358,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "That's {lotr_pl} of the Lord of the Rings extended edition."
+      "duo": "That's {days_pl} of pure Dota. Showers not included."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Same time as {movies_pl}. Fewer happy endings."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{days_pl} together. Some couples see each other less."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{lotr_pl} of the Lord of the Rings extended edition. You chose barracks instead."
      }
     }
    ]
@@ -269,7 +397,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{total_minutes} minutes you're never getting back."
+      "duo": "And that doesn't even count the hero picking."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{total_minutes} minutes. What a lovely way to lose them."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{total_minutes} minutes nobody is refunding."
      }
     }
    ]
@@ -292,6 +432,24 @@
      "text": {
       "solo": "That's {days_pl}. Or {movies_pl}."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{days_pl} without eating or sleeping. Your back remembers."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "You could have watched {movies_pl}. Dota has better endings... sometimes."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "{days_pl} of your life. Well invested. Allegedly."
+     }
     }
    ]
   },
@@ -312,6 +470,18 @@
      "letter": "A",
      "text": {
       "duo": "{F} cheated on you with {X}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{F} left you on read for {X}"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Caught in 4K: {F} and {X}"
      }
     }
    ]
@@ -334,6 +504,24 @@
      "text": {
       "duo": "Loyal to the end"
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Love wins"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{F} stayed in your party"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "True party love"
+     }
     }
    ]
   },
@@ -353,7 +541,103 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{x_games_pl} with {X} vs {pair_games} with you. {F} played with {people_pl} this year."
+      "duo": "{F} played {x_games_pl} with {X} and only {pair_games} with you. That's an open party."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{pair_games} games with you. {x_games_pl} with {X}. The math isn't mathing for you."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{X} has more games with {F} than you do. Hurts, but it's in the match history."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{x_games_pl} with {X}. {pair_games} with you. We need to talk."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "{F} queued with {people_pl} besides you. {X} got {x_games_pl}; you got {pair_games}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "loyal_none",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo fue fiel y como máximo 0 friend_people",
+    "en": "the friend stayed faithful and at most 0 friend_people"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} had nobody else on speed dial this year. You're the one."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Not a single other regular in {F}'s queue. Wholesome. Suspiciously wholesome."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{F} only had eyes for your party invite."
+     }
+    }
+   ]
+  },
+  {
+   "id": "loyal_one",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo fue fiel y exactamente 1 friend_people",
+    "en": "the friend stayed faithful and exactly 1 friend_people"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} played with {people_pl} besides you, but you were always the main."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{F} had {people_pl} besides you to choose from and still picked you. That's love."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{F} had someone else in the queue, but always came back."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Loyalty confirmed. Frame this one."
      }
     }
    ]
@@ -376,47 +660,23 @@
      "text": {
       "duo": "{F} played with {people_pl} this year, but you were always the main."
      }
-    }
-   ]
-  },
-  {
-   "id": "loyal_none",
-   "slide": "infidelity",
-   "slideTypes": [
-    "cheat"
-   ],
-   "field": "sub",
-   "mode": "duo",
-   "condition": {
-    "es": "el amigo fue fiel y como máximo 0 friend_people",
-    "en": "the friend stayed faithful and at most 0 friend_people"
-   },
-   "variants": [
+    },
     {
-     "letter": "A",
+     "letter": "B",
      "text": {
-      "duo": "{F} played with nobody else this year. You're the only one."
+      "duo": "{people_pl} to choose from and {F} still picked you."
      }
-    }
-   ]
-  },
-  {
-   "id": "loyal_one",
-   "slide": "infidelity",
-   "slideTypes": [
-    "cheat"
-   ],
-   "field": "sub",
-   "mode": "duo",
-   "condition": {
-    "es": "el amigo fue fiel y exactamente 1 friend_people",
-    "en": "the friend stayed faithful and exactly 1 friend_people"
-   },
-   "variants": [
+    },
     {
-     "letter": "A",
+     "letter": "C",
      "text": {
-      "duo": "{F} played with {people_pl} this year, but you were always the main."
+      "duo": "{F} saw other people. Meant nothing. You're the carry of their heart."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Love wins. Apparently you're the one."
      }
     }
    ]
@@ -439,6 +699,24 @@
      "text": {
       "duo": "You're no saint either"
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Your side quest with {Y}"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Plot twist: it was you"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Glass houses, party edition"
+     }
     }
    ]
   },
@@ -458,7 +736,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{my_x_games_pl} with {Y}. {F} didn't know... until now."
+      "duo": "{my_x_games_pl} with {Y}, and {F} had no idea."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{F} doesn't know you played {my_x_games_pl} with {Y}. Well. Now they do."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{Y} knows your Dota better than {F} does: {my_x_games_pl}."
      }
     }
    ]
@@ -479,7 +769,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "THE DUO'S OFFICIAL LANGUAGE"
+      "duo": "THE DUO'S MOTTO"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "ALL YOU EVER SAY"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "FULLY COMPATIBLE"
      }
     }
    ]
@@ -500,7 +802,19 @@
     {
      "letter": "A",
      "text": {
-      "both": "WORD OF THE YEAR"
+      "both": "MOTTO OF THE YEAR"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "ALL-CHAT CHAMPION"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "SAY IT AGAIN"
      }
     }
    ]
@@ -521,8 +835,22 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{M}'s word of the year: {TOXIC}, {toxic_count_pl}.",
-      "solo": "Your word of the year: {TOXIC}, {toxic_count_pl}."
+      "duo": "{TOXIC}, {toxic_count_pl}, all from {M}. Mute button exists.",
+      "solo": "{TOXIC}, {toxic_count_pl}. Your chat needs a therapist."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{M} typed {TOXIC} {toxic_count_pl}. Consistency.",
+      "solo": "You typed {TOXIC} {toxic_count_pl}. Consistency."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{TOXIC}, {toxic_count_pl}. {M} has a... curated vocabulary.",
+      "solo": "{TOXIC}, {toxic_count_pl}. A curated vocabulary."
      }
     }
    ]
@@ -543,7 +871,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{F}'s word of the year: {TOXIC}, {toxic_count_pl}."
+      "duo": "{TOXIC}, {toxic_count_pl}, all from {F}. Mute button exists."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{F} typed {TOXIC} {toxic_count_pl}. Consistency."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{TOXIC}, {toxic_count_pl}. {F} has a... curated vocabulary."
      }
     }
    ]
@@ -564,7 +904,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "The word you two said most: {SHARED}, {shared_count_pl}."
+      "duo": "{SHARED}, {shared_count_pl}. No voice comms needed."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Your shared word: {SHARED}, {shared_count_pl}. Romantic."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{SHARED}: {shared_count_pl} between you. That's a whole dialect."
      }
     }
    ]
@@ -585,7 +937,21 @@
     {
      "letter": "A",
      "text": {
-      "both": "And you chose Dota. Every single time."
+      "duo": "And you two picked Dota. Every single time.",
+      "solo": "And you picked Dota. Every single time."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "And you still hit \"Find match\"."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "And nobody told you two to stop.",
+      "solo": "And nobody told you to stop."
      }
     }
    ]
@@ -606,7 +972,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "More than the average couple spends together. Does your partner know about {F}?"
+      "duo": "More time than a lot of couples spend together. No ring though."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "More hours with {F} than with your partner. Awkward question: do they know?"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Most couples don't get this much quality time. Yours has Roshan."
      }
     }
    ]
@@ -627,7 +1005,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Less than the average couple. Your partner is still winning... for now."
+      "duo": "Less than the average couple. But it's getting close."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Under the couple average. Your relationship still has a chance."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Your partner is still winning this one. For now."
      }
     }
    ]
@@ -648,7 +1038,34 @@
     {
      "letter": "A",
      "text": {
-      "both": "You could have finished a whole college degree. But no: Dota."
+      "both": "You could've finished a whole degree. Instead: Dota."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "A full degree, thesis included. You two went mid instead.",
+      "solo": "A full degree, thesis included. You went mid instead."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "You could've been engineers. But someone needed a BKB.",
+      "solo": "You could've been an engineer. But you needed a BKB."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Your moms did the math and won't talk about it.",
+      "solo": "Your mom did the math and won't talk about it."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Graduated with honors. In Dota, not in college."
      }
     }
    ]
@@ -662,14 +1079,26 @@
    "field": "sub",
    "mode": "both",
    "condition": {
-    "es": "al menos 2160 horas de juego (equivale a carrera)",
-    "en": "at least 2160 hours played (degree equivalent)"
+    "es": "al menos 2160 horas de juego (equivale a carrera) y menos de 5400 horas de juego (equivale a carrera)",
+    "en": "at least 2160 hours played (degree equivalent) and fewer than 5400 hours played (degree equivalent)"
    },
    "variants": [
     {
      "letter": "A",
      "text": {
-      "both": "Enough to finish a trade-school diploma. Your parents would be thrilled."
+      "both": "Enough for an associate degree. Your parents would be thrilled."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "You could've had a diploma. You have a Battle Pass."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "A whole diploma in your pocket. Still in queue."
      }
     }
    ]
@@ -683,20 +1112,39 @@
    "field": "sub",
    "mode": "both",
    "condition": {
-    "es": "al menos 540 horas de juego (equivale a carrera)",
-    "en": "at least 540 hours played (degree equivalent)"
+    "es": "al menos 540 horas de juego (equivale a carrera) y menos de 2160 horas de juego (equivale a carrera)",
+    "en": "at least 540 hours played (degree equivalent) and fewer than 2160 hours played (degree equivalent)"
    },
    "variants": [
     {
      "letter": "A",
      "text": {
-      "both": "Of study. You could have had a degree. You chose Dota."
+      "duo": "Whole semesters of college. You two spent them in queue.",
+      "solo": "Whole semesters of college. You spent them in queue."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Notebooks empty, MMR... also complicated."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "You could've earned real credits. But no: one more."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Enrolled in Dota. Perfect attendance."
      }
     }
    ]
   },
   {
-   "id": "career_low",
+   "id": "career_mid",
    "slide": "career",
    "slideTypes": [
     "big"
@@ -704,14 +1152,96 @@
    "field": "sub",
    "mode": "both",
    "condition": {
-    "es": "Sin condición: siempre puede salir",
-    "en": "No condition: can always appear"
+    "es": "al menos 60 horas de juego (equivale a carrera) y menos de 540 horas de juego (equivale a carrera)",
+    "en": "at least 60 hours played (degree equivalent) and fewer than 540 hours played (degree equivalent)"
    },
    "variants": [
     {
      "letter": "A",
      "text": {
-      "both": "Graduated with honors. In Dota, not in college."
+      "both": "Full-time weeks. Unpaid, and you still fed."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Put that on a resume: \"team player, mostly\"."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "No overtime pay. Gaben thanks you both.",
+      "solo": "No overtime pay. Gaben thanks you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_short",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 10 horas de juego (equivale a carrera) y menos de 60 horas de juego (equivale a carrera)",
+    "en": "at least 10 hours played (degree equivalent) and fewer than 60 hours played (degree equivalent)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "You could've binged these. You binged creeps."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Not even a semester. Strictly part-time degenerates.",
+      "solo": "Not even a semester. Strictly a part-time degenerate."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Great seasons. Terrible ending: you queued again."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_min",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "menos de 10 horas de juego (equivale a carrera)",
+    "en": "fewer than 10 hours played (degree equivalent)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "That's one lazy Sunday. Do you two even play?",
+      "solo": "That's one lazy Sunday. Do you even play?"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Not even a full trilogy night. Casuals.",
+      "solo": "Barely a movie night. Casual."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Not a habit yet. Just warming up."
      }
     }
    ]
@@ -732,7 +1262,19 @@
     {
      "letter": "A",
      "text": {
-      "both": "{gym_sessions} gym sessions missed. At this age it's not 'gamer back' anymore, it's chronic lower back pain."
+      "both": "{gym_sessions} gym sessions. Your spine has accepted the chair."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{gym_sessions} gym sessions skipped. That's not gamer posture, that's a medical history."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{gym_sessions} sessions. Imagine the legs. Imagine."
      }
     }
    ]
@@ -753,8 +1295,20 @@
     {
      "letter": "A",
      "text": {
-      "duo": "The only cardio you two got was when they broke your barracks at minute 60.",
-      "solo": "The only cardio you got was when they broke your barracks at minute 60."
+      "both": "At least you got your cardio running back to base."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Your only cardio: TP scroll thumb."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Leg day was the walk to the fridge, both of you.",
+      "solo": "Leg day was the walk to the fridge."
      }
     }
    ]
@@ -775,7 +1329,19 @@
     {
      "letter": "A",
      "text": {
-      "both": "Not even enough to pay the gym sign-up fee."
+      "both": "Not even worth the sign-up fee. You weren't going anyway."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "The gym wouldn't even notice. Neither would you."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Too few to matter. Congrats on the honesty."
      }
     }
    ]
@@ -800,6 +1366,26 @@
       "duo": "Certified smurfs. Valve, look away.",
       "solo": "Certified smurf. Valve, look away."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Gaben, this is suspicious. Very suspicious."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Winning like this? Gaben has your files.",
+      "solo": "Winning like this? Gaben has your file."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Over 60%. Sure there's no smurf in this party?",
+      "solo": "Over 60%. Sure this isn't an alt?"
+     }
     }
    ]
   },
@@ -823,6 +1409,25 @@
       "duo": "More wins than losses. The duo works.",
       "solo": "More wins than losses. You're doing something right."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "You win more than you lose. Miracle."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Positive win rate. Few can say that."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Together you function. Apart, who knows.",
+      "solo": "You're in your best patch."
+     }
     }
    ]
   },
@@ -843,7 +1448,19 @@
     {
      "letter": "A",
      "text": {
-      "both": "Barely positive. A coin flip, but it landed your way."
+      "both": "Coin flip, and it landed your way."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "You win almost as much as you lose. Almost."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "50% and a little bit. Calm down."
      }
     }
    ]
@@ -865,7 +1482,21 @@
     {
      "letter": "A",
      "text": {
-      "both": "Perfectly balanced, as all things should be."
+      "both": "Your plan is definitely working. (wink)"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Losing just enough that {F} can't leave. Smart.",
+      "solo": "Winning just enough to keep trying. Smart."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Almost 50%. Losing together is still quality time.",
+      "solo": "Almost 50%. Losing builds character, they say."
      }
     }
    ]
@@ -887,8 +1518,20 @@
     {
      "letter": "A",
      "text": {
-      "duo": "The enemy team loved it when you two queued together.",
-      "solo": "The enemy team loved getting you in their lobby."
+      "duo": "The enemy team loved seeing you two.",
+      "solo": "The enemy team loved getting you."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Your win rate is a gift to the community. Thank you."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "More L than W. Enemies know you by name now."
      }
     }
    ]
@@ -910,8 +1553,28 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Maybe next year try playing separately.",
-      "solo": "Maybe next year try another game."
+      "duo": "Maybe try queueing separately next year.",
+      "solo": "Maybe try another game next year."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Under 40%. That's not bad luck, that's a style."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "We need to check if the problem is Dota or you two.",
+      "solo": "We need to check if the problem is Dota or you."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "With this win rate, bad luck has a name. Two, actually.",
+      "solo": "With this win rate, bad luck has a name. Yours."
      }
     }
    ]
@@ -933,8 +1596,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{turbo_pct}% Turbo. Confirmed: you're both past 28 and can't commit to a one-hour game.",
-      "solo": "{turbo_pct}% Turbo. Confirmed: you're past 28 and can't commit to a one-hour game."
+      "both": "{turbo_pct}% Turbo. Confirmed: you're past 28 and can't commit to an hour."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{turbo_pct}% Turbo. There's {work} tomorrow and no time."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{turbo_pct}% Turbo. Nobody has an hour anymore."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{turbo_pct}% Turbo. Dota, but in a hurry, like all adult life."
      }
     }
    ]
@@ -956,7 +1636,25 @@
     {
      "letter": "A",
      "text": {
-      "both": "{ranked_pct}% ranked. You're here to suffer, not to have fun."
+      "both": "{ranked_pct}% ranked. Ranked is for adults, not for fun."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{ranked_pct}% ranked. Turbo exists, you know. You just refuse."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{ranked_pct}% ranked. If there's no MMR on the line, why log in?"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{ranked_pct}% ranked. Unranked is for people with hobbies."
      }
     }
    ]
@@ -978,7 +1676,19 @@
     {
      "letter": "A",
      "text": {
-      "both": "Pure ranked. You're here to suffer, not to have fun."
+      "both": "Pure ranked. Here to win, not to enjoy it."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Ranked or nothing. Fun is a distraction."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Barely an unranked in sight. Pure ranked, pure pain."
      }
     }
    ]
@@ -1000,7 +1710,25 @@
     {
      "letter": "A",
      "text": {
-      "both": "Mostly ranked, with the occasional turbo for mental health."
+      "both": "Mostly ranked, with a turbo now and then for mental health."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Ranked most of the time. Sometimes, a little break."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Ranked on weekdays, turbo to treat the wounds."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Ranked with turbo breaks. Suffering, but scheduled."
      }
     }
    ]
@@ -1022,7 +1750,25 @@
     {
      "letter": "A",
      "text": {
-      "both": "More turbo than ranked. Fear of losing MMR detected."
+      "both": "More turbo than ranked? Bold."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Turbo main. Fear of losing MMR detected."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Mostly turbo. This isn't Dota, it's short-form video."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "More turbo than ranked. The MMR misses you."
      }
     }
    ]
@@ -1044,8 +1790,21 @@
     {
      "letter": "A",
      "text": {
-      "duo": "More low priority than anything else. Permanent residents of Dota jail.",
-      "solo": "More low priority than anything else. Permanent resident of Dota jail."
+      "both": "More low prio than anything else. You live there now."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Low prio mains. Please register a home address.",
+      "solo": "Low prio main. Please register a home address."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "More time in low prio than in real games. What did you two do?",
+      "solo": "More time in low prio than in real games. What did you do?"
      }
     }
    ]
@@ -1069,6 +1828,18 @@
      "text": {
       "both": "More unranked than ranked. Practicing for what, exactly?"
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "All unranked. The MMR doesn't keep you up at night."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Unranked enjoyer. Zero stakes, full effort. Allegedly."
+     }
     }
    ]
   },
@@ -1088,8 +1859,29 @@
     {
      "letter": "A",
      "text": {
-      "duo": "You two landed in Dota jail {lp_stints} times. Who did you report, and who got caught in the crossfire? Record behind bars: {lp_w}W {lp_l}L.",
-      "solo": "{lp_stints} trips to Dota jail. Repeat offender. Record behind bars: {lp_w}W {lp_l}L."
+      "duo": "{lp_stints} trips to low prio and still partied up: {lp_w}W {lp_l}L. That's friendship.",
+      "solo": "{lp_stints} trips to low prio and still here: {lp_w}W {lp_l}L. That's dedication."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{lp_stints} stints in low prio. Repeat offenders, proudly. Record behind bars: {lp_w}W {lp_l}L.",
+      "solo": "{lp_stints} stints in low prio. Repeat offender. Record behind bars: {lp_w}W {lp_l}L."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{lp_stints} times in Dota jail, still cellmates. Record behind bars: {lp_w}W {lp_l}L.",
+      "solo": "{lp_stints} times in Dota jail. Your karma is in debt. Record behind bars: {lp_w}W {lp_l}L."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{lp_stints} times in low prio. In a party, if one goes down, both go down. Record behind bars: {lp_w}W {lp_l}L.",
+      "solo": "{lp_stints} times in low prio. What are you doing in there? Record behind bars: {lp_w}W {lp_l}L."
      }
     }
    ]
@@ -1110,8 +1902,28 @@
     {
      "letter": "A",
      "text": {
-      "duo": "One stint in Dota jail. In a party, if one goes down, everyone goes down. Record behind bars: {lp_w}W {lp_l}L.",
+      "duo": "One trip to low prio. What were you two doing? Record behind bars: {lp_w}W {lp_l}L.",
+      "solo": "One trip to low prio. What were you doing? Record behind bars: {lp_w}W {lp_l}L."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "One stint in Dota jail. In a party, if one goes down, both go down. Record behind bars: {lp_w}W {lp_l}L.",
       "solo": "One stint in Dota jail. Somebody misbehaved. Record behind bars: {lp_w}W {lp_l}L."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "First time in low prio. Who abandoned? Asking for a friend. Record behind bars: {lp_w}W {lp_l}L.",
+      "solo": "First time in low prio. Care to explain? Record behind bars: {lp_w}W {lp_l}L."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "A short sentence. Note: abandoning is not a strategy. Record behind bars: {lp_w}W {lp_l}L."
      }
     }
    ]
@@ -1133,6 +1945,30 @@
      "letter": "A",
      "text": {
       "both": "{mmr_signed} MMR. Donated to the community. Not even {charity} is this generous."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{mmr_signed} MMR. Your portfolio is down, and it's called Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{mmr_signed} MMR. Even {pension} takes less off you."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{mmr_signed} MMR. Tell me it was for the team."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "{mmr_signed} MMR. The lobby economy thanks you."
      }
     }
    ]
@@ -1156,6 +1992,30 @@
       "duo": "{mmr_signed} MMR. Earned together (more or less).",
       "solo": "{mmr_signed} MMR. Earned this year (more or less)."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{mmr_signed} MMR. Climbing, one painful game at a time."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{mmr_signed} MMR. The grind shows. Or was it luck?"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{mmr_signed} MMR. The only green number in your life."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "{mmr_signed} MMR. Best investment you made all year."
+     }
     }
    ]
   },
@@ -1175,7 +2035,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "You lost {loss_streak} in a row and still hit \"Find match\". Respect."
+      "duo": "{loss_streak} losses in a row and you still queued."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{loss_streak} straight Ls and the finger still found \"Find match\". Respect."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "A {loss_streak}-game losing streak. Nobody alt-F4'd. Heroes."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{loss_streak} in a row, then bed? Lol no."
      }
     }
    ]
@@ -1196,7 +2074,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Never tilted for long. Suspicious."
+      "duo": "Your worst losing streak was only {loss_streak}. Zen."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Worst streak: {loss_streak}. That's what inner peace looks like."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Tilt under control: worst streak was {loss_streak}."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Only {loss_streak} in a row at worst. Either zen or you know when to stop."
      }
     }
    ]
@@ -1217,7 +2113,19 @@
     {
      "letter": "A",
      "text": {
-      "solo": "Every streak ends. Some sooner than others."
+      "solo": "Worst losing streak: {loss_streak}. Could be worse."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Best streak {win_streak}, worst {loss_streak}. The circle of Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "{win_streak} up, {loss_streak} down. Emotional damage, balanced."
      }
     }
    ]
@@ -1239,7 +2147,27 @@
     {
      "letter": "A",
      "text": {
-      "both": "You lost {tilt_n} in a row at {peak_tilt_hour} and still queued 'one more to end on a win'."
+      "both": "{tilt_n} losses in a row at {peak_tilt_hour} and you still said 'one more to end on a win'."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{tilt_n} straight losses at {peak_tilt_hour}. 'Last one, then sleep.' Lie."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "At {peak_tilt_hour}: {tilt_n} losses back to back. Bold decisions were made, jointly.",
+      "solo": "At {peak_tilt_hour}: {tilt_n} losses back to back. Bold decisions were made."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{tilt_n} in a row at {peak_tilt_hour}. 'Next one is ours.' It was not.",
+      "solo": "{tilt_n} in a row at {peak_tilt_hour}. 'Next one is mine.' It was not."
      }
     }
    ]
@@ -1262,6 +2190,18 @@
      "text": {
       "duo": "{combo_games_pl}, {combo_wins_pl}. It works."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Pure synergy: {combo_games_pl}, {combo_wins_pl}."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{combo_wins_pl} out of {combo_games_pl}. Ban-worthy."
+     }
     }
    ]
   },
@@ -1281,7 +2221,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{combo_games_pl}, {combo_wins_pl}. It doesn't work. And you keep doing it anyway."
+      "duo": "{combo_games_pl}, {combo_wins_pl}. Doesn't work. You keep doing it."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{combo_wins_pl} in {combo_games_pl}. The combo exists, the synergy doesn't."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{combo_games_pl} and only {combo_wins_pl}. Please pick something else."
      }
     }
    ]
@@ -1304,6 +2256,18 @@
      "text": {
       "duo": "{hero_games_pl}, {hero_wins_pl}."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{hero_games_pl}, {hero_wins_pl}. The draft is not a discussion."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{hero_games_pl} and {hero_wins_pl}. When in doubt, this one."
+     }
     }
    ]
   },
@@ -1323,7 +2287,19 @@
     {
      "letter": "A",
      "text": {
-      "solo": "{hero_games_pl} and {hero_wins_pl} with your favorite."
+      "solo": "{hero_games_pl} and {hero_wins_pl} on your favorite."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Your comfort pick: {hero_games_pl}, {hero_wins_pl}."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Same hero again: {hero_games_pl}, {hero_wins_pl}."
      }
     }
    ]
@@ -1345,8 +2321,34 @@
     {
      "letter": "A",
      "text": {
-      "duo": "About {grey_hours_pl} staring at the grey screen, between the two of you.",
-      "solo": "About {grey_hours_pl} of grey screen."
+      "both": "{grey_hours_pl} waiting to respawn, and it was still lag."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{grey_hours_pl} of respawn timers between you.",
+      "solo": "{grey_hours_pl} of respawn timers."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "You spent {grey_hours_pl} dead, together. Plenty of doomscrolling.",
+      "solo": "You spent {grey_hours_pl} dead. Plenty of doomscrolling."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{grey_hours_pl} of grey screen between you: alt-tab, scroll, back, die.",
+      "solo": "{grey_hours_pl} of grey screen: alt-tab, scroll, back, die."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Buyback was an option. {grey_hours_pl} of grey screen says otherwise."
      }
     }
    ]
@@ -1368,8 +2370,34 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Peak hour: {peak_hour}. Tomorrow there's {work} at 9 AM and you both chose to ignore it.",
-      "solo": "Peak hour: {peak_hour}. Tomorrow there's {work} at 9 AM and you chose to ignore it."
+      "duo": "Peak hour: {peak_hour}. {work} is at 9 AM and you both chose to ignore it.",
+      "solo": "Peak hour: {peak_hour}. {work} is at 9 AM and you chose to ignore it."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Queueing at {peak_hour} like tomorrow isn't real."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Peak hour: {peak_hour}. Tomorrow's problems belong to tomorrow's you two.",
+      "solo": "Peak hour: {peak_hour}. That's tomorrow-you's problem."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Peak hour: {peak_hour}. Certified night creatures, the pair of you.",
+      "solo": "Peak hour: {peak_hour}. Certified night creature."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Peak hour: {peak_hour}. Early morning alarm. Whatever."
      }
     }
    ]
@@ -1391,7 +2419,31 @@
     {
      "letter": "A",
      "text": {
-      "both": "From {work} straight to Dota. From paid stress to free stress."
+      "both": "From {work} straight into Dota. Paid stress to free stress."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Peak hour: {peak_hour}. Class, job, whatever: straight to queue."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "First {work}, then Dota. Sometimes the other way round."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Quick dinner, then queue: peak at {peak_hour}."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "The day ends, the queue starts. Peak: {peak_hour}."
      }
     }
    ]
@@ -1416,6 +2468,26 @@
       "duo": "Don't you two have jobs?",
       "solo": "Don't you have a job?"
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Peak hour: {peak_hour}. People are working at that hour, right?"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Dota at {peak_hour}: freelancers or skipping {work}?",
+      "solo": "Dota at {peak_hour}: freelancer or skipping {work}?"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Peak hour: {peak_hour}. Surely \"just one before we start\".",
+      "solo": "Peak hour: {peak_hour}. Surely \"just one before I start\"."
+     }
     }
    ]
   },
@@ -1436,7 +2508,33 @@
     {
      "letter": "A",
      "text": {
-      "both": "Your boss wants a word."
+      "duo": "Peak hour: {peak_hour}. Your bosses think you're working.",
+      "solo": "Peak hour: {peak_hour}. Your boss thinks you're working."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{peak_hour} should be {work} time. Spoiler: nope."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Peak hour: {peak_hour}. Meeting? What meeting? We're in a game.",
+      "solo": "Peak hour: {peak_hour}. Meeting? What meeting? I'm in a game."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Dota during office hours. Hide the tab."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Peak hour: {peak_hour}. Long lunch, huh?"
      }
     }
    ]
@@ -1458,7 +2556,26 @@
     {
      "letter": "A",
      "text": {
-      "both": "{late_games_pl} started between midnight and 6 AM. Go to sleep."
+      "both": "{late_games_pl} started between midnight and 6 AM. Go to bed."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{late_games_pl} after midnight. Your pillows miss you.",
+      "solo": "{late_games_pl} after midnight. Your pillow misses you."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{late_games_pl} between midnight and 6 AM. Sleep is also a buff."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{late_games_pl} in the dead of night. Very healthy. Very normal."
      }
     }
    ]
@@ -1481,6 +2598,24 @@
      "text": {
       "duo": "{F} played {break_theirs_pl} that month, only {break_together} with you. And it was never the same."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "In {break_month}, {F} played {break_theirs_pl}... only {break_together} with you. The queue never recovered."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{break_theirs_pl} for {F} that month. With you: {break_together}. After that, separate ways."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{F} had time for {break_theirs_pl}, but only {break_together} with you. No 'one more' since."
+     }
     }
    ]
   },
@@ -1500,7 +2635,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{F} played {break_theirs_pl} that month, only {break_together} with you. But you came back. Love in the time of Dota."
+      "duo": "{F} played {break_theirs_pl} that month, only {break_together} with you. But you got back together. Love in the time of Dota."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "In {break_month}, {F} played {break_theirs_pl}... only {break_together} with you. Then they came crawling back to your party."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{break_theirs_pl} for {F}, {break_together} with you. Made up in queue, like adults."
      }
     }
    ]
@@ -1521,7 +2668,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "You played {break_mine_pl} that month, only {break_together} with {F}. Who left who? And it was never the same."
+      "duo": "You played {break_mine_pl} that month, only {break_together} with {F}. Who left who? It was never the same."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "In {break_month} you played {break_mine_pl}, just {break_together} with {F}. The party never came back."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{break_mine_pl} for you that month, barely {break_together} with {F}. You drifted. Permanently."
      }
     }
    ]
@@ -1542,49 +2701,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "You played {break_mine_pl} that month, only {break_together} with {F}. Who left who? But you came back. Love in the time of Dota."
+      "duo": "You played {break_mine_pl} that month, only {break_together} with {F}. But you came back. They always come back."
      }
-    }
-   ]
-  },
-  {
-   "id": "break_drop_never",
-   "slide": "break",
-   "slideTypes": [
-    "bars"
-   ],
-   "field": "sub",
-   "mode": "duo",
-   "condition": {
-    "es": "quiebre: cayeron ambos y nunca volvieron",
-    "en": "break-up: both dropped and they never came back"
-   },
-   "variants": [
+    },
     {
-     "letter": "A",
+     "letter": "B",
      "text": {
-      "duo": "From about {break_avg_pl} a month together to just {break_together}. And it was never the same."
+      "duo": "In {break_month} you played {break_mine_pl}, just {break_together} with {F}. Then you returned like nothing happened."
      }
-    }
-   ]
-  },
-  {
-   "id": "break_drop_back",
-   "slide": "break",
-   "slideTypes": [
-    "bars"
-   ],
-   "field": "sub",
-   "mode": "duo",
-   "condition": {
-    "es": "quiebre: cayeron ambos y volvieron a jugar juntos",
-    "en": "break-up: both dropped and they came back"
-   },
-   "variants": [
+    },
     {
-     "letter": "A",
+     "letter": "C",
      "text": {
-      "duo": "From about {break_avg_pl} a month together to just {break_together}. But you came back. Love in the time of Dota."
+      "duo": "{break_mine_pl} for you, {break_together} with {F}. Fine, you patched it up in queue."
      }
     }
    ]
@@ -1605,7 +2734,31 @@
     {
      "letter": "A",
      "text": {
-      "duo": "From {gap_from} to {gap_to}. Looks like someone found a life... or you got benched."
+      "duo": "From {gap_from} to {gap_to}. Looks like {F} found a life... or you got benched."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{gap_from} to {gap_to}: not one game together. Fight or situationship?"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "From {gap_from} to {gap_to}: radio silence. Best not to ask."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{gap_from} to {gap_to}, no shared queue. Vacation, romance or ghosting?"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "A gap from {gap_from} to {gap_to}. Even friendships take PTO."
      }
     }
    ]
@@ -1626,7 +2779,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{longest_date}. You won it. Worth it."
+      "duo": "{longest_date}. You won it. Sleep well, kings."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{longest_date}. You won. Nobody called GG early."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{longest_date}. A win. THEN you went to bed. Finally."
      }
     }
    ]
@@ -1647,7 +2812,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{longest_date}. You lost it. Brutal."
+      "duo": "{longest_date}. You lost it. LMAOOO"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{longest_date}. All those hours, and a loss. LMAOOO"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{longest_date}. Longest game of the year: L. Cry elsewhere."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{longest_date}. You lost. Then said \"one more\". Of course."
      }
     }
    ]
@@ -1670,6 +2853,24 @@
      "text": {
       "duo": "YOU LOST"
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "L + RATIO"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "HOW. HOW."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "GG. CRY."
+     }
     }
    ]
   },
@@ -1689,7 +2890,31 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{brag_who} gets bragging rights"
+      "duo": "{brag_who} runs this house"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{brag_who} won. Don't let it go to their head"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{brag_who} gets bragging rights till December"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "House divided: {brag_who} takes it"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "{brag_who}: bragging. The other: coping"
      }
     }
    ]
@@ -1710,7 +2935,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{climb_who} climbed more. The other carried, obviously."
+      "duo": "{climb_who} climbed more. Somebody has to carry."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{climb_who} climbed more. The other says it was the support."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{climb_who} climbed higher. Stay humble. (They won't.)"
      }
     }
    ]
@@ -1731,7 +2968,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Same path. Climbing (or sinking) together."
+      "duo": "Same road. You climb or sink together."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Neck and neck on rank. Friendship."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Nobody climbed more. Equal suffering."
      }
     }
    ]
@@ -1752,7 +3001,25 @@
     {
      "letter": "A",
      "text": {
-      "solo": "You climbed, judging by the lobbies you got."
+      "solo": "You climbed, judging by your lobby average."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Lobby average went up. You're almost one of the big ones."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Your average rose. Or the enemies got better."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "Your average rose. You were the carry... allegedly."
      }
     }
    ]
@@ -1773,7 +3040,19 @@
     {
      "letter": "A",
      "text": {
-      "solo": "The lobbies got easier. Not a compliment."
+      "solo": "Your lobbies got easier. Not a compliment."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Lobby average dropped. You didn't get worse, your matchmaking did."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Your average went down. Same you, worse company."
      }
     }
    ]
@@ -1796,6 +3075,18 @@
      "text": {
       "solo": "Same lobbies all year. Stable. Very stable."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Your average didn't move. Consistency or stagnation, you pick."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "January to December, same rank bracket. A monument."
+     }
     }
    ]
   },
@@ -1817,6 +3108,30 @@
      "text": {
       "both": "Over a decade of Dota. Old enough to worry about {pension}, still tilting over a support."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "A {years_playing}-year-old account. It could be in middle school."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{years_playing} years of Dota. Longer than a lot of marriages."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{years_playing} years and you still fight over mid. Consistency."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "{years_playing} years in. You've outlived patches, friends and relationships."
+     }
     }
    ]
   },
@@ -1836,8 +3151,26 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Playing since {first_match_year}. Your Dota accounts are in high school now and you're still fighting over mid.",
-      "solo": "Playing since {first_match_year}. Your Dota account is in high school now and you're still fighting over mid."
+      "duo": "Playing since {first_match_year}. Your accounts are in high school and you're still fighting over mid.",
+      "solo": "Playing since {first_match_year}. Your account is in high school and you're still fighting over mid."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "In queue since {first_match_year}. Loyalty or a life sentence."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "First match in {first_match_year}. Before TikTok. Before everything."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Playing since {first_match_year}. You're part of the map now."
      }
     }
    ]
@@ -1858,7 +3191,25 @@
     {
      "letter": "A",
      "text": {
-      "both": "{total_hours} hours in total. You could have done a master's, learned Japanese or at least gotten {license}."
+      "both": "{total_hours} hours total. You could've done a master's, learned Japanese or at least gotten {license}."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{total_hours} hours. A master's and a PhD. Instead: Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{total_hours} hours total. You're qualified to teach this."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{total_hours} hours total. That's {license}, twice."
      }
     }
    ]
@@ -1879,8 +3230,22 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{stuck_years} years of experience and {stuck_name} is still {medal_name}. Even the slowest corporate ladder moves faster.",
-      "solo": "{stuck_years} years of experience and you're still {medal_name}. Even the slowest corporate ladder moves faster."
+      "duo": "{stuck_years} years of experience and {stuck_name} is still {medal_name}. Even HR promotes faster.",
+      "solo": "{stuck_years} years of experience and you're still {medal_name}. Even HR promotes faster."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{stuck_years} years of experience and {stuck_name} is still {medal_name}. That's consistency.",
+      "solo": "{stuck_years} years of experience and you're still {medal_name}. That's consistency."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{stuck_name} has {stuck_years} years in and {medal_name} to show. Part of the scenery.",
+      "solo": "{stuck_years} years in, and {medal_name} to show for it. Part of the scenery."
      }
     }
    ]
@@ -1901,7 +3266,20 @@
     {
      "letter": "A",
      "text": {
-      "both": "GTA VI finally came out and you're still playing a 2013 map."
+      "duo": "GTA VI finally dropped and you two are still on a 2013 map.",
+      "solo": "GTA VI finally dropped and you're still on a 2013 map."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "GTA VI is out. Your map is still from 2013."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "New open world released. You: same three lanes."
      }
     }
    ]
@@ -1922,7 +3300,20 @@
     {
      "letter": "A",
      "text": {
-      "both": "AI already does your {work}, but it still can't get you to buy BKB on time."
+      "both": "AI can do your {work}, but it still can't get you to buy BKB on time."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "AI writes code and passes exams. You still don't buy BKB."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "They say AI will replace everyone. First it should teach you two BKB.",
+      "solo": "They say AI will replace everyone. First it should teach you BKB."
      }
     }
    ]
@@ -1945,6 +3336,18 @@
      "text": {
       "duo": "Your carbon footprint this year equals {flights_pl} to {local_flight}. All to feed."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Your PCs burned what {flights_pl} to {local_flight} would. All to feed."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{flights_pl} to {local_flight} worth of CO2. Just to die in the jungle."
+     }
     }
    ]
   },
@@ -1966,6 +3369,18 @@
      "text": {
       "solo": "Your carbon footprint this year equals {flights_pl} to {local_flight}. All to feed."
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Your PC burned what {flights_pl} to {local_flight} would. All to feed."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "{flights_pl} to {local_flight} worth of CO2. Just to die in the jungle."
+     }
     }
    ]
   },
@@ -1985,7 +3400,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{hours_fmt} hours with the PC at 100%. Congratulations, you melted half a glacier{mmr_tail}."
+      "duo": "{hours_fmt} hours with the PC at 100%. Congrats, you melted half a glacier{mmr_tail}."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{hours_fmt} hours at 100% GPU. The planet took notes{mmr_tail}."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{hours_fmt} hours of fans screaming. A glacier filed a complaint{mmr_tail}."
      }
     }
    ]
@@ -2006,7 +3433,19 @@
     {
      "letter": "A",
      "text": {
-      "solo": "{hours_fmt} hours with the PC at 100%. Congratulations, you melted half a glacier{mmr_tail}."
+      "solo": "{hours_fmt} hours with the PC at 100%. Congrats, you melted half a glacier{mmr_tail}."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{hours_fmt} hours at 100% GPU. The planet took notes{mmr_tail}."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "{hours_fmt} hours of fans screaming. A glacier filed a complaint{mmr_tail}."
      }
     }
    ]
@@ -2027,7 +3466,20 @@
     {
      "letter": "A",
      "text": {
-      "both": "{hours_fmt} hours of suffering. An hour of therapy costs less than the years of your life you lost here."
+      "both": "{hours_fmt} hours of suffering. One therapy session is cheaper than what you lost here."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{hours_fmt} hours of suffering. Therapy would've been cheaper."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{hours_fmt} hours of suffering, voluntarily. Let's unpack that, both of you.",
+      "solo": "{hours_fmt} hours of suffering, voluntarily. Let's unpack that."
      }
     }
    ]
@@ -2048,7 +3500,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Same time next year?"
+      "both": "We haven't said last game yet."
      }
     }
    ]
@@ -2069,7 +3521,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "The queue is still open"
+      "both": "One more and we're done."
      }
     }
    ]
@@ -2090,7 +3542,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "One more and we're done"
+      "both": "Queue today. Queue tomorrow."
      }
     }
    ]
@@ -2111,7 +3563,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "MMR doesn't climb itself"
+      "both": "This is only the beginning."
      }
     }
    ]
@@ -2132,7 +3584,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "See you in queue"
+      "both": "MMR won't climb itself."
      }
     }
    ]
@@ -2153,7 +3605,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "GG. The last one? Lie."
+      "both": "The MMR is waiting. So are you."
      }
     }
    ]
@@ -2174,7 +3626,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tomorrow we play, today too"
+      "both": "Immortal is so close. So close."
      }
     }
    ]
@@ -2195,7 +3647,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "The Ancient won't fall by itself"
+      "both": "It is what it is. Queue."
      }
     }
    ]
@@ -2216,7 +3668,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Eh, one more game"
+      "both": "GG. The next one's ours."
      }
     }
    ]
@@ -2237,7 +3689,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "This is only the beginning"
+      "both": "Lose, learn, requeue."
      }
     }
    ]
@@ -2258,7 +3710,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Rematch incoming"
+      "both": "Stay winning, king."
      }
     }
    ]
@@ -2279,7 +3731,217 @@
     {
      "letter": "A",
      "text": {
-      "both": "Get some sleep and come back"
+      "both": "It's over, king. Go again."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_13",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "See you in queue, legend."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_14",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Comeback incoming."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_15",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "The comeback starts now."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_16",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No comeback without a tilt first."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_17",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Next one's ours."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_18",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "All good. Tomorrow we win."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_19",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Next year we climb. Surely."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_20",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Same time next year?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_21",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "See you next game."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_22",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Meet you in queue next year."
      }
     }
    ]
