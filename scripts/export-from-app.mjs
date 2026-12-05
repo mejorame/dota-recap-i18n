@@ -123,7 +123,9 @@ const VARIANTS_KEY = (j) => j.variants ?? [j.text];
 
 const strings = await import(pathToFileURL(join(src, "lab/i18n/visible-strings.mjs")).href);
 const everything = await strings.collect();
-const SECTION_IDS = ["closing", "archetypes", "stamps", "loading", "labels", "engine", "units", "player", "home", "faq", "notices", "donations", "share", "html", "privacy"];
+const { PROTECTED_PLACEHOLDERS, PROTECTED_TERMS } = await imp("i18n/protected.js");
+const SECTION_IDS = ["closing", "archetypes", "stamps", "loading", "labels", "engine", "units", "landing", "interface", "faq", "notices", "donations", "privacy"];
+if (SECTION_IDS.length !== strings.REVIEW_GROUPS.length) throw new Error("SECTION_IDS out of step with REVIEW_GROUPS");
 const sectionOf = (group) => `ui_${SECTION_IDS[strings.REVIEW_GROUPS.indexOf(group)]}`;
 
 for (const lang of langs) {
@@ -168,9 +170,10 @@ for (const lang of langs) {
       variants: x.variants.map((s, i) => ({ letter: letter(i), text: { both: s } })),
     });
   }
-  for (const x of everything) if (x.lang === ui && !x.legacy && !x.kind) for (const s of x.variants) for (const m of s.matchAll(/(?<!\$)\{(\w+)\}/g)) used.add(m[1]);
+  for (const x of everything) if (x.lang === ui && !x.legacy && !x.fallback && !x.kind) for (const s of x.variants) for (const m of s.matchAll(/(?<!\$)\{(\w+)\}/g)) used.add(m[1]);
   const placeholders = Object.fromEntries([...used].sort().map((k) => [k, exampleOf(k, lang, tokens)]));
-  const file = { lang, exportedFrom: "app/public/jokes", slots: slots.length, placeholders, data: slots };
+  for (const k of Object.keys(PROTECTED_PLACEHOLDERS)) delete placeholders[k];
+  const file = { lang, exportedFrom: "app/public/jokes", slots: slots.length, protected: { placeholders: PROTECTED_PLACEHOLDERS, terms: PROTECTED_TERMS }, placeholders, data: slots };
   writeFileSync(new URL(`${lang}.json`, out), JSON.stringify(file, null, 1) + "\n");
   console.log(lang, slots.length, "slots,", slots.reduce((a, s) => a + s.variants.length, 0), "variants");
 }

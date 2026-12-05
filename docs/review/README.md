@@ -31,6 +31,7 @@ Parámetros útiles: `?lang=en`, `?ui=en`.
 node scripts/export-from-app.mjs /ruta/a/dota-recap es-PE en ru
 ```
 
+Los términos protegidos (`protected` en cada archivo, ver [`GLOSSARY.md`](../../GLOSSARY.md)) se muestran bloqueados con 🔒.
 Lee solo los chistes de `app/public/jokes/<lang>/` y los nombres de slides de `scene/patterns.js`. Cada **slot** trae:
 `id`, `slide`, `slideTypes`, `field`, `mode` (`duo` / `solo` / `both`), `condition` (en palabras, `es` y `en`) y `variants`
 (`A`, `B`, `C`...; cada una con `text` por `duo` / `solo` / `both`). `placeholders` lista cada `{dato}` con un valor de ejemplo.

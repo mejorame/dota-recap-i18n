@@ -39,6 +39,8 @@ Cada archivo es un JSON plano: `"clave": "texto"`.
   **Déjalas tal cual**, puedes moverlas dentro de la frase. Si una llave no está en el texto, esa información no se muestra.
 - Para añadir un idioma: copia la carpeta `es-PE/` a `texts/<idioma>/` (por ejemplo `es-CL`, `pt-BR`, `en`) y edita los valores.
 
+Los términos de [`GLOSSARY.md`](../GLOSSARY.md) (mejora.me, Valve, MMR..., `{org}`, `{site}`) **no se traducen**.
+
 ## Adapta, no traduzcas literal
 
 Los chistes son de un país y de una época. Un buen texto traducido **suena a que lo dijo alguien de ahí**:

@@ -37,8 +37,34 @@ compartidos de un recap pueden contener apodos.
 
 ## Cómo enviar un pull request
 
+Antes de editar, lee [`GLOSSARY.md`](GLOSSARY.md): hay términos y placeholders que no se traducen.
+
 Si sí sabes Git: haz fork, edita los JSON de `texts/<idioma>/` (o copia `texts/es-PE/` a un idioma nuevo), y abre un PR
 contra `main`. Un PR por idioma o tema. Lee [`texts/README.md`](texts/README.md) para el formato.
+
+## Dónde viven los textos
+
+La fuente de cada texto son los paquetes de idioma de la app; aquí se exportan a `data/jokes/<idioma>.json` (lo que ves en la
+[app de revisión](docs/review/)). Cada elemento de `data` tiene un campo `slide`:
+
+| Texto | `slide` en `data/jokes/<idioma>.json` |
+|---|---|
+| Chistes | el nombre de la slide (`games`, `wl`, `modes`...) |
+| Frases de cierre | `outro` (ids `outro_NN`) |
+| Tarjeta final (veredictos, cierre) | `ui_closing` |
+| Arquetipos y sellos | `ui_archetypes`, `ui_stamps` |
+| Landing y vista previa del link | `ui_landing` |
+| Interfaz (inicio, amigos, reproductor) | `ui_interface` |
+| Intro, títulos y textos del reel, unidades | `ui_loading`, `ui_labels`, `ui_engine`, `ui_units` |
+| Preguntas frecuentes, avisos, donaciones, privacidad | `ui_faq`, `ui_notices`, `ui_donations`, `ui_privacy` |
+
+El HTML estático de la web **no se traduce**: es solo un respaldo en inglés, idéntico a los paquetes (una prueba lo comprueba),
+que se reemplaza al servir la página en tu idioma.
+
+*English:* every text comes from the app's language packs, exported to `data/jokes/<lang>.json` (jokes by slide name; site and
+UI texts in the `ui_*` sections above). The static HTML is only a fallback rendered from the packs; don't translate it.
+
+**Términos que no se traducen** (🔒): [`GLOSSARY.md`](GLOSSARY.md).
 
 ## Reglas de tono / Tone rules
 
@@ -102,7 +128,7 @@ open the form pre-filled. **Do not include personal data**: this repo is public,
 ### Pull requests
 
 Fork, edit the JSON files in `texts/<language>/` (or copy `texts/es-PE/` to a new language), and open a PR
-against `main`, one language or topic per PR. See [`texts/README.md`](texts/README.md).
+against `main`, one language or topic per PR. See [`texts/README.md`](texts/README.md) and the never-translated terms in [`GLOSSARY.md`](GLOSSARY.md).
 
 ### Tone rules
 

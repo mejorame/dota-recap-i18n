@@ -4,6 +4,7 @@ Guía para agentes de IA (y personas) que mantienen este repo público de textos
 
 - Todo es CC BY 4.0. **Sin datos personales** (nombres reales, correos, Steam IDs). Fan-made, sin afiliación con Valve.
 - La app de Dota Recap es privada; aquí solo hay textos, datos exportados y documentación. No añadas código de la app.
+- Los términos de [`GLOSSARY.md`](GLOSSARY.md) no se traducen; rechaza cambios que los alteren.
 - Los chistes se **adaptan** a cada cultura, no se traducen. Tono en el [README](README.md#reglas-de-tono--tone-rules).
 - Nada se publica sin que una persona lo apruebe.
 

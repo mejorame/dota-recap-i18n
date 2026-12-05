@@ -64,3 +64,4 @@ footer a, .intro a, .msg a { color: var(--accent); }
 .hide { display: none; }
 @media (max-width: 520px) { .acts button { flex-basis: 100%; } .bar h1 { font-size: 1rem; } }
 .vrow { display: flex; gap: 6px; } .vtxt { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+.lock { display: inline-block; border: 1px solid var(--line); background: #232a38; color: var(--mute); border-radius: 6px; padding: 0 5px; font-size: .9em; white-space: nowrap; cursor: not-allowed; user-select: none; }

@@ -11,9 +11,9 @@
       title: "Revisión de chistes",
       intro: `<p><b>Revisa los chistes de Dota Recap en tu idioma.</b> Solo clics: por cada variante elige <b>👍 va</b>, <b>descartar</b> o <b>arreglar</b> (escribes tu propuesta).</p>
         <p>Los chistes se <b>adaptan a tu cultura</b>, no se traducen. Informal, adultos de 24 a 35, sin insultos ni política ni estereotipos.
-        Lo que no marques se queda como está. <b>DÚO</b> = "ustedes", <b>SOLO</b> = "tú". Los <mark>resaltados</mark> son datos que pone la app (valores de ejemplo).</p>
+        Lo que no marques se queda como está. <b>DÚO</b> = "ustedes", <b>SOLO</b> = "tú". Los <mark>resaltados</mark> son datos que pone la app (valores de ejemplo). Lo marcado con 🔒 no se traduce.</p>
         <p>Tu avance se guarda en este navegador. Al terminar, pulsa <b>Enviar revisión</b>: se abre un issue público de GitHub (CC BY 4.0). No pongas datos personales.</p>`,
-      pending: "Solo pendientes", tokens: "Mostrar {datos} sin rellenar",
+      pending: "Solo pendientes", locked: "no se traduce", tokens: "Mostrar {datos} sin rellenar",
       ok: "👍 va", drop: "descartar", fix: "arreglar", fixPh: "Tu propuesta (mantén los {datos} entre llaves)",
       prog: (d, n) => `${d} de ${n} variantes revisadas`, slotCount: (d, n) => `${d}/${n}`,
       both: "AMBOS", duo: "DÚO", solo: "SOLO", cond: "Cuándo sale", slotLbl: "Chiste",
@@ -27,15 +27,15 @@
       clipFail: "No pudimos copiar solo. Usa «Descargar JSON» y pega el contenido en el issue.",
       foot: `Fan-made, sin afiliación con Valve. Textos bajo <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a> · <a href="https://github.com/${REPO}">repo</a>`,
       loadFail: "No se pudieron cargar los chistes de este idioma. Abre esta página desde un servidor (por ejemplo `python3 -m http.server` en la raíz del repo).",
-      slides: { intro: "Portada", private: "Historial privado", zero: "Cero partidas juntos", "zero-outro": "Cierre sin partidas", games: "Partidas juntos", time: "Tiempo juntos", infidelity: "Test de infidelidad", youToo: "Tampoco eres un santo", words: "Palabra del año", compare: "O dicho de otra forma", partner: "Pareja por noche", career: "Carrera universitaria", gym: "Gym", wl: "Marcador (victorias)", modes: "Modos de juego", lowprio: "Cárcel (low priority)", mmr: "MMR en ranked", streaks: "Rachas", late_night_tilt: "Tilt de madrugada", combo: "Combo de héroes", goto: "Héroe favorito", heroes: "Héroes", deaths: "Muertes juntas", schedule: "Cuándo jugaron", break: "Donde todo se fue al carajo", gap: "La gran pausa", longest: "Partida más larga", faced: "Cuando se enfrentaron", rank: "Camino de rango", account_age: "Edad de cuenta", lifetime_hours: "Horas de toda la vida", stuck_veteran: "Veterano estancado", satire_gta: "Sátira: GTA VI", satire_ai_bkb: "Sátira: IA", satire_climate: "Sátira: huella de carbono", satire_therapy: "Sátira: terapia", outro: "Cierre «GG WP»", ui_closing: "Tarjeta final", ui_archetypes: "Arquetipos", ui_stamps: "Sellos", ui_loading: "Intro y carga", ui_labels: "Títulos y etiquetas de slides", ui_engine: "Textos sueltos del reel", ui_units: "Unidades y palabras", ui_player: "Reproductor y botones", ui_home: "Inicio y amigos", ui_faq: "Preguntas frecuentes", ui_notices: "Avisos, feedback y nube", ui_donations: "Gracias y donaciones", ui_share: "Compartir (vista previa del link)", ui_html: "Textos de la página", ui_privacy: "Privacidad" },
+      slides: { intro: "Portada", private: "Historial privado", zero: "Cero partidas juntos", "zero-outro": "Cierre sin partidas", games: "Partidas juntos", time: "Tiempo juntos", infidelity: "Test de infidelidad", youToo: "Tampoco eres un santo", words: "Palabra del año", compare: "O dicho de otra forma", partner: "Pareja por noche", career: "Carrera universitaria", gym: "Gym", wl: "Marcador (victorias)", modes: "Modos de juego", lowprio: "Cárcel (low priority)", mmr: "MMR en ranked", streaks: "Rachas", late_night_tilt: "Tilt de madrugada", combo: "Combo de héroes", goto: "Héroe favorito", heroes: "Héroes", deaths: "Muertes juntas", schedule: "Cuándo jugaron", break: "Donde todo se fue al carajo", gap: "La gran pausa", longest: "Partida más larga", faced: "Cuando se enfrentaron", rank: "Camino de rango", account_age: "Edad de cuenta", lifetime_hours: "Horas de toda la vida", stuck_veteran: "Veterano estancado", satire_gta: "Sátira: GTA VI", satire_ai_bkb: "Sátira: IA", satire_climate: "Sátira: huella de carbono", satire_therapy: "Sátira: terapia", outro: "Cierre «GG WP»", ui_closing: "Tarjeta final", ui_archetypes: "Arquetipos", ui_stamps: "Sellos", ui_loading: "Intro y carga", ui_labels: "Títulos y etiquetas de slides", ui_engine: "Textos sueltos del reel", ui_units: "Unidades y palabras", ui_landing: "Landing", ui_interface: "Interfaz", ui_faq: "Preguntas frecuentes", ui_notices: "Avisos, feedback y nube", ui_donations: "Gracias y donaciones", ui_privacy: "Privacidad" },
     },
     en: {
       title: "Joke review",
       intro: `<p><b>Review the Dota Recap jokes in your language.</b> Clicks only: for each variant pick <b>👍 keep</b>, <b>discard</b> or <b>fix</b> (you write your proposal).</p>
         <p>Jokes are <b>adapted to your culture</b>, not translated. Informal, adults aged 24-35, no slurs, politics or national stereotypes.
-        Anything you don't mark stays as it is. <b>DUO</b> = "you all", <b>SOLO</b> = "you". <mark>Highlighted</mark> parts are filled in by the app (example values).</p>
+        Anything you don't mark stays as it is. <b>DUO</b> = "you all", <b>SOLO</b> = "you". <mark>Highlighted</mark> parts are filled in by the app (example values). 🔒 parts are never translated.</p>
         <p>Your progress is saved in this browser. When done, press <b>Send review</b>: a public GitHub issue opens (CC BY 4.0). Don't include personal data.</p>`,
-      pending: "Only pending", tokens: "Show raw {placeholders}",
+      pending: "Only pending", locked: "not translated", tokens: "Show raw {placeholders}",
       ok: "👍 keep", drop: "discard", fix: "fix", fixPh: "Your proposal (keep the {placeholders} in braces)",
       prog: (d, n) => `${d} of ${n} variants reviewed`, slotCount: (d, n) => `${d}/${n}`,
       both: "BOTH", duo: "DUO", solo: "SOLO", cond: "When it shows", slotLbl: "Joke",
@@ -53,7 +53,7 @@
     },
   };
   T.en.slides = {
-    intro: "Cover", private: "Private history", zero: "Zero games together", "zero-outro": "Closing without games", games: "Games together", time: "Time together", infidelity: "Infidelity test", youToo: "You're no saint either", words: "Word of the year", compare: "In other words", partner: "Couple per night", career: "University degree", gym: "Gym", wl: "Scoreboard (wins)", modes: "Game modes", lowprio: "Jail (low priority)", mmr: "Ranked MMR", streaks: "Streaks", late_night_tilt: "Late-night tilt", combo: "Hero combo", goto: "Favorite hero", heroes: "Heroes", deaths: "Deaths together", schedule: "When you played", break: "Where it all went wrong", gap: "The big break", longest: "Longest game", faced: "When you faced each other", rank: "Rank climb", account_age: "Account age", lifetime_hours: "Lifetime hours", stuck_veteran: "Stuck veteran", satire_gta: "Satire: GTA VI", satire_ai_bkb: "Satire: AI", satire_climate: "Satire: carbon footprint", satire_therapy: "Satire: therapy", outro: "“GG WP” closing", ui_closing: "Closing card", ui_archetypes: "Archetypes", ui_stamps: "Stamps", ui_loading: "Intro and loading", ui_labels: "Slide titles and labels", ui_engine: "Other reel texts", ui_units: "Units and words", ui_player: "Player and buttons", ui_home: "Home and friends", ui_faq: "FAQ", ui_notices: "Notices, feedback and cloud", ui_donations: "Thanks and donations", ui_share: "Share (link preview)", ui_html: "Page markup", ui_privacy: "Privacy",
+    intro: "Cover", private: "Private history", zero: "Zero games together", "zero-outro": "Closing without games", games: "Games together", time: "Time together", infidelity: "Infidelity test", youToo: "You're no saint either", words: "Word of the year", compare: "In other words", partner: "Couple per night", career: "University degree", gym: "Gym", wl: "Scoreboard (wins)", modes: "Game modes", lowprio: "Jail (low priority)", mmr: "Ranked MMR", streaks: "Streaks", late_night_tilt: "Late-night tilt", combo: "Hero combo", goto: "Favorite hero", heroes: "Heroes", deaths: "Deaths together", schedule: "When you played", break: "Where it all went wrong", gap: "The big break", longest: "Longest game", faced: "When you faced each other", rank: "Rank climb", account_age: "Account age", lifetime_hours: "Lifetime hours", stuck_veteran: "Stuck veteran", satire_gta: "Satire: GTA VI", satire_ai_bkb: "Satire: AI", satire_climate: "Satire: carbon footprint", satire_therapy: "Satire: therapy", outro: "“GG WP” closing", ui_closing: "Closing card", ui_archetypes: "Archetypes", ui_stamps: "Stamps", ui_loading: "Intro and loading", ui_labels: "Slide titles and labels", ui_engine: "Other reel texts", ui_units: "Units and words", ui_landing: "Landing", ui_interface: "Interface", ui_faq: "FAQ", ui_notices: "Notices, feedback and cloud", ui_donations: "Thanks and donations", ui_privacy: "Privacy",
   };
 
   const $ = (id) => document.getElementById(id);
@@ -84,8 +84,21 @@
     return null;
   }
 
-  const fill = (text, ph) => esc(text).replace(/\{(\w+)\}/g, (m, k) => `<mark title="{${k}}">${esc(ph[k] ?? k)}</mark>`);
-  const raw = (text) => esc(text).replace(/\{(\w+)\}/g, (m) => `<mark>${m}</mark>`);
+  /** Splits a text into plain parts, {placeholders} and protected terms (data file: `protected`, GLOSSARY.md). */
+  function marked(text, placeholder) {
+    const { placeholders = {}, terms = [] } = file.protected ?? {};
+    const quote = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const names = terms.length ? `|(?<![\\p{L}\\p{N}_])(?:${terms.map(quote).join("|")})(?![\\p{L}\\p{N}_])` : "";
+    return String(text).split(new RegExp(`(\\{\\w+\\}${names})`, "u")).map((part, n) => {
+      if (!(n % 2)) return esc(part);
+      const k = /^\{(\w+)\}$/.exec(part)?.[1];
+      if (k && !(k in placeholders)) return placeholder(k);
+      const shown = k && !$("showTokens").checked ? placeholders[k] : part;
+      return `<span class="lock" title="${esc(t().locked)}${k ? ` (${esc(part)})` : ""}" contenteditable="false">🔒 ${esc(shown)}</span>`;
+    }).join("");
+  }
+  const fill = (text, ph) => marked(text, (k) => `<mark title="{${k}}">${esc(ph[k] ?? k)}</mark>`);
+  const raw = (text) => marked(text, (k) => `<mark>{${k}}</mark>`);
 
   function variantEls(slot, v) {
     const st = state[keyOf(slot, v)];

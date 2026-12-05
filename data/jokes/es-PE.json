@@ -1,7 +1,28 @@
 {
  "lang": "es-PE",
  "exportedFrom": "app/public/jokes",
- "slots": 533,
+ "slots": 496,
+ "protected": {
+  "placeholders": {
+   "org": "mejora.me",
+   "site": "dota.recap.here"
+  },
+  "terms": [
+   "mejora.me",
+   "dota.recap.here",
+   "Dota 2",
+   "Dota",
+   "Valve Corporation",
+   "Valve",
+   "OpenDota",
+   "Steam Web API",
+   "SteamID",
+   "Steam",
+   "MMR",
+   "BKB",
+   "Turbo"
+  ]
+ },
  "placeholders": {
   "F": "Causa",
   "M": "Ale",
@@ -6808,7 +6829,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "dota.recap.here"
+      "both": "{site}"
      }
     }
    ]
@@ -8999,8 +9020,339 @@
    ]
   },
   {
+   "id": "text.landing.strings.lead",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Mira cuánto sufriste este año (y con quién). Sale un reel para el grupo."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Entra con Steam y saca los trapitos de tu año en Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "¿Quién carreó y quién estorbó? Tu reel te lo dice."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Horas, feeds y cachos de dúo: todo en un reel."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Tu 2026 en Dota, resumido y sin piedad."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.strings.signin",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Iniciar sesión con Steam"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.strings.loginHint",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Solo leemos tu SteamID público. Asegúrate de tener activado \"Exponer datos públicos de partidas\" en Dota 2."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.strings.disclaimer",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Un proyecto de {org}. Sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Lo hace {org}, no Valve: no hay afiliación. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Hecho en {org}. No estamos afiliados a Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.siteTitle",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap 2026 · Tu año en Dota, sin filtro"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Dota Recap 2026 · Las pruebas contra tu dúo"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Dota Recap 2026 · ¿Quién feedeó más, tú o tu pata?"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Dota Recap 2026 · Un año de tilteo en un reel"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Dota Recap 2026 · Los trapitos de tu dúo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.siteDescription",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tus partidas, tus muertes y tu dúo en un reel. Mándalo al grupo y que arda."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "El reel que tu dúo no quiere que veas: partidas, muertes y cachos."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Horas, feeds y tilteos de tu año, en un reel listo para el grupo."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Entra con Steam y mira quién carreó y quién solo estorbó."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Tu 2026 en Dota en un reel: ríete, llora y compártelo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.and",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "&"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.recapOf",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap 2026"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.watch",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Mira el reel completo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.cardAlt",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "tarjeta del recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.player",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Jugador"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.cardHeadline",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "TU AÑO\nDE DOTA"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.landing.cardSummary",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/share.ts",
+    "en": "src/share.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Con tus amigos, en un reel."
+     }
+    }
+   ]
+  },
+  {
    "id": "text.viewer.start",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9019,7 +9371,7 @@
   },
   {
    "id": "text.viewer.restart",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9038,7 +9390,7 @@
   },
   {
    "id": "text.viewer.fullscreen",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9057,7 +9409,7 @@
   },
   {
    "id": "text.viewer.speed",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9076,7 +9428,7 @@
   },
   {
    "id": "text.viewer.back",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9095,7 +9447,7 @@
   },
   {
    "id": "text.viewer.share",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9114,7 +9466,7 @@
   },
   {
    "id": "text.viewer.copied",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9133,7 +9485,7 @@
   },
   {
    "id": "text.viewer.download",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9152,7 +9504,7 @@
   },
   {
    "id": "text.viewer.image",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9171,7 +9523,7 @@
   },
   {
    "id": "text.viewer.update",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9190,7 +9542,7 @@
   },
   {
    "id": "text.viewer.recording",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9209,7 +9561,7 @@
   },
   {
    "id": "text.viewer.keep",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9228,7 +9580,7 @@
   },
   {
    "id": "text.viewer.saved",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9247,7 +9599,7 @@
   },
   {
    "id": "text.viewer.tapAgain",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9266,7 +9618,7 @@
   },
   {
    "id": "text.viewer.notFound",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9285,7 +9637,7 @@
   },
   {
    "id": "text.viewer.failed",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9304,7 +9656,7 @@
   },
   {
    "id": "text.viewer.disclaimer",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9316,14 +9668,14 @@
     {
      "letter": "A",
      "text": {
-      "both": "Un proyecto de mejora.me. Sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota."
+      "both": "Un proyecto de {org}. Sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota."
      }
     }
    ]
   },
   {
    "id": "text.viewer.report",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9342,7 +9694,7 @@
   },
   {
    "id": "text.viewer.reportMusic",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9361,7 +9713,7 @@
   },
   {
    "id": "text.viewer.reportText",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9380,7 +9732,7 @@
   },
   {
    "id": "text.viewer.reportBug",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9399,7 +9751,7 @@
   },
   {
    "id": "text.viewer.reportNoText",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9418,7 +9770,7 @@
   },
   {
    "id": "text.viewer.updating",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9437,7 +9789,7 @@
   },
   {
    "id": "text.viewer.noMusic",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9456,7 +9808,7 @@
   },
   {
    "id": "text.viewer.tooSoon",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9475,7 +9827,7 @@
   },
   {
    "id": "text.viewer.updateFailed",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9494,7 +9846,7 @@
   },
   {
    "id": "text.viewer.timeout",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9513,7 +9865,7 @@
   },
   {
    "id": "text.viewer.mute",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9532,7 +9884,7 @@
   },
   {
    "id": "text.viewer.unmute",
-   "slide": "ui_player",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9551,7 +9903,7 @@
   },
   {
    "id": "text.app.lead",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9570,7 +9922,7 @@
   },
   {
    "id": "text.app.signin",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9589,7 +9941,7 @@
   },
   {
    "id": "text.app.loginHint",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9608,7 +9960,7 @@
   },
   {
    "id": "text.app.search",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9627,7 +9979,7 @@
   },
   {
    "id": "text.app.disclaimer",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9639,14 +9991,14 @@
     {
      "letter": "A",
      "text": {
-      "both": "Un proyecto de mejora.me. Sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
+      "both": "Un proyecto de {org}. Sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
      }
     }
    ]
   },
   {
    "id": "text.app.logout",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9665,7 +10017,7 @@
   },
   {
    "id": "text.app.noMatch",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9684,7 +10036,7 @@
   },
   {
    "id": "text.app.privateList",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9703,7 +10055,7 @@
   },
   {
    "id": "text.app.loadFailed",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9722,7 +10074,7 @@
   },
   {
    "id": "text.app.faqTitle",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9741,7 +10093,7 @@
   },
   {
    "id": "text.app.you",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9760,7 +10112,7 @@
   },
   {
    "id": "text.app.soloTag",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9779,7 +10131,7 @@
   },
   {
    "id": "text.app.showAll",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9798,7 +10150,7 @@
   },
   {
    "id": "text.app.showLess",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9817,7 +10169,7 @@
   },
   {
    "id": "text.app.nickSet",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9836,7 +10188,7 @@
   },
   {
    "id": "text.app.nickTip",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9855,7 +10207,7 @@
   },
   {
    "id": "text.app.nickTravels",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9874,7 +10226,7 @@
   },
   {
    "id": "text.app.langLead",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9893,7 +10245,7 @@
   },
   {
    "id": "text.app.langLogin",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9912,7 +10264,7 @@
   },
   {
    "id": "text.app.change",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9931,7 +10283,7 @@
   },
   {
    "id": "text.app.refreshList",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9950,7 +10302,7 @@
   },
   {
    "id": "text.app.refreshing",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9969,7 +10321,7 @@
   },
   {
    "id": "text.app.refreshed",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -9988,7 +10340,7 @@
   },
   {
    "id": "text.app.refreshSoon",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -10007,7 +10359,7 @@
   },
   {
    "id": "text.app.refreshFailed",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -10026,7 +10378,7 @@
   },
   {
    "id": "text.app.suggest",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -10045,7 +10397,7 @@
   },
   {
    "id": "text.app.ready",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -10064,7 +10416,7 @@
   },
   {
    "id": "text.app.options",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -10083,7 +10435,7 @@
   },
   {
    "id": "text.app.update",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -10102,7 +10454,7 @@
   },
   {
    "id": "text.app.tooSoon",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -10121,7 +10473,7 @@
   },
   {
    "id": "text.app.updateFailed",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -10140,7 +10492,7 @@
   },
   {
    "id": "text.app.playedAgo",
-   "slide": "ui_home",
+   "slide": "ui_interface",
    "slideTypes": [],
    "field": "text",
    "mode": "both",
@@ -11483,1040 +11835,6 @@
      "letter": "A",
      "text": {
       "both": "Estamos confirmando tu pago…"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.strings.lead",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Mira cuánto sufriste este año (y con quién). Sale un reel para el grupo."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "Entra con Steam y saca los trapitos de tu año en Dota."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "both": "¿Quién carreó y quién estorbó? Tu reel te lo dice."
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "both": "Horas, feeds y cachos de dúo: todo en un reel."
-     }
-    },
-    {
-     "letter": "E",
-     "text": {
-      "both": "Tu 2026 en Dota, resumido y sin piedad."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.strings.signin",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Iniciar sesión con Steam"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.strings.loginHint",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Solo leemos tu SteamID público. Asegúrate de tener activado \"Exponer datos públicos de partidas\" en Dota 2."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.strings.disclaimer",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Un proyecto de mejora.me. Sin afiliación con Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "Lo hace mejora.me, no Valve: no hay afiliación. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "both": "Hecho en mejora.me. No estamos afiliados a Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.siteTitle",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Dota Recap 2026 · Tu año en Dota, sin filtro"
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "Dota Recap 2026 · Las pruebas contra tu dúo"
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "both": "Dota Recap 2026 · ¿Quién feedeó más, tú o tu pata?"
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "both": "Dota Recap 2026 · Un año de tilteo en un reel"
-     }
-    },
-    {
-     "letter": "E",
-     "text": {
-      "both": "Dota Recap 2026 · Los trapitos de tu dúo"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.siteDescription",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Tus partidas, tus muertes y tu dúo en un reel. Mándalo al grupo y que arda."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "El reel que tu dúo no quiere que veas: partidas, muertes y cachos."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "both": "Horas, feeds y tilteos de tu año, en un reel listo para el grupo."
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "both": "Entra con Steam y mira quién carreó y quién solo estorbó."
-     }
-    },
-    {
-     "letter": "E",
-     "text": {
-      "both": "Tu 2026 en Dota en un reel: ríete, llora y compártelo."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.and",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "&"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.recapOf",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Dota Recap 2026"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.watch",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Mira el reel completo."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.cardAlt",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "tarjeta del recap"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.player",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Jugador"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.cardHeadline",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "TU AÑO\nDE DOTA"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.cardSummary",
-   "slide": "ui_share",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Con tus amigos, en un reel."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Dota Recap",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Dota Recap"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:See how much you suffered this year, and",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "See how much you suffered this year, and with whom. One reel for the group chat."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Sign in through Steam",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Sign in through Steam"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:We only read your public SteamID. Make s",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "We only read your public SteamID. Make sure \"Expose Public Match Data\" is on in Dota 2."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Tu recap se generará en:",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Tu recap se generará en:"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Español (Perú)",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Español (Perú)"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:cambiar",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "cambiar"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Actualizar lista",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Actualizar lista"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:A mejora.me project. Not affiliated with",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "A mejora.me project. Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota and the Steam Web API."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Actualizar recap",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Actualizar recap"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Before we start",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Before we start"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:~15 min",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "~15 min"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Check again",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Check again"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Watch anyway",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Watch anyway"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Render it in the cloud for me",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Render it in the cloud for me"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Download MP4",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Download MP4"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:A mejora.me project. Not affiliated with",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "A mejora.me project. Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Buy us a coffee",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Buy us a coffee"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:privacy",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "privacy"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Our Dota year, recapped",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Our Dota year, recapped"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:See how much you suffered this year, and",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "See how much you suffered this year, and with whom. One reel for the group chat. dota.recap.here"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Search friends...",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Search friends..."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Speed",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Speed"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Previous",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Previous"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Pause",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Pause"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Next",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Next"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Volume",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Volume"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Mute",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Mute"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Cerrar",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Cerrar"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Restart",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Restart"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Download video",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Download video"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Share",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Share"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Share image",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Share image"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Feedback",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Feedback"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Play",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Play"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Format",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Format"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.index:Fullscreen",
-   "slide": "ui_html",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/index.html",
-    "en": "public/index.html"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Fullscreen"
      }
     }
    ]

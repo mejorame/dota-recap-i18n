@@ -9,6 +9,7 @@ body:
         Gracias por ayudar. No necesitas saber Git: llena el formulario y listo.
         Los textos son **de código abierto (CC BY 4.0)**, así que lo que escribas aquí se publica con esa licencia y con tu usuario de GitHub.
         **No pongas datos personales** (ni tu nombre real ni tu Steam ID).
+        Hay términos que no se traducen (mejora.me, Valve, MMR, `{org}`...): [GLOSSARY.md](https://github.com/mejorame/dota-recap-i18n/blob/main/GLOSSARY.md).
   - type: dropdown
     id: language
     attributes:

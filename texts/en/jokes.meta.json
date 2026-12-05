@@ -104,8 +104,12 @@
     ],
     "tone": "roast",
     "funny": 2,
-    "priority": 1,
-    "conditions": {}
+    "priority": 2,
+    "conditions": {
+      "lotr": {
+        "$gte": 0
+      }
+    }
   },
   "joke.time.time_days": {
     "slot": "sub",
@@ -153,6 +157,34 @@
       "friend_cheated": 1
     }
   },
+  "joke.infidelity.loyal_none": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "wholesome",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {
+      "friend_cheated": 0,
+      "friend_people": {
+        "$lte": 0
+      }
+    }
+  },
+  "joke.infidelity.loyal_one": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "wholesome",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {
+      "friend_cheated": 0,
+      "friend_people": 1
+    }
+  },
   "joke.infidelity.loyal": {
     "slot": "sub",
     "modes": [
@@ -162,7 +194,10 @@
     "funny": 2,
     "priority": 1,
     "conditions": {
-      "friend_cheated": 0
+      "friend_cheated": 0,
+      "friend_people": {
+        "$gte": 2
+      }
     }
   },
   "joke.youtoo.youtoo_title": {
@@ -240,7 +275,7 @@
     ],
     "tone": "neutral",
     "funny": 2,
-    "priority": 2,
+    "priority": 3,
     "conditions": {
       "has_shared_word": 1
     }
@@ -288,7 +323,7 @@
     ],
     "tone": "roast",
     "funny": 2,
-    "priority": 4,
+    "priority": 1,
     "conditions": {
       "career_hours": {
         "$gte": 5400
@@ -303,10 +338,11 @@
     ],
     "tone": "roast",
     "funny": 2,
-    "priority": 3,
+    "priority": 1,
     "conditions": {
       "career_hours": {
-        "$gte": 2160
+        "$gte": 2160,
+        "$lt": 5400
       }
     }
   },
@@ -318,14 +354,15 @@
     ],
     "tone": "roast",
     "funny": 2,
-    "priority": 2,
+    "priority": 1,
     "conditions": {
       "career_hours": {
-        "$gte": 540
+        "$gte": 540,
+        "$lt": 2160
       }
     }
   },
-  "joke.career.career_low": {
+  "joke.career.career_mid": {
     "slot": "sub",
     "modes": [
       "duo",
@@ -334,7 +371,43 @@
     "tone": "roast",
     "funny": 2,
     "priority": 1,
-    "conditions": {}
+    "conditions": {
+      "career_hours": {
+        "$gte": 60,
+        "$lt": 540
+      }
+    }
+  },
+  "joke.career.career_short": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {
+      "career_hours": {
+        "$gte": 10,
+        "$lt": 60
+      }
+    }
+  },
+  "joke.career.career_min": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 1,
+    "priority": 1,
+    "conditions": {
+      "career_hours": {
+        "$lt": 10
+      }
+    }
   },
   "joke.gym.gym_150": {
     "slot": "sub",
@@ -494,7 +567,8 @@
     "conditions": {
       "ranked_pct": {
         "$gte": 90
-      }
+      },
+      "top_mode": "ranked"
     }
   },
   "joke.modes.modes_ranked_hard": {
@@ -789,8 +863,12 @@
     ],
     "tone": "roast",
     "funny": 2,
-    "priority": 1,
-    "conditions": {}
+    "priority": 15,
+    "conditions": {
+      "late_share": {
+        "$gte": 0.25
+      }
+    }
   },
   "joke.break.break_friend_never": {
     "slot": "sub",
@@ -844,32 +922,6 @@
       "break_back": 1
     }
   },
-  "joke.break.break_drop_never": {
-    "slot": "sub",
-    "modes": [
-      "duo"
-    ],
-    "tone": "roast",
-    "funny": 3,
-    "priority": 1,
-    "conditions": {
-      "break_blame": "drop",
-      "break_back": 0
-    }
-  },
-  "joke.break.break_drop_back": {
-    "slot": "sub",
-    "modes": [
-      "duo"
-    ],
-    "tone": "roast",
-    "funny": 3,
-    "priority": 1,
-    "conditions": {
-      "break_blame": "drop",
-      "break_back": 1
-    }
-  },
   "joke.gap.gap": {
     "slot": "sub",
     "modes": [
@@ -916,18 +968,6 @@
       "longest_win": 0
     }
   },
-  "joke.faced.faced_even": {
-    "slot": "title",
-    "modes": [
-      "duo"
-    ],
-    "tone": "neutral",
-    "funny": 1,
-    "priority": 2,
-    "conditions": {
-      "faced_diff": 0
-    }
-  },
   "joke.faced.faced_brag": {
     "slot": "title",
     "modes": [
@@ -936,7 +976,11 @@
     "tone": "brag",
     "funny": 1,
     "priority": 1,
-    "conditions": {}
+    "conditions": {
+      "faced_diff": {
+        "$gte": 1
+      }
+    }
   },
   "joke.rank.rank_climbed": {
     "slot": "title",
@@ -1023,7 +1067,7 @@
     ],
     "tone": "roast",
     "funny": 2,
-    "priority": 11,
+    "priority": 12,
     "conditions": {
       "first_match_year": {
         "$lte": 2014
