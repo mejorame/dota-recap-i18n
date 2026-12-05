@@ -12,7 +12,15 @@ Los textos actuales de Dota Recap, exportados como JSON. / The current Dota Reca
 | `jokes.meta.json` | Para cada chiste: en qué parte del slide va, para dúo o solo, tono, puntaje de gracia y la condición que lo dispara. **Solo lectura**, es contexto |
 | `outro.json` | Las frases de despedida de la tarjeta final |
 
-Se generan con `node scripts/export-es-pe.mjs <ruta de la app>`; la app es privada, así que esto lo corre el equipo.
+Se generan con `node scripts/export-pack.mjs <idioma> <ruta de la app>` (por ejemplo `es-PE`, `en`, `ru`); la app es privada, así que esto lo corre el equipo.
+
+## Idiomas
+
+| Carpeta | Estado |
+|---|---|
+| `es-PE/` | punto de partida (referencia) |
+| `en/` | borrador adaptado, **sin revisión nativa** (ver issue "Revisión nativa: inglés") |
+| `ru/` | borrador adaptado, **sin revisión nativa** (ver issue "Revisión nativa: ruso"); aún sin `ui.json` |
 
 ## Formato
 

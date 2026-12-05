@@ -1,21 +1,22 @@
 #!/usr/bin/env node
-// Exports the current es-PE texts of the (private) Dota Recap app as flat JSON files in texts/es-PE/.
-// Usage: node scripts/export-es-pe.mjs /path/to/dota-recap
+// Exports the current texts of one language pack of the (private) Dota Recap app as flat JSON files in texts/es-PE/.
+// Usage: node scripts/export-pack.mjs <lang> /path/to/dota-recap   (lang: es-PE, en, ru ...)
 // Keys are stable: <group>.<family>.<variant>.<field>[.duo|.solo]. Values keep their {placeholders}.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
-const src = resolve(process.argv[2] ?? "");
-if (!process.argv[2]) {
-  console.error("usage: node scripts/export-es-pe.mjs <path to the app repo>");
+const lang = process.argv[2];
+const src = resolve(process.argv[3] ?? "");
+if (!lang || !process.argv[3]) {
+  console.error("usage: node scripts/export-pack.mjs <lang> <path to the app repo>");
   process.exit(1);
 }
-const out = new URL("../texts/es-PE/", import.meta.url);
+const out = new URL(`../texts/${lang}/`, import.meta.url);
 mkdirSync(out, { recursive: true });
 
-const pack = (await import(pathToFileURL(join(src, "app/public/jokes/es-PE/index.js")).href)).default;
-const { OUTRO_PHRASES } = await import(pathToFileURL(join(src, "app/public/jokes/es-PE/outro.js")).href);
+const pack = (await import(pathToFileURL(join(src, `app/public/jokes/${lang}/index.js`)).href)).default;
+const { OUTRO_PHRASES } = await import(pathToFileURL(join(src, `app/public/jokes/${lang}/outro.js`)).href);
 
 /** Flatten nested objects/arrays to dotted keys; { duo, solo } objects become .duo / .solo. */
 function flat(prefix, value, into = {}) {
@@ -37,10 +38,13 @@ const grab = (re) => {
 };
 const ui = grab(/const UI = (\{[\s\S]*?\n\})\[lang\];/);
 const faq = grab(/const FAQ = (\{[\s\S]*?\n\});/);
+const uiLang = { "es-PE": "es", en: "en" }[lang];
 const uiFlat = {};
-for (const [k, v] of Object.entries(ui.es)) uiFlat[`ui.${k}`] = typeof v === "function" ? v("{m}") : v;
-flat("faq", faq.es, uiFlat);
+if (uiLang) {
+for (const [k, v] of Object.entries(ui[uiLang])) uiFlat[`ui.${k}`] = typeof v === "function" ? v("{m}") : v;
+flat("faq", faq[uiLang], uiFlat);
 write("ui.json", uiFlat);
+}
 
 // 2) Reel labels: the structural copy of every slide pattern + number/word formats.
 const reel = {};
