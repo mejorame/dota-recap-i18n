@@ -1,7 +1,7 @@
 {
  "lang": "es-PE",
  "exportedFrom": "app/public/jokes",
- "slots": 498,
+ "slots": 496,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -9039,7 +9039,7 @@
    ]
   },
   {
-   "id": "text.landing.strings.tagline",
+   "id": "text.landing.taglines",
    "slide": "ui_landing",
    "slideTypes": [],
    "field": "text",
@@ -9054,11 +9054,29 @@
      "text": {
       "both": "Tu año en Dota ya está listo"
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Tu 2026 en Dota, listo para ver"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Ya llegó lo tuyo"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Pasa, que ya salió"
+     }
     }
    ]
   },
   {
-   "id": "text.landing.strings.lead",
+   "id": "text.landing.leads",
    "slide": "ui_landing",
    "slideTypes": [],
    "field": "text",
@@ -9071,31 +9089,25 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tu Dota Recap 2026 ya está listo.\nEntra con Steam y mira lo que dejó tu año."
+      "both": "Algo te estaba esperando este 2026.\nEntra con Steam."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Entra y mira lo que dejó tu año."
+      "both": "Ya está tu Dota Recap.\nEntra y mira cómo te fue."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Tu año en Dota ya salió.\nEntra con Steam a verlo."
+      "both": "Tu 2026 ya quedó guardado.\nEntra con Steam a verlo."
      }
     },
     {
      "letter": "D",
      "text": {
-      "both": "Ya está tu Dota Recap.\nEntra y mira cómo te fue."
-     }
-    },
-    {
-     "letter": "E",
-     "text": {
-      "both": "Algo te estaba esperando este 2026.\nEntra con Steam."
+      "both": "Preparamos algo con tu Dota.\nEntra con Steam y pasa a verlo."
      }
     }
    ]
@@ -9165,92 +9177,6 @@
      "letter": "C",
      "text": {
       "both": "Hecho en {org}. No estamos afiliados a Valve. Dota 2 es una marca de Valve Corporation. Datos de OpenDota y la Steam Web API."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.siteTitle",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Dota Recap 2026 · Tu año en Dota ya está listo"
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "Dota Recap 2026 · Entra y mira lo que dejó tu año"
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "both": "Dota Recap 2026 · Tu recap te está esperando"
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "both": "Dota Recap 2026 · Ya salió tu Dota Recap"
-     }
-    },
-    {
-     "letter": "E",
-     "text": {
-      "both": "Dota Recap 2026 · Tu 2026 en Dota, listo para ver"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.siteDescription",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Tu Dota Recap 2026 ya está listo. Entra y mira lo que dejó tu año."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "Tu año en Dota ya salió. Entra y míralo."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "both": "Ya está listo tu Dota Recap 2026. ¿Te animas a verlo?"
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "both": "Entra con Steam y mira lo que dejó tu 2026 en Dota."
-     }
-    },
-    {
-     "letter": "E",
-     "text": {
-      "both": "Tu 2026 en Dota te está esperando."
      }
     }
    ]
@@ -9346,43 +9272,6 @@
      "letter": "A",
      "text": {
       "both": "Jugador"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.cardHeadline",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "TU RECAP\nYA SALIÓ"
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "TU AÑO\nYA SALIÓ"
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "both": "ENTRA Y\nMÍRALO"
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "both": "YA ESTÁ\nTU RECAP"
      }
     }
    ]
@@ -9939,44 +9828,6 @@
    ]
   },
   {
-   "id": "text.app.tagline",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/app.js",
-    "en": "public/app.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Tu año en Dota ya está listo"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.app.lead",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/app.js",
-    "en": "public/app.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Tu Dota Recap 2026 ya está listo.\nEntra con Steam y mira lo que dejó tu año."
-     }
-    }
-   ]
-  },
-  {
    "id": "text.app.signin",
    "slide": "ui_interface",
    "slideTypes": [],
@@ -10124,6 +9975,63 @@
      "letter": "A",
      "text": {
       "both": "No pudimos cargar tus amigos. Recarga para intentar de nuevo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.partialRetrying",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos ver con quién jugaste (OpenDota no respondió). Reintentando…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.partialStopped",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos ver con quién jugaste (OpenDota no respondió)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.retry",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Reintentar"
      }
     }
    ]

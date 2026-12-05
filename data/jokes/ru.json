@@ -1,7 +1,7 @@
 {
  "lang": "ru",
  "exportedFrom": "app/public/jokes",
- "slots": 525,
+ "slots": 523,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -9767,7 +9767,7 @@
    ]
   },
   {
-   "id": "text.landing.strings.tagline",
+   "id": "text.landing.taglines",
    "slide": "ui_landing",
    "slideTypes": [],
    "field": "text",
@@ -9782,11 +9782,29 @@
      "text": {
       "both": "Твой год в Доте уже готов"
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Твой 2026 в Доте, можно смотреть"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Твоё уже пришло"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Заходи, уже вышло"
+     }
     }
    ]
   },
   {
-   "id": "text.landing.strings.lead",
+   "id": "text.landing.leads",
    "slide": "ui_landing",
    "slideTypes": [],
    "field": "text",
@@ -9799,7 +9817,25 @@
     {
      "letter": "A",
      "text": {
-      "both": "Твой Dota Recap 2026 уже готов.\nЗаходи через Steam и посмотри, что оставил тебе год."
+      "both": "Что-то ждало тебя в этом 2026-м.\nЗаходи через Steam."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Твой Dota Recap уже здесь.\nЗаходи и смотри, как всё прошло."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Твой 2026 уже сохранён.\nЗаходи через Steam и посмотри."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Мы кое-что сделали из твоей Доты.\nЗаходи через Steam и загляни."
      }
     }
    ]
@@ -9857,44 +9893,6 @@
      "letter": "A",
      "text": {
       "both": "Проект {org}, не связан с Valve. Dota 2 — товарный знак Valve Corporation. Данные OpenDota и Steam Web API."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.siteTitle",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Dota Recap 2026 · Твой год в Доте уже готов"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.siteDescription",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Твой Dota Recap 2026 уже готов. Заходи и посмотри, что оставил тебе год."
      }
     }
    ]
@@ -9990,25 +9988,6 @@
      "letter": "A",
      "text": {
       "both": "Игрок"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.cardHeadline",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "ТВОЙ РЕКАП\nУЖЕ ТУТ"
      }
     }
    ]
@@ -10565,44 +10544,6 @@
    ]
   },
   {
-   "id": "text.app.tagline",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/app.js",
-    "en": "public/app.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Твой год в Доте уже готов"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.app.lead",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/app.js",
-    "en": "public/app.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Твой Dota Recap 2026 уже готов.\nЗаходи через Steam и посмотри, что оставил тебе год."
-     }
-    }
-   ]
-  },
-  {
    "id": "text.app.signin",
    "slide": "ui_interface",
    "slideTypes": [],
@@ -10750,6 +10691,63 @@
      "letter": "A",
      "text": {
       "both": "Не получилось загрузить друзей. Обнови страницу."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.partialRetrying",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не удалось узнать, с кем ты играл (OpenDota не ответил). Пробуем снова..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.partialStopped",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не удалось узнать, с кем ты играл (OpenDota не ответил)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.retry",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Повторить"
      }
     }
    ]

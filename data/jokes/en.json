@@ -8986,7 +8986,7 @@
    ]
   },
   {
-   "id": "text.landing.strings.tagline",
+   "id": "text.landing.taglines",
    "slide": "ui_landing",
    "slideTypes": [],
    "field": "text",
@@ -9001,11 +9001,29 @@
      "text": {
       "both": "Your year in Dota is ready"
      }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Your 2026 in Dota, ready to see"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Yours just arrived"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Come in, it's out"
+     }
     }
    ]
   },
   {
-   "id": "text.landing.strings.lead",
+   "id": "text.landing.leads",
    "slide": "ui_landing",
    "slideTypes": [],
    "field": "text",
@@ -9018,7 +9036,25 @@
     {
      "letter": "A",
      "text": {
-      "both": "Your Dota Recap 2026 is ready.\nSign in with Steam and see what your year left behind."
+      "both": "Something was waiting for you this 2026.\nSign in with Steam."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Your Dota Recap is here.\nCome in and see how it went."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Your 2026 is saved.\nSign in with Steam to see it."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "We made something with your Dota.\nSign in with Steam and take a look."
      }
     }
    ]
@@ -9076,44 +9112,6 @@
      "letter": "A",
      "text": {
       "both": "A {org} project. Not affiliated with Valve. Dota 2 is a trademark of Valve Corporation. Data from OpenDota and the Steam Web API."
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.siteTitle",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Dota Recap 2026 · Your year in Dota is ready"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.siteDescription",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Your Dota Recap 2026 is ready. Come in and see what your year left behind."
      }
     }
    ]
@@ -9209,25 +9207,6 @@
      "letter": "A",
      "text": {
       "both": "Player"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.landing.cardHeadline",
-   "slide": "ui_landing",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/share.ts",
-    "en": "src/share.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "YOUR RECAP\nIS OUT"
      }
     }
    ]
@@ -9784,44 +9763,6 @@
    ]
   },
   {
-   "id": "text.app.tagline",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/app.js",
-    "en": "public/app.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Your year in Dota is ready"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.app.lead",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/app.js",
-    "en": "public/app.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Your Dota Recap 2026 is ready.\nSign in with Steam and see what your year left behind."
-     }
-    }
-   ]
-  },
-  {
    "id": "text.app.signin",
    "slide": "ui_interface",
    "slideTypes": [],
@@ -9969,6 +9910,63 @@
      "letter": "A",
      "text": {
       "both": "Could not load your friends. Reload to try again."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.partialRetrying",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "We could not see who you played with (OpenDota did not answer). Retrying..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.partialStopped",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "We could not see who you played with (OpenDota did not answer)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.retry",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Retry"
      }
     }
    ]
@@ -11868,7 +11866,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Short-lived caches of public match data (about 1 hour) and rate-limit counters."
+      "both": "Usage statistics"
      }
     }
    ]
@@ -11887,7 +11885,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Donations"
+      "both": ": for each action (sign-in, building a recap, an update, a video render) we keep one line with the date, your public Dota account id (the same number that is in the recap links, not your SteamID), the recap id, language, how long it took and how many Steam / OpenDota calls it needed. It is used only to run and pay for the service. No IP address or browser data is stored in it, and there is no tracking script."
      }
     }
    ]
@@ -11906,7 +11904,7 @@
     {
      "letter": "A",
      "text": {
-      "both": ": payments are handled by"
+      "both": "Short-lived caches of public match data (about 1 hour) and rate-limit counters."
      }
     }
    ]
@@ -11925,7 +11923,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Polar"
+      "both": "Donations"
      }
     }
    ]
@@ -11944,7 +11942,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "(merchant of record). We keep the order (Steam account id, recap id, amount, status) and your email, used only to send you your video."
+      "both": ": payments are handled by"
      }
     }
    ]
@@ -11963,7 +11961,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "not"
+      "both": "Polar"
      }
     }
    ]
@@ -11982,7 +11980,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "sell data or use ads or third-party trackers."
+      "both": "(merchant of record). We keep the order (Steam account id, recap id, amount, status) and your email, used only to send you your video."
      }
     }
    ]
@@ -12001,7 +11999,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Where the data comes from"
+      "both": "not"
      }
     }
    ]
@@ -12020,7 +12018,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Steam Web API"
+      "both": "sell data or use ads or third-party trackers."
      }
     }
    ]
@@ -12039,7 +12037,7 @@
     {
      "letter": "A",
      "text": {
-      "both": ": your public profile, friend list and avatars."
+      "both": "Where the data comes from"
      }
     }
    ]
@@ -12058,7 +12056,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "OpenDota"
+      "both": "Steam Web API"
      }
     }
    ]
@@ -12077,7 +12075,7 @@
     {
      "letter": "A",
      "text": {
-      "both": ": public Dota 2 match history. If \"Expose Public Match Data\" is off in Dota 2, we cannot see your matches."
+      "both": ": your public profile, friend list and avatars."
      }
     }
    ]
@@ -12096,7 +12094,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Hosting"
+      "both": "OpenDota"
      }
     }
    ]
@@ -12115,7 +12113,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "The site runs on Cloudflare (Workers, KV, D1, R2, Browser Rendering). Cloudflare processes requests on our behalf."
+      "both": ": public Dota 2 match history. If \"Expose Public Match Data\" is off in Dota 2, we cannot see your matches."
      }
     }
    ]
@@ -12134,7 +12132,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Deleting your data or contacting us"
+      "both": "Hosting"
      }
     }
    ]
@@ -12153,7 +12151,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Use the feedback form in the reel (choose \"other\" or \"bug\") and include your recap link. We will delete the recap, feedback or video you point at."
+      "both": "The site runs on Cloudflare (Workers, KV, D1, R2, Browser Rendering). Cloudflare processes requests on our behalf."
      }
     }
    ]
@@ -12172,7 +12170,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Trademarks"
+      "both": "Deleting your data or contacting us"
      }
     }
    ]
@@ -12191,13 +12189,51 @@
     {
      "letter": "A",
      "text": {
-      "both": "Dota Recap is not affiliated with or endorsed by Valve Corporation. Dota 2 is a registered trademark of Valve Corporation. Steam and the Steam logo are trademarks of Valve Corporation."
+      "both": "Use the feedback form in the reel (choose \"other\" or \"bug\") and include your recap link. We will delete the recap, feedback or video you point at."
      }
     }
    ]
   },
   {
    "id": "text.privacy.34",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Trademarks"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.35",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap is not affiliated with or endorsed by Valve Corporation. Dota 2 is a registered trademark of Valve Corporation. Steam and the Steam logo are trademarks of Valve Corporation."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.36",
    "slide": "ui_privacy",
    "slideTypes": [],
    "field": "text",
