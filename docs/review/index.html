@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisión de chistes · Dota Recap</title>
+<meta name="description" content="Revisa los chistes de Dota Recap en tu idioma con clics. Tu revisión llega como un issue de GitHub.">
+<link rel="stylesheet" href="review.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <h1 id="title">Revisión de chistes</h1>
+    <div class="ctl">
+      <select id="lang" aria-label="Idioma / Language"></select>
+      <button id="uiLang" class="ghost" type="button">EN</button>
+    </div>
+  </div>
+  <div class="prog" aria-live="polite">
+    <div class="track"><div id="fill"></div></div>
+    <span id="progText"></span>
+  </div>
+</header>
+
+<main id="app">
+  <section id="intro" class="intro"></section>
+  <div class="filters">
+    <label><input type="checkbox" id="onlyPending"> <span id="lblPending"></span></label>
+    <label><input type="checkbox" id="showTokens"> <span id="lblTokens"></span></label>
+  </div>
+  <div id="slides"></div>
+  <section class="send">
+    <h2 id="sendTitle"></h2>
+    <p id="sendHelp"></p>
+    <div class="row">
+      <button id="submit" class="primary" type="button"></button>
+      <button id="download" type="button"></button>
+      <button id="reset" class="ghost" type="button"></button>
+    </div>
+    <p id="msg" class="msg" role="status"></p>
+  </section>
+</main>
+<footer>
+  <p id="foot"></p>
+</footer>
+<script src="review.js"></script>
+</body>
+</html>

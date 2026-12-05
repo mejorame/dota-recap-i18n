@@ -1,0 +1,40 @@
+name: "Revisión de chistes"
+description: "Tu revisión de los chistes de un idioma. Normalmente la crea la app de revisión (docs/review), no hace falta llenarla a mano."
+title: "[Revisión] Revisión de chistes"
+labels: ["joke-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Esta revisión la genera la [app de revisión de chistes](https://mejorame.github.io/dota-recap-i18n/docs/review/) (o abriendo `docs/review/index.html` desde un servidor local). Lo que envíes se publica con licencia **CC BY 4.0**. **No pongas datos personales.**
+        Si el JSON es muy largo, la app lo copia al portapapeles: pégalo en el campo «JSON».
+  - type: dropdown
+    id: language
+    attributes:
+      label: Idioma / Language
+      options:
+        - es-PE
+        - es-CL
+        - es-AR
+        - es-MX
+        - es-419
+        - en
+        - pt-BR
+        - ru
+        - zh-CN
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Resumen (lo lee una persona)
+      description: "Lo escribe la app: qué descartas y qué arreglas. Puedes añadir comentarios generales aquí."
+  - type: textarea
+    id: json
+    attributes:
+      label: JSON de la revisión (lo lee un agente)
+      description: "Formato: {\"v\":1,\"lang\":\"es-PE\",\"ok\":[\"slot.A\"],\"drop\":[\"slot.B\"],\"fix\":{\"slot.C\":\"texto propuesto\"}}"
+      render: json
+    validations:
+      required: true

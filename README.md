@@ -1,5 +1,8 @@
 # Dota Recap: textos, traducciones y feedback
 
+> **What:** repo público de textos, traducciones y feedback de Dota Recap, con una app estática para revisar chistes por idioma ([`docs/review/`](docs/review/)).
+> **Next:** probar la app con 1-2 revisores nativos (en y ru), activar GitHub Pages (main / root) y correr el prompt de [`docs/review/README.md`](docs/review/README.md) sobre su primer issue `joke-review`.
+
 **Español** | [English](#english)
 
 ## ¿Qué es Dota Recap?
@@ -17,7 +20,7 @@ El código de la app es privado. **Este repo es público** y sirve para que cual
 lo que no es código:
 
 - **Textos y traducciones**: los textos de la web y del reel ([`texts/`](texts/)).
-- **Chistes**: ideas nuevas y cambios, para tu país ([`docs/slides.md`](docs/slides.md) explica cuándo sale cada slide).
+- **Chistes**: revísalos con clics en la [app de revisión](docs/review/) (en tu idioma), o propón ideas nuevas y cambios, para tu país ([`docs/slides.md`](docs/slides.md) explica cuándo sale cada slide).
 - **Música**: las 23 canciones ([`docs/musica.md`](docs/musica.md)) y las probabilidades por país ([`docs/ODDS.md`](docs/ODDS.md)).
 - **Problemas de la web**.
 

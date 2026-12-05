@@ -1,0 +1,2288 @@
+{
+ "lang": "en",
+ "exportedFrom": "app/public/jokes",
+ "slots": 104,
+ "placeholders": {
+  "F": "Sam",
+  "M": "Ale",
+  "SHARED": "gg",
+  "TOXIC": "noob",
+  "X": "Alex",
+  "Y": "Jordan",
+  "brag_who": "Ale",
+  "break_avg_pl": "40 games",
+  "break_mine_pl": "40 games",
+  "break_theirs_pl": "40 games",
+  "break_together": "3",
+  "charity": "a GoFundMe",
+  "climb_who": "Sam",
+  "combo_games_pl": "40 games",
+  "combo_wins_pl": "48 wins",
+  "days_pl": "17 full days",
+  "first_match_year": "2012",
+  "flights_pl": "4 flights",
+  "gap_from": "April 3",
+  "gap_to": "June 19",
+  "grey_hours_pl": "60 hours",
+  "gym_sessions": "212",
+  "hero_games_pl": "40 games",
+  "hero_wins_pl": "48 wins",
+  "hours_fmt": "412",
+  "late_games_pl": "38 games started",
+  "license": "a driver's license",
+  "local_flight": "Las Vegas",
+  "longest_date": "August 14",
+  "loss_streak": "7",
+  "lotr_pl": "12 marathons",
+  "lp_l": "9",
+  "lp_stints": "3",
+  "lp_w": "4",
+  "medal_name": "Archon 3",
+  "mmr_signed": "-180",
+  "mmr_tail": " and gained 12 MMR",
+  "movies_pl": "206 movies",
+  "my_x_games_pl": "40 games",
+  "pair_games": "40",
+  "peak_hour": "2 a.m.",
+  "peak_tilt_hour": "3 a.m.",
+  "pension": "your 401(k)",
+  "people_pl": "14 people",
+  "ranked_pct": "93",
+  "share_pct": "34",
+  "shared_count_pl": "85 times",
+  "stuck_name": "Ale",
+  "stuck_years": "9",
+  "tilt_n": "4",
+  "together_games_pl": "40 games",
+  "total_hours": "5,200",
+  "total_minutes": "24,720",
+  "toxic_count_pl": "85 times",
+  "turbo_pct": "82",
+  "unique_heroes": "87",
+  "unique_heroes_pl": "9 different heroes",
+  "work": "standup",
+  "x_games_pl": "40 games"
+ },
+ "data": [
+  {
+   "id": "intro_duo",
+   "slide": "intro",
+   "slideTypes": [
+    "intro"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "A year of shared suffering"
+     }
+    }
+   ]
+  },
+  {
+   "id": "intro_solo",
+   "slide": "intro",
+   "slideTypes": [
+    "intro"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Your year in the war of the Ancients"
+     }
+    }
+   ]
+  },
+  {
+   "id": "private",
+   "slide": "private",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} keeps their match history private, so we only found {together_games_pl} together. Tell them to turn on \"Expose Public Match Data\" in Dota 2. What are they hiding?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zero",
+   "slide": "zero",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Did you actually play with {F} this year?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zero_outro",
+   "slide": "zero-outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Maybe this time you'll play together"
+     }
+    }
+   ]
+  },
+  {
+   "id": "games_share",
+   "slide": "games",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "That's {share_pct}% of {M}'s entire year of Dota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "games_heroes_many",
+   "slide": "games",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "más de 60 héroes distintos",
+    "en": "more than 60 distinct heroes"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{unique_heroes} different heroes. Hero pool: yes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "games_heroes_few",
+   "slide": "games",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{unique_heroes_pl}. A focused player."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time_lotr",
+   "slide": "time",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 1 maratones de El Señor de los Anillos",
+    "en": "at least 1 Lord of the Rings marathons"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "That's {lotr_pl} of the Lord of the Rings extended edition."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time_minutes",
+   "slide": "time",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 0 maratones de El Señor de los Anillos",
+    "en": "at least 0 Lord of the Rings marathons"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{total_minutes} minutes you're never getting back."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time_days",
+   "slide": "time",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "That's {days_pl}. Or {movies_pl}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cheated_title",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo jugó más con otra persona (cuernos)",
+    "en": "the friend played more with someone else (horns)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} cheated on you with {X}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "loyal_title",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo fue fiel",
+    "en": "the friend stayed faithful"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Loyal to the end"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cheated",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo jugó más con otra persona (cuernos)",
+    "en": "the friend played more with someone else (horns)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{x_games_pl} with {X} vs {pair_games} with you. {F} played with {people_pl} this year."
+     }
+    }
+   ]
+  },
+  {
+   "id": "loyal",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo fue fiel y al menos 2 friend_people",
+    "en": "the friend stayed faithful and at least 2 friend_people"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} played with {people_pl} this year, but you were always the main."
+     }
+    }
+   ]
+  },
+  {
+   "id": "loyal_none",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo fue fiel y como máximo 0 friend_people",
+    "en": "the friend stayed faithful and at most 0 friend_people"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} played with nobody else this year. You're the only one."
+     }
+    }
+   ]
+  },
+  {
+   "id": "loyal_one",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo fue fiel y exactamente 1 friend_people",
+    "en": "the friend stayed faithful and exactly 1 friend_people"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} played with {people_pl} this year, but you were always the main."
+     }
+    }
+   ]
+  },
+  {
+   "id": "youtoo_title",
+   "slide": "youToo",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "You're no saint either"
+     }
+    }
+   ]
+  },
+  {
+   "id": "youtoo",
+   "slide": "youToo",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{my_x_games_pl} with {Y}. {F} didn't know... until now."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words_stamp_shared",
+   "slide": "words",
+   "slideTypes": [
+    "words"
+   ],
+   "field": "stamp",
+   "mode": "duo",
+   "condition": {
+    "es": "hay una palabra que dijeron los dos",
+    "en": "there is a word both said"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "THE DUO'S OFFICIAL LANGUAGE"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words_stamp",
+   "slide": "words",
+   "slideTypes": [
+    "words"
+   ],
+   "field": "stamp",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "WORD OF THE YEAR"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words_me",
+   "slide": "words",
+   "slideTypes": [
+    "words"
+   ],
+   "field": "title",
+   "mode": "both",
+   "condition": {
+    "es": "la palabra más tóxica la dijo el jugador",
+    "en": "the most toxic word was said by the player"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{M}'s word of the year: {TOXIC}, {toxic_count_pl}.",
+      "solo": "Your word of the year: {TOXIC}, {toxic_count_pl}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words_friend",
+   "slide": "words",
+   "slideTypes": [
+    "words"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "la palabra más tóxica la dijo el amigo",
+    "en": "the most toxic word was said by the friend"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F}'s word of the year: {TOXIC}, {toxic_count_pl}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words_shared",
+   "slide": "words",
+   "slideTypes": [
+    "words"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "hay una palabra que dijeron los dos",
+    "en": "there is a word both said"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "The word you two said most: {SHARED}, {shared_count_pl}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "slide": "compare",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "And you chose Dota. Every single time."
+     }
+    }
+   ]
+  },
+  {
+   "id": "partner_more",
+   "slide": "partner",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "más de 2 horas juntos por noche",
+    "en": "more than 2 hours together per night"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "More than the average couple spends together. Does your partner know about {F}?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "partner_less",
+   "slide": "partner",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Less than the average couple. Your partner is still winning... for now."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_uni",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 5400 horas de juego (equivale a carrera)",
+    "en": "at least 5400 hours played (degree equivalent)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "You could have finished a whole college degree. But no: Dota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_tech",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 2160 horas de juego (equivale a carrera)",
+    "en": "at least 2160 hours played (degree equivalent)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Enough to finish a trade-school diploma. Your parents would be thrilled."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_sem",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 540 horas de juego (equivale a carrera)",
+    "en": "at least 540 hours played (degree equivalent)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Of study. You could have had a degree. You chose Dota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_low",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Graduated with honors. In Dota, not in college."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gym_150",
+   "slide": "gym",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 150 sesiones de gym (horas / 2)",
+    "en": "at least 150 gym sessions (hours / 2)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{gym_sessions} gym sessions missed. At this age it's not 'gamer back' anymore, it's chronic lower back pain."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gym_50",
+   "slide": "gym",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 50 sesiones de gym (horas / 2)",
+    "en": "at least 50 gym sessions (hours / 2)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "The only cardio you two got was when they broke your barracks at minute 60.",
+      "solo": "The only cardio you got was when they broke your barracks at minute 60."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gym_low",
+   "slide": "gym",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "menos de 50 sesiones de gym (horas / 2)",
+    "en": "fewer than 50 gym sessions (hours / 2)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Not even enough to pay the gym sign-up fee."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_60",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 60% de victorias",
+    "en": "at least 60% win rate"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Certified smurfs. Valve, look away.",
+      "solo": "Certified smurf. Valve, look away."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_54",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 54% de victorias",
+    "en": "at least 54% win rate"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "More wins than losses. The duo works.",
+      "solo": "More wins than losses. You're doing something right."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_50",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 50% de victorias",
+    "en": "at least 50% win rate"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Barely positive. A coin flip, but it landed your way."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_47",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 47% de victorias",
+    "en": "at least 47% win rate"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Perfectly balanced, as all things should be."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_40",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 40% de victorias",
+    "en": "at least 40% win rate"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "The enemy team loved it when you two queued together.",
+      "solo": "The enemy team loved getting you in their lobby."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_0",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Maybe next year try playing separately.",
+      "solo": "Maybe next year try another game."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_turbo",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 70% de partidas en Turbo",
+    "en": "at least 70% of games in Turbo"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{turbo_pct}% Turbo. Confirmed: you're both past 28 and can't commit to a one-hour game.",
+      "solo": "{turbo_pct}% Turbo. Confirmed: you're past 28 and can't commit to a one-hour game."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_ranked",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 90% de partidas ranked y el modo más jugado es \"ranked\"",
+    "en": "at least 90% of games ranked and the most played mode is \"ranked\""
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{ranked_pct}% ranked. You're here to suffer, not to have fun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_ranked_hard",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "el modo más jugado es \"ranked\" y al menos 0.8 proporción ranked",
+    "en": "the most played mode is \"ranked\" and at least 0.8 ranked share"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Pure ranked. You're here to suffer, not to have fun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_ranked_soft",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "el modo más jugado es \"ranked\"",
+    "en": "the most played mode is \"ranked\""
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Mostly ranked, with the occasional turbo for mental health."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_most_turbo",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "el modo más jugado es \"turbo\"",
+    "en": "the most played mode is \"turbo\""
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "More turbo than ranked. Fear of losing MMR detected."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_most_lp",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "el modo más jugado es \"lowPriority\"",
+    "en": "the most played mode is \"lowPriority\""
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "More low priority than anything else. Permanent residents of Dota jail.",
+      "solo": "More low priority than anything else. Permanent resident of Dota jail."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_most_normal",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "el modo más jugado es \"unranked\"",
+    "en": "the most played mode is \"unranked\""
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "More unranked than ranked. Practicing for what, exactly?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lowprio_multi",
+   "slide": "lowprio",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "más de 1 temporadas en low priority",
+    "en": "more than 1 low-priority stints"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "You two landed in Dota jail {lp_stints} times. Who did you report, and who got caught in the crossfire? Record behind bars: {lp_w}W {lp_l}L.",
+      "solo": "{lp_stints} trips to Dota jail. Repeat offender. Record behind bars: {lp_w}W {lp_l}L."
+     }
+    }
+   ]
+  },
+  {
+   "id": "lowprio_one",
+   "slide": "lowprio",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "One stint in Dota jail. In a party, if one goes down, everyone goes down. Record behind bars: {lp_w}W {lp_l}L.",
+      "solo": "One stint in Dota jail. Somebody misbehaved. Record behind bars: {lp_w}W {lp_l}L."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mmr_down",
+   "slide": "mmr",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "menos de 0 MMR del año",
+    "en": "fewer than 0 MMR change over the year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{mmr_signed} MMR. Donated to the community. Not even {charity} is this generous."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mmr_up",
+   "slide": "mmr",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 0 MMR del año",
+    "en": "at least 0 MMR change over the year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{mmr_signed} MMR. Earned together (more or less).",
+      "solo": "{mmr_signed} MMR. Earned this year (more or less)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "streak_tilt",
+   "slide": "streaks",
+   "slideTypes": [
+    "streaks"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 5 peor racha perdedora",
+    "en": "at least 5 worst losing streak"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "You lost {loss_streak} in a row and still hit \"Find match\". Respect."
+     }
+    }
+   ]
+  },
+  {
+   "id": "streak_calm",
+   "slide": "streaks",
+   "slideTypes": [
+    "streaks"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Never tilted for long. Suspicious."
+     }
+    }
+   ]
+  },
+  {
+   "id": "streak_solo",
+   "slide": "streaks",
+   "slideTypes": [
+    "streaks"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Every streak ends. Some sooner than others."
+     }
+    }
+   ]
+  },
+  {
+   "id": "late_night_tilt",
+   "slide": "late_night_tilt",
+   "slideTypes": [
+    "big",
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 3 racha perdedora de madrugada",
+    "en": "at least 3 late-night losing streak"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "You lost {tilt_n} in a row at {peak_tilt_hour} and still queued 'one more to end on a win'."
+     }
+    }
+   ]
+  },
+  {
+   "id": "combo_works",
+   "slide": "combo",
+   "slideTypes": [
+    "heroes"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 0.5 victorias del combo de héroes (0-1)",
+    "en": "at least 0.5 hero-combo win rate (0-1)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{combo_games_pl}, {combo_wins_pl}. It works."
+     }
+    }
+   ]
+  },
+  {
+   "id": "combo_fails",
+   "slide": "combo",
+   "slideTypes": [
+    "heroes"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "menos de 0.5 victorias del combo de héroes (0-1)",
+    "en": "fewer than 0.5 hero-combo win rate (0-1)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{combo_games_pl}, {combo_wins_pl}. It doesn't work. And you keep doing it anyway."
+     }
+    }
+   ]
+  },
+  {
+   "id": "goto",
+   "slide": "goto",
+   "slideTypes": [
+    "heroes"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{hero_games_pl}, {hero_wins_pl}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "heroes_solo",
+   "slide": "heroes",
+   "slideTypes": [
+    "heroes"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{hero_games_pl} and {hero_wins_pl} with your favorite."
+     }
+    }
+   ]
+  },
+  {
+   "id": "deaths_duo",
+   "slide": "deaths",
+   "slideTypes": [
+    "versus",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "About {grey_hours_pl} staring at the grey screen, between the two of you.",
+      "solo": "About {grey_hours_pl} of grey screen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "schedule_night",
+   "slide": "schedule",
+   "slideTypes": [
+    "bars",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "hora pico: night",
+    "en": "peak time of day: night"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Peak hour: {peak_hour}. Tomorrow there's {work} at 9 AM and you both chose to ignore it.",
+      "solo": "Peak hour: {peak_hour}. Tomorrow there's {work} at 9 AM and you chose to ignore it."
+     }
+    }
+   ]
+  },
+  {
+   "id": "schedule_evening",
+   "slide": "schedule",
+   "slideTypes": [
+    "bars",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "hora pico: evening",
+    "en": "peak time of day: evening"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "From {work} straight to Dota. From paid stress to free stress."
+     }
+    }
+   ]
+  },
+  {
+   "id": "schedule_morning",
+   "slide": "schedule",
+   "slideTypes": [
+    "bars",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "hora pico: morning",
+    "en": "peak time of day: morning"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Don't you two have jobs?",
+      "solo": "Don't you have a job?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schedule_afternoon",
+   "slide": "schedule",
+   "slideTypes": [
+    "bars",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "hora pico: afternoon",
+    "en": "peak time of day: afternoon"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Your boss wants a word."
+     }
+    }
+   ]
+  },
+  {
+   "id": "schedule_late_count",
+   "slide": "schedule",
+   "slideTypes": [
+    "bars",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 0.25% de partidas de madrugada (0-6 a. m.)",
+    "en": "at least 0.25% of games started 0-6 a.m."
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{late_games_pl} started between midnight and 6 AM. Go to sleep."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_friend_never",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: el amigo jugó con otros y nunca volvieron",
+    "en": "break-up: the friend played with others and they never came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} played {break_theirs_pl} that month, only {break_together} with you. And it was never the same."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_friend_back",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: el amigo jugó con otros y volvieron a jugar juntos",
+    "en": "break-up: the friend played with others and they came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} played {break_theirs_pl} that month, only {break_together} with you. But you came back. Love in the time of Dota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_me_never",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: el jugador jugó con otros y nunca volvieron",
+    "en": "break-up: the player played with others and they never came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "You played {break_mine_pl} that month, only {break_together} with {F}. Who left who? And it was never the same."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_me_back",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: el jugador jugó con otros y volvieron a jugar juntos",
+    "en": "break-up: the player played with others and they came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "You played {break_mine_pl} that month, only {break_together} with {F}. Who left who? But you came back. Love in the time of Dota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_drop_never",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: cayeron ambos y nunca volvieron",
+    "en": "break-up: both dropped and they never came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "From about {break_avg_pl} a month together to just {break_together}. And it was never the same."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_drop_back",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: cayeron ambos y volvieron a jugar juntos",
+    "en": "break-up: both dropped and they came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "From about {break_avg_pl} a month together to just {break_together}. But you came back. Love in the time of Dota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gap",
+   "slide": "gap",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "From {gap_from} to {gap_to}. Looks like someone found a life... or you got benched."
+     }
+    }
+   ]
+  },
+  {
+   "id": "longest_win",
+   "slide": "longest",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "la partida más larga se ganó",
+    "en": "the longest game was won"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{longest_date}. You won it. Worth it."
+     }
+    }
+   ]
+  },
+  {
+   "id": "longest_loss",
+   "slide": "longest",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "la partida más larga se perdió",
+    "en": "the longest game was lost"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{longest_date}. You lost it. Brutal."
+     }
+    }
+   ]
+  },
+  {
+   "id": "longest_stamp",
+   "slide": "longest",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "stamp",
+   "mode": "duo",
+   "condition": {
+    "es": "la partida más larga se perdió",
+    "en": "the longest game was lost"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "YOU LOST"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faced_brag",
+   "slide": "faced",
+   "slideTypes": [
+    "versus"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 1 diferencia de victorias al enfrentarse",
+    "en": "at least 1 win difference when facing each other"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{brag_who} gets bragging rights"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rank_climbed",
+   "slide": "rank",
+   "slideTypes": [
+    "medals2"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "más de 0 diferencia de ascenso entre ambos",
+    "en": "more than 0 rank climb difference between both"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{climb_who} climbed more. The other carried, obviously."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rank_same",
+   "slide": "rank",
+   "slideTypes": [
+    "medals2"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Same path. Climbing (or sinking) together."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rank_up",
+   "slide": "rank",
+   "slideTypes": [
+    "medals"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "más de 0 ascenso de rango en lobbies",
+    "en": "more than 0 rank climb in lobbies"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "You climbed, judging by the lobbies you got."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rank_down",
+   "slide": "rank",
+   "slideTypes": [
+    "medals"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "menos de 0 ascenso de rango en lobbies",
+    "en": "fewer than 0 rank climb in lobbies"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "The lobbies got easier. Not a compliment."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rank_stable",
+   "slide": "rank",
+   "slideTypes": [
+    "medals"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Same lobbies all year. Stable. Very stable."
+     }
+    }
+   ]
+  },
+  {
+   "id": "account_age_A",
+   "slide": "account_age",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 10 años jugando",
+    "en": "at least 10 years playing"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Over a decade of Dota. Old enough to worry about {pension}, still tilting over a support."
+     }
+    }
+   ]
+  },
+  {
+   "id": "account_age_B",
+   "slide": "account_age",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "como máximo 2014 año de la primera partida",
+    "en": "at most 2014 year of the first match"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Playing since {first_match_year}. Your Dota accounts are in high school now and you're still fighting over mid.",
+      "solo": "Playing since {first_match_year}. Your Dota account is in high school now and you're still fighting over mid."
+     }
+    }
+   ]
+  },
+  {
+   "id": "lifetime_hours",
+   "slide": "lifetime_hours",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 2000 horas en total",
+    "en": "at least 2000 lifetime hours"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{total_hours} hours in total. You could have done a master's, learned Japanese or at least gotten {license}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "stuck_veteran",
+   "slide": "stuck_veteran",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "veterano estancado en el mismo rango",
+    "en": "stuck veteran"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{stuck_years} years of experience and {stuck_name} is still {medal_name}. Even the slowest corporate ladder moves faster.",
+      "solo": "{stuck_years} years of experience and you're still {medal_name}. Even the slowest corporate ladder moves faster."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_gta",
+   "slide": "satire_gta",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 100 horas jugadas este año y exactamente 2026 año del recap",
+    "en": "at least 100 hours played this year and exactly 2026 recap year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "GTA VI finally came out and you're still playing a 2013 map."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_ai_bkb",
+   "slide": "satire_ai_bkb",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "AI already does your {work}, but it still can't get you to buy BKB on time."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_climate_flights",
+   "slide": "satire_climate",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 150 horas jugadas este año y al menos 1 vuelos equivalentes",
+    "en": "at least 150 hours played this year and at least 1 equivalent flights"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Your carbon footprint this year equals {flights_pl} to {local_flight}. All to feed."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_climate_flights_solo",
+   "slide": "satire_climate",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "al menos 300 horas jugadas este año y al menos 1 vuelos equivalentes",
+    "en": "at least 300 hours played this year and at least 1 equivalent flights"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Your carbon footprint this year equals {flights_pl} to {local_flight}. All to feed."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_climate_glacier",
+   "slide": "satire_climate",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 150 horas jugadas este año",
+    "en": "at least 150 hours played this year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{hours_fmt} hours with the PC at 100%. Congratulations, you melted half a glacier{mmr_tail}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_climate_glacier_solo",
+   "slide": "satire_climate",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "al menos 300 horas jugadas este año",
+    "en": "at least 300 hours played this year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{hours_fmt} hours with the PC at 100%. Congratulations, you melted half a glacier{mmr_tail}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_therapy",
+   "slide": "satire_therapy",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "menos de 50% de victorias y al menos 80 horas jugadas este año",
+    "en": "fewer than 50% win rate and at least 80 hours played this year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{hours_fmt} hours of suffering. An hour of therapy costs less than the years of your life you lost here."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_01",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Same time next year?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_02",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "The queue is still open"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_03",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "One more and we're done"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_04",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "MMR doesn't climb itself"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_05",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "See you in queue"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_06",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "GG. The last one? Lie."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_07",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tomorrow we play, today too"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_08",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "The Ancient won't fall by itself"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_09",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Eh, one more game"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_10",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "This is only the beginning"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_11",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Rematch incoming"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_12",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Get some sleep and come back"
+     }
+    }
+   ]
+  }
+ ]
+}

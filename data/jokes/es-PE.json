@@ -1,0 +1,3934 @@
+{
+ "lang": "es-PE",
+ "exportedFrom": "app/public/jokes",
+ "slots": 115,
+ "placeholders": {
+  "F": "Causa",
+  "M": "Ale",
+  "SHARED": "gg",
+  "TOXIC": "noob",
+  "X": "Fulano",
+  "Y": "Mengano",
+  "brag_who": "Ale",
+  "break_avg_pl": "40 partidas",
+  "break_mine_pl": "40 partidas",
+  "break_month": "Junio",
+  "break_theirs_pl": "40 partidas",
+  "break_together": "3",
+  "charity": "la Teletón",
+  "climb_who": "Causa",
+  "combo_games_pl": "40 partidas",
+  "combo_wins_pl": "48 victorias",
+  "days_pl": "17 días completos",
+  "first_match_year": "2012",
+  "flights_pl": "4 vuelos",
+  "gap_from": "3 de abril",
+  "gap_to": "19 de junio",
+  "grey_hours_pl": "60 horas",
+  "gym_sessions": "212",
+  "hero_games_pl": "40 partidas",
+  "hero_wins_pl": "48 victorias",
+  "hours_fmt": "412",
+  "late_games_count": "38",
+  "license": "brevete",
+  "local_flight": "Cusco",
+  "longest_date": "14 de agosto",
+  "loss_streak": "7",
+  "lp_l": "9",
+  "lp_stints": "3",
+  "lp_w": "4",
+  "medal_name": "Arconte 3",
+  "mmr_signed": "-180",
+  "mmr_tail": " y subieron 12 MMR",
+  "movies_pl": "206 películas",
+  "my_x_games_pl": "40 partidas",
+  "pair_games": "40",
+  "peak_hour": "2 a. m.",
+  "peak_tilt_hour": "3 a. m.",
+  "pension": "la AFP",
+  "people_pl": "14 personas",
+  "ranked_pct": "93",
+  "share_pct": "34",
+  "shared_count_pl": "85 veces",
+  "stuck_name": "Ale",
+  "stuck_years": "9",
+  "tilt_n": "4",
+  "together_games_pl": "40 partidas",
+  "total_hours": "5,200",
+  "total_minutes": "24,720",
+  "toxic_count_pl": "85 veces",
+  "turbo_pct": "82",
+  "unique_heroes": "87",
+  "unique_heroes_pl": "9 héroes distintos",
+  "win_streak": "8",
+  "work": "chamba",
+  "x_games_pl": "40 partidas",
+  "years_playing": "13"
+ },
+ "data": [
+  {
+   "id": "intro_duo",
+   "slide": "intro",
+   "slideTypes": [
+    "intro"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Un año de lloriqueo juntos"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Un año aguantando tus lágrimas"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Te traje el lloriquín del año"
+     }
+    }
+   ]
+  },
+  {
+   "id": "intro_solo",
+   "slide": "intro",
+   "slideTypes": [
+    "intro"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Otro año perdido"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Ya casi llegas a Inmortal"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Un año de ranked, un año de lloriqueo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "private",
+   "slide": "private",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} juega en modo incógnito: solo vimos {together_games_pl} juntos. Que active \"Exponer datos públicos de partidas\" en Dota 2 y ahí hablamos."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Solo vimos {together_games_pl} con {F}: su historial es privado. Que active \"Exponer datos públicos de partidas\" en Dota 2 y vemos el resto."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{F} tiene el historial bajo llave y solo salieron {together_games_pl} juntos. Que active \"Exponer datos públicos de partidas\" en Dota 2, causa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "zero",
+   "slide": "zero",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "¿De verdad jugaste con {F} este año?"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Ni por error cayeron en la misma partida."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{F} y tú: dos desconocidos con Dota instalado."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Cero partidas. ¿Y la amistad dónde quedó?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zero_outro",
+   "slide": "zero-outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Quizás esta vez jueguen juntos"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Quizás el próximo año sí se junten"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Que el próximo año sí sea de los dos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "games_share",
+   "slide": "games",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "El {share_pct}% del Dota de {M} tiene el nombre de {F}."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Eso es el {share_pct}% del año de {M}. El resto lo jugó \"por ahí\"."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{F} aparece en el {share_pct}% de las partidas de {M}. Casi un compañero de cuarto."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "De cada 100 partidas de {M}, {share_pct} fueron con {F}. Eso ya es compromiso."
+     }
+    }
+   ]
+  },
+  {
+   "id": "games_heroes_many",
+   "slide": "games",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "más de 60 héroes distintos",
+    "en": "more than 60 distinct heroes"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{unique_heroes} héroes distintos. El rey de la versatilidad."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{unique_heroes} héroes. Ni tu mamá sabe cuál es tu main."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Probaste {unique_heroes} héroes. Todos, menos el que te hace ganar."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "{unique_heroes} héroes distintos. Tu main es la curiosidad."
+     }
+    }
+   ]
+  },
+  {
+   "id": "games_heroes_few",
+   "slide": "games",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "¿{unique_heroes_pl}? Papiiitoo..."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{unique_heroes_pl}. Tú no cambias, causa."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "{unique_heroes_pl}. El resto de héroes te extraña."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time_lotr",
+   "slide": "time",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 1 maratones de El Señor de los Anillos",
+    "en": "at least 1 Lord of the Rings marathons"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Son {days_pl} de pura partida. Sin ducharse ni dormir."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Eso equivale a {movies_pl}. Ni una con final feliz."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{days_pl} juntos. Hay parejas que no se ven tanto."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Con ese tiempo veían {movies_pl}. Pero no: una más."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time_minutes",
+   "slide": "time",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 0 maratones de El Señor de los Anillos",
+    "en": "at least 0 Lord of the Rings marathons"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Y eso sin contar lo que se demoraron eligiendo héroe."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{total_minutes} minutos. Qué manera tan bonita de perder el tiempo."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{total_minutes} minutos que nadie les va a devolver."
+     }
+    }
+   ]
+  },
+  {
+   "id": "time_days",
+   "slide": "time",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Eso equivale a {days_pl}. O {movies_pl}."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Son {days_pl} sin comer ni dormir. Se nota en la espalda."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Con eso veías {movies_pl}. Pero el Dota tiene mejor final... a veces."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "{days_pl} de tu vida. Bien invertidos... o no."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "solo": "O sea, {movies_pl}. Y ni una con crítica positiva."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cheated_title",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo jugó más con otra persona (cuernos)",
+    "en": "the friend played more with someone else (horns)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} te hizo cachudo con {X}"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{F} te cambió por {X}"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Cuernos confirmados: {F} y {X}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "loyal_title",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo fue fiel",
+    "en": "the friend stayed faithful"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Fiel hasta el final"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "El amor triunfa"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{F} se quedó contigo"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Amor de party, amor de verdad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cheated",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo jugó más con otra persona (cuernos)",
+    "en": "the friend played more with someone else (horns)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} jugó {x_games_pl} con {X} y solo {pair_games} contigo. Eso es una relación abierta."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{pair_games} partidas contigo. {x_games_pl} con {X}. Las cuentas no mienten."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{X} tiene más partidas con {F} que tú. Duele, pero es la verdad."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{x_games_pl} con {X}. {pair_games} contigo. Hay que hablar."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "Además de ti, {F} jugó con {people_pl}. {X} se llevó {x_games_pl}; tú, {pair_games}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "loyal_none",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo fue fiel y como máximo 0 friend_people",
+    "en": "the friend stayed faithful and at most 0 friend_people"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} no tuvo a nadie más fijo este año. Eres el único, mi king."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "El amor triunfa. Parece que eres el indicado, mi king."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Ningún otro fijo en la cola de {F}. Fiel a ti, causa. Qué bonita la lealtad."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{F} no tuvo ojos para nadie más. Eso es amor."
+     }
+    }
+   ]
+  },
+  {
+   "id": "loyal_one",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo fue fiel y exactamente 1 friend_people",
+    "en": "the friend stayed faithful and exactly 1 friend_people"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} jugó con {people_pl} más este año, pero tú siempre fuiste el main."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "El amor triunfa. Parece que eres el indicado, mi king."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Entre tú y {people_pl} más, {F} se quedó contigo. Eso es amor."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{F} tuvo a alguien más en la cola, pero siempre volvió contigo."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "Fiel a ti, causa. Qué bonita la lealtad."
+     }
+    }
+   ]
+  },
+  {
+   "id": "loyal",
+   "slide": "infidelity",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "el amigo fue fiel y al menos 2 friend_people",
+    "en": "the friend stayed faithful and at least 2 friend_people"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} jugó con {people_pl} este año, pero tú siempre fuiste el main."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "El amor triunfa. Parece que eres el indicado, mi king."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Entre {people_pl} para elegir, {F} se quedó contigo. Eso es amor."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{F} jugó con {people_pl} más, pero siempre volvió contigo."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "Fiel a ti, causa. Qué bonita la lealtad."
+     }
+    }
+   ]
+  },
+  {
+   "id": "youtoo_title",
+   "slide": "youToo",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Cachos con cachos se pagan"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Tu cachito con {Y}"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Quien esté libre de cachos, que tire la primera partida"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "El que se ríe de cuernos..."
+     }
+    }
+   ]
+  },
+  {
+   "id": "youtoo",
+   "slide": "youToo",
+   "slideTypes": [
+    "cheat"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{my_x_games_pl} con {Y} y {F} sin saber nada."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{F} ni se imagina que jugaste {my_x_games_pl} con {Y}."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{Y} sabe más de tu Dota que {F}: {my_x_games_pl}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words_stamp_shared",
+   "slide": "words",
+   "slideTypes": [
+    "words"
+   ],
+   "field": "stamp",
+   "mode": "duo",
+   "condition": {
+    "es": "hay una palabra que dijeron los dos",
+    "en": "there is a word both said"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "SU LEMA DEL AÑO"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "LO ÚNICO QUE SE DICEN"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "COMPATIBILIDAD TOTAL"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words_stamp",
+   "slide": "words",
+   "slideTypes": [
+    "words"
+   ],
+   "field": "stamp",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "EL LEMA DEL AÑO"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "LA CAMPEONA DEL CHAT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words_me",
+   "slide": "words",
+   "slideTypes": [
+    "words"
+   ],
+   "field": "title",
+   "mode": "both",
+   "condition": {
+    "es": "la palabra más tóxica la dijo el jugador",
+    "en": "the most toxic word was said by the player"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{TOXIC}, {toxic_count_pl} en boca de {M}. Terapia, ya.",
+      "solo": "{TOXIC}, {toxic_count_pl}. Tu chat necesita terapia."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{M} no se cansó de decir {TOXIC}: {toxic_count_pl}.",
+      "solo": "No te cansaste de escribir {TOXIC}: {toxic_count_pl}."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{TOXIC}, {toxic_count_pl}. {M} tiene un vocabulario... selecto.",
+      "solo": "{TOXIC}, {toxic_count_pl}. Tienes un vocabulario... selecto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words_friend",
+   "slide": "words",
+   "slideTypes": [
+    "words"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "la palabra más tóxica la dijo el amigo",
+    "en": "the most toxic word was said by the friend"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{TOXIC}, {toxic_count_pl} en boca de {F}. Terapia, ya."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{F} no se cansó de decir {TOXIC}: {toxic_count_pl}."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{TOXIC}, {toxic_count_pl}. {F} tiene un vocabulario... selecto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words_shared",
+   "slide": "words",
+   "slideTypes": [
+    "words"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "hay una palabra que dijeron los dos",
+    "en": "there is a word both said"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{SHARED}, {shared_count_pl}. Se entienden sin hablar."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Su palabra en común: {SHARED}, {shared_count_pl}. Qué romántico."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{SHARED}: {shared_count_pl} entre los dos. Ya tienen su propio idioma."
+     }
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "slide": "compare",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Y eligieron Dota. Todas las veces.",
+      "solo": "Y elegiste Dota. Todas las veces."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Y aun así volvieron a darle a buscar partida.",
+      "solo": "Y aun así volviste a darle a buscar partida."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Y nadie les dijo \"ya fue\".",
+      "solo": "Y nadie te dijo \"ya fue\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "partner_more",
+   "slide": "partner",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "más de 2 horas juntos por noche",
+    "en": "more than 2 hours together per night"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Más tiempo del que muchas parejas pasan juntas. Y ni anillo hay."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Más horas con {F} que con tu pareja. Pregunta incómoda: ¿lo saben?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "partner_less",
+   "slide": "partner",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Menos que una pareja promedio. Pero ojo: se acerca."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Menos de lo que pasa una pareja promedio. Todavía hay esperanza para tu relación."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_uni",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 5400 horas de juego (equivale a carrera)",
+    "en": "at least 5400 hours played (degree equivalent)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Podrías haber terminado una carrera universitaria completa. Pero no: Dota."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Una carrera universitaria completa, con tesis incluida. Y tú, con el Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Eso es una carrera entera. Tu mamá lo sabe y no te lo dice."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Con ese tiempo ya tenías un título. Uno de Dota, claro."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_tech",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 2160 horas de juego (equivale a carrera)",
+    "en": "at least 2160 hours played (degree equivalent)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Les alcanzaba para terminar una carrera técnica. Sus papás, felices.",
+      "solo": "Te alcanzaba para terminar una carrera técnica. Tus papás, felices."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Con eso sacaban una carrera técnica. Ustedes eligieron Dota.",
+      "solo": "Con eso sacabas una carrera técnica. Elegiste Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Una carrera técnica en el bolsillo. Pero siguen en la cola.",
+      "solo": "Una carrera técnica en el bolsillo. Pero sigues en la cola."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_sem",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 540 horas de juego (equivale a carrera)",
+    "en": "at least 540 hours played (degree equivalent)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Con ese tiempo, un título estaba a la vuelta de la esquina. Eligieron Dota.",
+      "solo": "Con ese tiempo, un título estaba a la vuelta de la esquina. Elegiste Dota."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Medio título universitario... en Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Los cuadernos quedaron en blanco, pero el MMR está lleno."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Con esas horas ya habrían sacado créditos. Pero no: una más.",
+      "solo": "Con esas horas ya habrías sacado créditos. Pero no: una más."
+     }
+    }
+   ]
+  },
+  {
+   "id": "career_low",
+   "slide": "career",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Con honores en el Dota, no en la universidad."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "No es una carrera, pero igual son horas de práctica."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Horas de estudio de Dota: sobresaliente. Las otras no cuentan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gym_150",
+   "slide": "gym",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 150 sesiones de gym (horas / 2)",
+    "en": "at least 150 gym sessions (hours / 2)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{gym_sessions} sesiones de gym. Pero bueno, la espalda ya se acostumbró a la silla."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gym_50",
+   "slide": "gym",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 50 sesiones de gym (horas / 2)",
+    "en": "at least 50 gym sessions (hours / 2)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Al menos el cardio de correr a la fuente sí lo hicieron.",
+      "solo": "Al menos el cardio de correr a la fuente sí lo hiciste."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gym_low",
+   "slide": "gym",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "menos de 50 sesiones de gym (horas / 2)",
+    "en": "fewer than 50 gym sessions (hours / 2)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ni para la matrícula. Bueno, tampoco te ibas a ir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_60",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 60% de victorias",
+    "en": "at least 60% win rate"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Smurfs certificados. Valve, no mires.",
+      "solo": "Smurf certificado. Valve, no mires."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Esto es sospechoso, Gaben. Muy sospechoso."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Ganando así, Gaben ya los tiene fichados.",
+      "solo": "Ganando así, Gaben ya te tiene fichado."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Más del 60%. ¿Seguro que son dos y no un smurf?",
+      "solo": "Más del 60%. ¿Seguro que no es otra cuenta?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_54",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 54% de victorias",
+    "en": "at least 54% win rate"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Más victorias que derrotas. El dúo funciona.",
+      "solo": "Más victorias que derrotas. Algo estás haciendo bien."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Ganan más de lo que pierden. Milagro.",
+      "solo": "Ganas más de lo que pierdes. Milagro."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Winrate positivo. Pocos pueden decir lo mismo."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Más del 54%. Juntos funcionan, separados quién sabe.",
+      "solo": "Más del 54%. Estás en tu mejor versión."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_50",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 50% de victorias",
+    "en": "at least 50% win rate"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Cara o sello, y les salió cara.",
+      "solo": "Cara o sello, y te salió cara."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Ganan casi tanto como pierden. Casi.",
+      "solo": "Ganas casi tanto como pierdes. Casi."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "50% y un poquito más. Tampoco es para tanto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_47",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 47% de victorias",
+    "en": "at least 47% win rate"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu plan definitivamente está funcionando. (guiño)"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Perdiendo un poquito para que {F} no se vaya. Buen plan.",
+      "solo": "Ganas lo justo para no dejar de intentarlo. Buen plan."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Casi 50%: perder juntos también es compañía.",
+      "solo": "Casi 50%: perder también enseña. Dicen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_40",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 40% de victorias",
+    "en": "at least 40% win rate"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Los rivales los esperaban con los brazos abiertos.",
+      "solo": "Los rivales te recibían con los brazos abiertos."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Su winrate es un regalo para el rival. Gracias por tanto.",
+      "solo": "Tu winrate es un regalo para el rival. Gracias por tanto."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Más derrotas que victorias. El rival ya los saluda por su nombre.",
+      "solo": "Más derrotas que victorias. El rival ya te saluda por tu nombre."
+     }
+    }
+   ]
+  },
+  {
+   "id": "wl_0",
+   "slide": "wl",
+   "slideTypes": [
+    "wl",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Quizás el próximo año prueben jugar por separado.",
+      "solo": "Quizás el próximo año pruebes otro juego."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Menos del 40%. No es mala suerte, es estilo."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Hay que revisar si el problema es el Dota o ustedes.",
+      "solo": "Hay que revisar si el problema es el Dota o tú."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Con ese winrate, la mala suerte ya tiene nombre: el suyo.",
+      "solo": "Con ese winrate, la mala suerte ya tiene nombre: el tuyo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_turbo",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 70% de partidas en Turbo",
+    "en": "at least 70% of games in Turbo"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{turbo_pct}% Turbo. Confirmado: ya pasaron los 28 y no les da la vida para una partida de una hora.",
+      "solo": "{turbo_pct}% Turbo. Confirmado: ya pasaste los 28 y no te da la vida para una partida de una hora."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{turbo_pct}% Turbo. Mañana hay {work} y el tiempo no alcanza."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{turbo_pct}% Turbo. Ya no hay vida para partidas de una hora."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{turbo_pct}% Turbo. Dota con apuro, como todo lo adulto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_ranked",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 90% de partidas ranked y el modo más jugado es \"ranked\"",
+    "en": "at least 90% of games ranked and the most played mode is \"ranked\""
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{ranked_pct}% ranked. Ranked para adultos, no para payasos."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{ranked_pct}% ranked. Para jugar normal ya está el Turbo, payaso."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{ranked_pct}% ranked. Si no es para subir, no se juega."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{ranked_pct}% ranked. Normales y turbo son para los que no tienen sueños."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_ranked_hard",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "el modo más jugado es \"ranked\" y al menos 0.8 proporción ranked",
+    "en": "the most played mode is \"ranked\" and at least 0.8 ranked share"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Puro ranked. Aquí se viene a ganar, no a divertirse."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Ranked o nada. Lo demás es para payasos."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Ni una normal, ni un turbo. Puro ranked, puro dolor."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_ranked_soft",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "el modo más jugado es \"ranked\"",
+    "en": "the most played mode is \"ranked\""
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Mayormente ranked, con un turbo de vez en cuando por salud mental."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Ranked casi siempre. Y de vez en cuando, un descanso."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Ranked de lunes a viernes, turbo para curar las heridas."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Ranked con sus pausas turbo. Se sufre con método."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_most_turbo",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "el modo más jugado es \"turbo\"",
+    "en": "the most played mode is \"turbo\""
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¿Turbo?? Papiiitoo..."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Más turbo que ranked. Miedo a perder MMR detectado."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Puro turbo. Esto ya no es Dota, es TikTok."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "¿Más turbo que ranked? Papiiitoo, ¿y el MMR?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_most_lp",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "el modo más jugado es \"lowPriority\"",
+    "en": "the most played mode is \"lowPriority\""
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Más low que cualquier otra cosa. Ya viven ahí.",
+      "solo": "Más low que cualquier otra cosa. Ya vives ahí."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Puro lowcito. Ya les deberían dar domicilio.",
+      "solo": "Puro lowcito. Ya te deberían dar domicilio."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Pasan más tiempo en low que en partidas normales. ¿Qué hicieron?",
+      "solo": "Pasas más tiempo en low que en partidas normales. ¿Qué hiciste?"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Más lowcito que ranked. Ya son del barrio.",
+      "solo": "Más lowcito que ranked. Ya eres del barrio."
+     }
+    }
+   ]
+  },
+  {
+   "id": "modes_most_normal",
+   "slide": "modes",
+   "slideTypes": [
+    "modes",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "el modo más jugado es \"unranked\"",
+    "en": "the most played mode is \"unranked\""
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Más normales que ranked. ¿Practicando para qué, exactamente?"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Puro normal. El MMR no te quita el sueño."
+     }
+    }
+   ]
+  },
+  {
+   "id": "lowprio_multi",
+   "slide": "lowprio",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "más de 1 temporadas en low priority",
+    "en": "more than 1 low-priority stints"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{lp_stints} veces en low, parece que aquí sí se refuerza la amistá: {lp_w}V {lp_l}D.",
+      "solo": "{lp_stints} veces en low. Reincidente. Récord: {lp_w}V {lp_l}D."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{lp_stints} veces en low. Reincidentes con orgullo. Récord: {lp_w}V {lp_l}D.",
+      "solo": "{lp_stints} veces en lowcito. Tu karma está en rojo. Récord: {lp_w}V {lp_l}D."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{lp_stints} veces en lowcito. Y ahí siguen, juntos. Récord: {lp_w}V {lp_l}D.",
+      "solo": "{lp_stints} veces en low. Alguien se está portando mal. Récord: {lp_w}V {lp_l}D."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{lp_stints} veces en low, y ni así se separan: {lp_w}V {lp_l}D. Eso es amistá.",
+      "solo": "{lp_stints} veces en low, y aquí sigues: {lp_w}V {lp_l}D. Eso es constancia."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "{lp_stints} veces en low. En party, si cae uno, caen los dos. Récord: {lp_w}V {lp_l}D.",
+      "solo": "{lp_stints} veces en low. ¿Qué haces ahí, ah? Récord: {lp_w}V {lp_l}D."
+     }
+    }
+   ]
+  },
+  {
+   "id": "lowprio_one",
+   "slide": "lowprio",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Una vez en low. ¿Qué estaban haciendo, causa? Récord: {lp_w}V {lp_l}D.",
+      "solo": "Una vez en low. ¿Qué estabas haciendo? Récord: {lp_w}V {lp_l}D."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Una vez en lowcito. En party, si cae uno, caen los dos. Récord: {lp_w}V {lp_l}D.",
+      "solo": "Una temporada en lowcito. Alguien se portó mal. Récord: {lp_w}V {lp_l}D."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Low por primera vez. ¿Quién abandonó? Pregunto por preguntar. Récord: {lp_w}V {lp_l}D.",
+      "solo": "Una caída en low. ¿Qué hiciste, ah? Récord: {lp_w}V {lp_l}D."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Una temporada en low. Anota: abandonar no es una estrategia. Récord: {lp_w}V {lp_l}D.",
+      "solo": "Una vez en low. Anota: abandonar no es una estrategia. Récord: {lp_w}V {lp_l}D."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mmr_down",
+   "slide": "mmr",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "menos de 0 MMR del año",
+    "en": "fewer than 0 MMR change over the year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{mmr_signed} MMR. Donados a la comunidad. Qué buen corazón, ni {charity}."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{mmr_signed} MMR. Tu inversión en Dota cayó más que la bolsa."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{mmr_signed} MMR. Ni {pension} te quita tanto."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{mmr_signed} MMR. Dime que fue por el equipo."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "{mmr_signed} MMR. La economía del lobby te lo agradece."
+     }
+    }
+   ]
+  },
+  {
+   "id": "mmr_up",
+   "slide": "mmr",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 0 MMR del año",
+    "en": "at least 0 MMR change over the year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{mmr_signed} MMR. Ganados juntos (más o menos).",
+      "solo": "{mmr_signed} MMR. Ganados este año (más o menos)."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{mmr_signed} MMR. Subiendo, aunque sea de a poquito."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{mmr_signed} MMR. El esfuerzo se nota. ¿O fue suerte?"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{mmr_signed} MMR. El único número verde de tu vida."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "{mmr_signed} MMR. Mejor que cualquier inversión que hayas hecho."
+     }
+    }
+   ]
+  },
+  {
+   "id": "streak_tilt",
+   "slide": "streaks",
+   "slideTypes": [
+    "streaks"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 5 peor racha perdedora",
+    "en": "at least 5 worst losing streak"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Perdieron {loss_streak} seguidas. Y aun así siguieron buscando."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{loss_streak} derrotas seguidas y todavía dieron a \"Buscar partida\". Respeto."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Racha de {loss_streak} derrotas. Y la mano igual al botón de buscar."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Perdieron {loss_streak} seguidas y se fueron a dormir... mentira, siguieron."
+     }
+    }
+   ]
+  },
+  {
+   "id": "streak_calm",
+   "slide": "streaks",
+   "slideTypes": [
+    "streaks"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Su peor racha perdedora fue de solo {loss_streak}. Zen total."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Peor racha: {loss_streak}. Eso es tener paz mental."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Tilt controlado: su peor racha fue de {loss_streak}."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Peor racha de {loss_streak}. O son zen, o saben cuándo parar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "streak_solo",
+   "slide": "streaks",
+   "slideTypes": [
+    "streaks"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Tu peor racha perdedora: {loss_streak}. Podría ser peor."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Tu mejor racha: {win_streak}. Tu peor: {loss_streak}. Así es la vida del dotero."
+     }
+    }
+   ]
+  },
+  {
+   "id": "late_night_tilt",
+   "slide": "late_night_tilt",
+   "slideTypes": [
+    "big",
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 3 racha perdedora de madrugada",
+    "en": "at least 3 late-night losing streak"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Perdieron {tilt_n} seguidas a las {peak_tilt_hour} y igual mandaron 'una más para irnos ganando'.",
+      "solo": "Perdiste {tilt_n} seguidas a las {peak_tilt_hour} y igual mandaste 'una más para irme ganando'."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{tilt_n} derrotas seguidas a las {peak_tilt_hour}. 'La última y nos vamos a dormir ganando.' Mentira.",
+      "solo": "{tilt_n} derrotas seguidas a las {peak_tilt_hour}. 'La última y me voy a dormir ganando.' Mentira."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "A las {peak_tilt_hour} perdieron {tilt_n} seguidas. Y dijeron: 'Una más y nos vamos a dormir ganando'.",
+      "solo": "A las {peak_tilt_hour} perdiste {tilt_n} seguidas. Y dijiste: 'Una más y me voy a dormir ganando'."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{tilt_n} seguidas perdidas a las {peak_tilt_hour}. La próxima sí. (No fue la próxima.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "combo_works",
+   "slide": "combo",
+   "slideTypes": [
+    "heroes"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 0.5 victorias del combo de héroes (0-1)",
+    "en": "at least 0.5 hero-combo win rate (0-1)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{combo_games_pl}, {combo_wins_pl}. Funciona."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Sinergia pura: {combo_games_pl}, {combo_wins_pl}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "combo_fails",
+   "slide": "combo",
+   "slideTypes": [
+    "heroes"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "menos de 0.5 victorias del combo de héroes (0-1)",
+    "en": "fewer than 0.5 hero-combo win rate (0-1)"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{combo_games_pl}, {combo_wins_pl}. No funciona. Y lo siguen haciendo igual."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{combo_wins_pl} en {combo_games_pl}. El combo existe, la sinergia no."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{combo_games_pl} y solo {combo_wins_pl}. Cambien de héroes, por favor."
+     }
+    }
+   ]
+  },
+  {
+   "id": "goto",
+   "slide": "goto",
+   "slideTypes": [
+    "heroes"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{hero_games_pl}, {hero_wins_pl}."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{hero_games_pl}, {hero_wins_pl}. Ya ni preguntan qué van a pickear."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{hero_games_pl} y {hero_wins_pl}. Cuando dudan, pickean este."
+     }
+    }
+   ]
+  },
+  {
+   "id": "heroes_solo",
+   "slide": "heroes",
+   "slideTypes": [
+    "heroes"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{hero_games_pl} y {hero_wins_pl} con tu favorito."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Con tu héroe fetiche: {hero_games_pl}, {hero_wins_pl}."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Tu pick de siempre: {hero_games_pl} y {hero_wins_pl}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "deaths_duo",
+   "slide": "deaths",
+   "slideTypes": [
+    "versus",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{grey_hours_pl} esperando reaparecer. Y todavía dicen que fue lag.",
+      "solo": "{grey_hours_pl} esperando reaparecer. Y todavía culpas al lag."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Entre los dos: {grey_hours_pl} de cuenta regresiva para reaparecer.",
+      "solo": "{grey_hours_pl} de cuenta regresiva para reaparecer."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Entre los dos pasaron {grey_hours_pl} muertos. Tiempo de sobra para hacer scroll en TikTok.",
+      "solo": "Pasaste {grey_hours_pl} muerto. Tiempo de sobra para hacer scroll en TikTok."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{grey_hours_pl} de muertos entre los dos: alt-tab a Instagram y de vuelta, como si nada.",
+      "solo": "{grey_hours_pl} muerto: alt-tab a Instagram y de vuelta, como si nada."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "Cada muerte, un ratito de Facebook. Suman {grey_hours_pl} entre los dos.",
+      "solo": "Cada muerte, un ratito de Facebook. Suman {grey_hours_pl}."
+     }
+    },
+    {
+     "letter": "F",
+     "text": {
+      "duo": "{grey_hours_pl} muertos entre los dos. Suficiente para que te llamen y te digan que el Dota no da platita.",
+      "solo": "{grey_hours_pl} muerto. Suficiente para que te llamen y te digan que el Dota no da platita."
+     }
+    }
+   ]
+  },
+  {
+   "id": "schedule_night",
+   "slide": "schedule",
+   "slideTypes": [
+    "bars",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "hora pico: night",
+    "en": "peak time of day: night"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Hora pico: {peak_hour}. Mañana hay {work} a las 9 a. m. y los dos eligieron ignorarlo.",
+      "solo": "Hora pico: {peak_hour}. Mañana hay {work} a las 9 a. m. y elegiste ignorarlo."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "A las {peak_hour} se juega como si mañana no hubiera cole."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Hora pico: {peak_hour}. Y mañana toca ir a la universidad. Suerte con eso."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Hora pico: {peak_hour}. Mañana hay {work}, pero eso es problema del yo de mañana."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "Hora pico: {peak_hour}. ¿Y la cartulina para mañana? No la compraron.",
+      "solo": "Hora pico: {peak_hour}. ¿Y la cartulina para mañana? No la compraste."
+     }
+    },
+    {
+     "letter": "F",
+     "text": {
+      "both": "Hora pico: {peak_hour}. Mañana hay que madrugar. Ya fue."
+     }
+    }
+   ]
+  },
+  {
+   "id": "schedule_evening",
+   "slide": "schedule",
+   "slideTypes": [
+    "bars",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "hora pico: evening",
+    "en": "peak time of day: evening"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "De la {work} directo al Dota. Del estrés pagado al estrés gratis."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Hora pico: {peak_hour}. Del cole, la universidad o la {work}: directo a la cola."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Primero la {work}, después el Dota. Bueno, a veces al revés."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Cena rápida y a la cola: hora pico a las {peak_hour}."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Apenas termina el día, empieza la cola. Hora pico: {peak_hour}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "schedule_morning",
+   "slide": "schedule",
+   "slideTypes": [
+    "bars",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "hora pico: morning",
+    "en": "peak time of day: morning"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "¿Ustedes no trabajan?",
+      "solo": "¿Tú no trabajas?"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Hora pico: {peak_hour}. A esa hora hay gente trabajando, ¿verdad?"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Jugar Dota a las {peak_hour}: o son independientes o se les olvidó la {work}.",
+      "solo": "Jugar Dota a las {peak_hour}: o eres independiente o se te olvidó la {work}."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Hora pico: {peak_hour}. Seguro era \"solo una partidita antes de empezar\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "schedule_afternoon",
+   "slide": "schedule",
+   "slideTypes": [
+    "bars",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "hora pico: afternoon",
+    "en": "peak time of day: afternoon"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Hora pico: {peak_hour}. A esa hora su jefe cree que están trabajando.",
+      "solo": "Hora pico: {peak_hour}. A esa hora tu jefe cree que estás trabajando."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "A las {peak_hour} deberían estar en {work}. Spoiler: no están.",
+      "solo": "A las {peak_hour} deberías estar en {work}. Spoiler: no estás."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Hora pico: {peak_hour}. ¿Reunión? Qué reunión. Estoy en una partida."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Dota en horario de oficina. Que no los vea el jefe.",
+      "solo": "Dota en horario de oficina. Que no te vea el jefe."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Hora pico: {peak_hour}. Almuerzo largo, ¿no?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "schedule_late_count",
+   "slide": "schedule",
+   "slideTypes": [
+    "bars",
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 0.25% de partidas de madrugada (0-6 a. m.)",
+    "en": "at least 0.25% of games started 0-6 a.m."
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{late_games_count} de madrugada, entre medianoche y las 6 a. m. Vayan a dormir.",
+      "solo": "{late_games_count} de madrugada, entre medianoche y las 6 a. m. Anda a dormir."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{late_games_count} de madrugada. La almohada los extraña.",
+      "solo": "{late_games_count} de madrugada. La almohada te extraña."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{late_games_count} entre la medianoche y las 6 a. m. El sueño también cuenta, ¿no?"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{late_games_count} de madrugada. Qué horario más saludable."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_friend_never",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: el amigo jugó con otros y nunca volvieron",
+    "en": "break-up: the friend played with others and they never came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} jugó {break_theirs_pl} ese mes, solo {break_together} contigo. Y nunca volvió a ser lo mismo."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together}. Pucha. Desde ahí, cada uno por su lado."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "En {break_month}, {F} jugó {break_theirs_pl}... pero contigo solo {break_together}. Desde ahí, cada uno por su lado."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together}. Pucha. Y nunca volvió a ser lo mismo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_friend_back",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: el amigo jugó con otros y volvieron a jugar juntos",
+    "en": "break-up: the friend played with others and they came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{F} jugó {break_theirs_pl} ese mes, solo {break_together} contigo. Pero volvieron. El amor en los tiempos del Dota."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together}. Pucha. Se reconciliaron en la cola. Como todo en Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together}. Pucha. Pero volvieron. El amor en los tiempos del Dota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_me_never",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: el jugador jugó con otros y nunca volvieron",
+    "en": "break-up: the player played with others and they never came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Jugaste {break_mine_pl} ese mes, solo {break_together} con {F}. ¿Quién dejó a quién? Y nunca volvió a ser lo mismo."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "En {break_month} jugaste {break_mine_pl}, pero con {F} solo {break_together}. ¿Te cansaste? Desde ahí, cada uno por su lado."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{break_mine_pl} tuyas ese mes y apenas {break_together} con {F}. Se siente la distancia. Y nunca volvió a ser lo mismo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_me_back",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: el jugador jugó con otros y volvieron a jugar juntos",
+    "en": "break-up: the player played with others and they came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Jugaste {break_mine_pl} ese mes, solo {break_together} con {F}. ¿Quién dejó a quién? Pero volvieron. El amor en los tiempos del Dota."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "En {break_month} jugaste {break_mine_pl}, pero con {F} solo {break_together}. ¿Te cansaste? Se reconciliaron en la cola. Como todo en Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{break_mine_pl} tuyas ese mes y apenas {break_together} con {F}. Se siente la distancia. Pero volvieron. El amor en los tiempos del Dota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_drop_never",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: cayeron ambos y nunca volvieron",
+    "en": "break-up: both dropped and they never came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "De unas {break_avg_pl} juntos al mes a solo {break_together}. Y nunca volvió a ser lo mismo."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "El promedio era {break_avg_pl} al mes. En {break_month}: {break_together}. Se enfrió la cosa. Desde ahí, cada uno por su lado."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Pasaron de {break_avg_pl} al mes a solo {break_together} en {break_month}. Algo pasó. Desde ahí, cada uno por su lado."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "El promedio era {break_avg_pl} al mes. En {break_month}: {break_together}. Se enfrió la cosa. Y nunca volvió a ser lo mismo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "break_drop_back",
+   "slide": "break",
+   "slideTypes": [
+    "bars"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "quiebre: cayeron ambos y volvieron a jugar juntos",
+    "en": "break-up: both dropped and they came back"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "De unas {break_avg_pl} juntos al mes a solo {break_together}. Pero volvieron. El amor en los tiempos del Dota."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "El promedio era {break_avg_pl} al mes. En {break_month}: {break_together}. Se enfrió la cosa. Pero volvieron. El amor en los tiempos del Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Pasaron de {break_avg_pl} al mes a solo {break_together} en {break_month}. Algo pasó. Pero se reconciliaron: no hay pelea que aguante un \"una más\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "gap",
+   "slide": "gap",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Del {gap_from} al {gap_to}. Parece que {F} encontró a alguien en su vida... o te dejaron de lado."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Del {gap_from} al {gap_to} ni una partida juntos. ¿Se pelearon o se enamoraron?"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Del {gap_from} al {gap_to}: silencio total. Algo pasó y mejor no preguntar."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Del {gap_from} al {gap_to} no se vieron en la cola. ¿Vacaciones, enamoramiento o ghosteo?"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "Un hueco del {gap_from} al {gap_to}. La amistad también se toma sus vacaciones."
+     }
+    }
+   ]
+  },
+  {
+   "id": "longest_win",
+   "slide": "longest",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "la partida más larga se ganó",
+    "en": "the longest game was won"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{longest_date}. La ganaron. A mimir tranquilos."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{longest_date}. La ganaron. Ahí sí no se rindieron."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{longest_date}. La ganaron. Y recién ahí, a mimir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "longest_loss",
+   "slide": "longest",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "la partida más larga se perdió",
+    "en": "the longest game was lost"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{longest_date}. La perdieron. JAJAJAJA"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{longest_date}. Horas de partida y la perdieron. JAJAJAJA"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{longest_date}. Perdieron la más larga del año. A llorar a otro lado."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{longest_date}. La perdieron. Y dijeron \"una más\". JAJAJA"
+     }
+    }
+   ]
+  },
+  {
+   "id": "longest_stamp",
+   "slide": "longest",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "stamp",
+   "mode": "duo",
+   "condition": {
+    "es": "la partida más larga se perdió",
+    "en": "the longest game was lost"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "PERDIERON"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "PERDIERON. JAJAJA"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "PERDIERON. QUÉ DOLOR"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "GG. A LLORAR"
+     }
+    }
+   ]
+  },
+  {
+   "id": "faced_brag",
+   "slide": "faced",
+   "slideTypes": [
+    "versus"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 1 diferencia de victorias al enfrentarse",
+    "en": "at least 1 win difference when facing each other"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{brag_who} manda en esta casa"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Ganó {brag_who}. Que no se le suba"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{brag_who} lo va a presumir hasta diciembre"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Familia dividida: ganó {brag_who}"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "{brag_who}: 1. El otro: a llorar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rank_climbed",
+   "slide": "rank",
+   "slideTypes": [
+    "medals2"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "más de 0 diferencia de ascenso entre ambos",
+    "en": "more than 0 rank climb difference between both"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{climb_who} subió más. Alguien tiene que ir al frente."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Subió más {climb_who}. El otro dice que fue por el soporte."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{climb_who} escaló más. Que no se le suba a la cabeza."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rank_same",
+   "slide": "rank",
+   "slideTypes": [
+    "medals2"
+   ],
+   "field": "title",
+   "mode": "duo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Mismo camino. Suben o se hunden juntos."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Van parejos en el rango. Qué bonita la amistad."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Ninguno subió más que el otro. Sufren por igual."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rank_up",
+   "slide": "rank",
+   "slideTypes": [
+    "medals"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "más de 0 ascenso de rango en lobbies",
+    "en": "more than 0 rank climb in lobbies"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Subiste, según tu media de partidas."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Tu media subió. Ya casi eres de los grandes."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Subió tu media. O te tocaron mejores rivales."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "Tu media subió. El carry eras tú... supuestamente."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rank_down",
+   "slide": "rank",
+   "slideTypes": [
+    "medals"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "menos de 0 ascenso de rango en lobbies",
+    "en": "fewer than 0 rank climb in lobbies"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Tu media bajó: te tocaron rivales más fáciles. No es un cumplido."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "La media de tus partidas bajó. No juegas peor: te tocó peor gente."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Tu media bajó. Juegas igual, pero con peor compañía."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rank_stable",
+   "slide": "rank",
+   "slideTypes": [
+    "medals"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Tu media no se movió. Ni pa' arriba ni pa' abajo."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "La misma media de enero a diciembre. Constancia o estancamiento, tú decides."
+     }
+    }
+   ]
+  },
+  {
+   "id": "account_age_A",
+   "slide": "account_age",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 10 años jugando",
+    "en": "at least 10 years playing"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Más de una década jugando. Ya tienen edad para preocuparse por {pension}, pero siguen tilteándose por un support.",
+      "solo": "Más de una década jugando. Ya tienes edad para preocuparte por {pension}, pero sigues tilteándote por un support."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Una cuenta de {years_playing} años. Ya podría estar en secundaria."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{years_playing} años en Dota. Más tiempo que muchos matrimonios."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{years_playing} años y todavía discuten por el mid. Qué constancia.",
+      "solo": "{years_playing} años y todavía discutes por el mid. Qué constancia."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "{years_playing} años jugando. Han visto pasar parches, amigos y relaciones.",
+      "solo": "{years_playing} años jugando. Has visto pasar parches, amigos y relaciones."
+     }
+    }
+   ]
+  },
+  {
+   "id": "account_age_B",
+   "slide": "account_age",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "como máximo 2014 año de la primera partida",
+    "en": "at most 2014 year of the first match"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Juegan desde el {first_match_year}. Sus cuentas de Dota ya están en secundaria y ustedes siguen peleando por el mid.",
+      "solo": "Juegas desde el {first_match_year}. Tu cuenta de Dota ya está en secundaria y tú sigues peleando por el mid."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Desde el {first_match_year} en la cola. Eso es lealtad o es condena."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Primera partida en {first_match_year}. Antes de Yape, antes de todo."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Juegan desde el {first_match_year}. Ya son parte del mobiliario del juego.",
+      "solo": "Juegas desde el {first_match_year}. Ya eres parte del mobiliario del juego."
+     }
+    }
+   ]
+  },
+  {
+   "id": "lifetime_hours",
+   "slide": "lifetime_hours",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 2000 horas en total",
+    "en": "at least 2000 lifetime hours"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{total_hours} horas en total. Pudieron hacer una maestría, aprender japonés o al menos sacar {license}.",
+      "solo": "{total_hours} horas en total. Pudiste hacer una maestría, aprender japonés o al menos sacar {license}."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "{total_hours} horas. Una maestría y hasta un doctorado. En su lugar: Dota."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{total_hours} horas en total. Ya podrían dar cátedra de Dota.",
+      "solo": "{total_hours} horas en total. Ya podrías dar cátedra de Dota."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{total_hours} horas en total. Con eso sacaban el {license}... dos veces.",
+      "solo": "{total_hours} horas en total. Con eso sacabas el {license}... dos veces."
+     }
+    }
+   ]
+  },
+  {
+   "id": "stuck_veteran",
+   "slide": "stuck_veteran",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "veterano estancado en el mismo rango",
+    "en": "stuck veteran"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{stuck_years} años de experiencia y {stuck_name} sigue en {medal_name}. Ni en el Estado los aguantan tanto sin ascender.",
+      "solo": "{stuck_years} años de experiencia y sigues en {medal_name}. Ni en el Estado te aguantan tanto sin ascender."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{stuck_years} años de experiencia y {stuck_name} sigue en {medal_name}. Eso sí es constancia.",
+      "solo": "{stuck_years} años de experiencia y sigues en {medal_name}. Eso sí es constancia."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{stuck_name} lleva {stuck_years} años en {medal_name}. Ya es parte del paisaje.",
+      "solo": "Llevas {stuck_years} años en {medal_name}. Ya eres parte del paisaje."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_gta",
+   "slide": "satire_gta",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 100 horas jugadas este año y exactamente 2026 año del recap",
+    "en": "at least 100 hours played this year and exactly 2026 recap year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Por fin salió GTA VI y ustedes siguen en un mapa del 2013.",
+      "solo": "Por fin salió GTA VI y tú sigues en un mapa del 2013."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "GTA VI ya salió. Su mapa de Dota sigue siendo el de 2013.",
+      "solo": "GTA VI ya salió. Tu mapa de Dota sigue siendo el de 2013."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_ai_bkb",
+   "slide": "satire_ai_bkb",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "La IA ya hace su {work}, pero todavía no logra que se compren BKB a tiempo.",
+      "solo": "La IA ya hace tu {work}, pero todavía no logra que te compres BKB a tiempo."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "La IA ya escribe código y aprueba exámenes. Pero ustedes siguen sin comprar BKB.",
+      "solo": "La IA ya escribe código y aprueba exámenes. Pero tú sigues sin comprar BKB."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Dicen que la IA va a reemplazar a todos. Primero que les enseñe a comprar BKB.",
+      "solo": "Dicen que la IA va a reemplazar a todos. Primero que te enseñe a comprar BKB."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_climate_flights",
+   "slide": "satire_climate",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 150 horas jugadas este año y al menos 1 vuelos equivalentes",
+    "en": "at least 150 hours played this year and at least 1 equivalent flights"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Su huella de carbono este año equivale a {flights_pl} a {local_flight}. Todo para feedear."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Su PC gastó lo que {flights_pl} a {local_flight}. Todo para feedear."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_climate_flights_solo",
+   "slide": "satire_climate",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "al menos 300 horas jugadas este año y al menos 1 vuelos equivalentes",
+    "en": "at least 300 hours played this year and at least 1 equivalent flights"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Tu huella de carbono este año equivale a {flights_pl} a {local_flight}. Todo para feedear."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "Tu PC gastó lo que {flights_pl} a {local_flight}. Todo para feedear."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_climate_glacier",
+   "slide": "satire_climate",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 150 horas jugadas este año",
+    "en": "at least 150 hours played this year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{hours_fmt} horas con la PC al 100%. Felicidades, derritieron medio glaciar{mmr_tail}."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{hours_fmt} horas con la PC al 100%. El planeta tomó nota{mmr_tail}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_climate_glacier_solo",
+   "slide": "satire_climate",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "al menos 300 horas jugadas este año",
+    "en": "at least 300 hours played this year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{hours_fmt} horas con la PC al 100%. Felicidades, derretiste medio glaciar{mmr_tail}."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{hours_fmt} horas con la PC al 100%. El planeta tomó nota{mmr_tail}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "satire_therapy",
+   "slide": "satire_therapy",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "menos de 50% de victorias y al menos 80 horas jugadas este año",
+    "en": "fewer than 50% win rate and at least 80 hours played this year"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{hours_fmt} horas de sufrimiento. Una hora de terapia cuesta menos que los años de vida que perdieron aquí.",
+      "solo": "{hours_fmt} horas de sufrimiento. Una hora de terapia cuesta menos que los años de vida que perdiste aquí."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{hours_fmt} horas de sufrimiento. Una terapia les habría salido más barata.",
+      "solo": "{hours_fmt} horas de sufrimiento. Una terapia te habría salido más barata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_01",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Todavía no hemos dicho la última."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_02",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Una más y nos vamos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_03",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hoy se juega. Mañana también."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_04",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Esto recién empieza, causa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_05",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El MMR no se sube solo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_06",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El MMR espera. Tú también."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_07",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ya casi llegamos a Inmortal. Ya casi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_08",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ya fue, ya."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_09",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ya fue. La que viene es nuestra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_10",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ya fue. Se pierde, se aprende y a la cola."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_11",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Esto recién empieza, mi king."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_12",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ya fue, mi king. Otra más."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_13",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Nos vemos en la cola, mi kingkong."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_14",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Una más, mi king con cara de kong."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_15",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Se viene el comeback."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_16",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El comeback empieza ahora."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_17",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No hay comeback sin tilt primero."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_18",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "La próxima sí, causa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_19",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Todo bien, causa. Mañana ganamos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_20",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El año que viene sí subimos, mano."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_21",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¿Misma hora el próximo año?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_22",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Nos vemos en la siguiente partida."
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro_23",
+   "slide": "outro",
+   "slideTypes": [
+    "outro"
+   ],
+   "field": "phrase",
+   "mode": "both",
+   "condition": {
+    "es": "Frase de cierre bajo \"GO?\": sale una por recap, al azar",
+    "en": "Closing line under \"GO?\": one per recap, picked at random"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Que el próximo año nos agarre jugando."
+     }
+    }
+   ]
+  }
+ ]
+}
