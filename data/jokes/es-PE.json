@@ -4063,23 +4063,11 @@
     {
      "letter": "D",
      "text": {
-      "both": "{X} te robó a {F}"
-     }
-    },
-    {
-     "letter": "E",
-     "text": {
       "both": "{F} ahora juega más con {X}"
      }
     },
     {
-     "letter": "F",
-     "text": {
-      "both": "Para {F}, el titular es {X}"
-     }
-    },
-    {
-     "letter": "G",
+     "letter": "E",
      "text": {
       "both": "{F} se fue con {X}. Así nomás"
      }
@@ -4306,29 +4294,23 @@
     {
      "letter": "A",
      "text": {
-      "both": "Piloto de turbo"
+      "both": "Turbero sin frenos"
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Turbero sin frenos"
+      "both": "Ministro del Turbo"
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Ministro del Turbo"
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
       "both": "Adicto al Turbo"
      }
     },
     {
-     "letter": "E",
+     "letter": "D",
      "text": {
       "both": "Turbo o no juego"
      }
@@ -9182,31 +9164,37 @@
     {
      "letter": "A",
      "text": {
-      "both": "Dota Recap 2026 · Tu año en Dota, sin filtro"
+      "both": "Dota Recap 2026 · Un año de tilteo en un reel"
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Dota Recap 2026 · Las pruebas contra tu dúo"
+      "both": "Dota Recap 2026 · ¿Quién feedeó más, tú o tu pata?"
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Dota Recap 2026 · ¿Quién feedeó más, tú o tu pata?"
+      "both": "Dota Recap 2026 · Tu año de Dota, listo para el grupo"
      }
     },
     {
      "letter": "D",
      "text": {
-      "both": "Dota Recap 2026 · Un año de tilteo en un reel"
+      "both": "Dota Recap 2026 · Tilteo, feeds y cachos en un reel"
      }
     },
     {
      "letter": "E",
      "text": {
-      "both": "Dota Recap 2026 · Los trapitos de tu dúo"
+      "both": "Dota Recap 2026 · Tu 2026 en Dota, con testigos"
+     }
+    },
+    {
+     "letter": "F",
+     "text": {
+      "both": "Dota Recap 2026 · El reel de tu año para mandar al grupo"
      }
     }
    ]
@@ -9225,31 +9213,37 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tus partidas, tus muertes y tu dúo en un reel. Mándalo al grupo y que arda."
+      "both": "Tu 2026 en Dota en un reel: ríete, llora y compártelo."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "El reel que tu dúo no quiere que veas: partidas, muertes y cachos."
+      "both": "Saca tu reel de Dota 2026 y mándaselo a tu dúo. Que sufran contigo."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Horas, feeds y tilteos de tu año, en un reel listo para el grupo."
+      "both": "Tu año en Dota en un reel para compartir: mándalo al grupo y mira quién responde."
      }
     },
     {
      "letter": "D",
      "text": {
-      "both": "Entra con Steam y mira quién carreó y quién solo estorbó."
+      "both": "Hazte tu reel de Dota, compártelo y deja que el grupo opine."
      }
     },
     {
      "letter": "E",
      "text": {
-      "both": "Tu 2026 en Dota en un reel: ríete, llora y compártelo."
+      "both": "Tu 2026 en Dota, resumido y listo para compartir con tu pata."
+     }
+    },
+    {
+     "letter": "F",
+     "text": {
+      "both": "Comparte tu reel de Dota con el grupo: tus muertes, tus cachos y tu dúo."
      }
     }
    ]
