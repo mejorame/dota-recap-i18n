@@ -3,6 +3,8 @@
 App estática para que hablantes nativos revisen los chistes de su idioma con clics.
 Static app so native speakers can review the jokes of their language with clicks only.
 
+> **Proceso completo / Full process:** [`PROCESS.md`](PROCESS.md) (rondas, descartar / arreglar, notas, reglas aprendidas, cómo hace un agente un idioma entero, prompts).
+
 ## Para revisores / For reviewers
 
 Abre la app (`docs/review/index.html`), elige tu idioma, y por cada variante pulsa **👍 va**, **descartar** o **arreglar**
