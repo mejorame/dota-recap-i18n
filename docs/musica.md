@@ -1,42 +1,40 @@
-# Las 23 canciones / The 23 songs
+# The 23 songs
 
-> Aquí **no hay audio**: solo la ficha de cada canción. Para saber **cuándo te toca** cada una, mira [ODDS.md](ODDS.md).
+> There is **no audio** here: only each song's card. To see **when you get** each one, look at [ODDS.md](ODDS.md).
 
-Hay dos tipos de canciones:
+There are two kinds of songs:
 
-- **Biblioteca libre** (6, todas en el pool global): canciones de dominio público o con licencia libre (CC0 / CC BY / dominio público), recortadas y editadas para el reel. Siempre mostramos el crédito que exige la licencia.
-- **Propias** (17): composiciones originales instrumentales generadas con Lyria (Google) a partir de un prompt escrito por nosotros. No imitan ninguna canción existente. El prompt de cada una está resumido abajo; si quieres sugerir cambios, di qué instrumento, ritmo o ambiente cambiarías.
+- **Free library** (6, all in the global pool): public-domain or freely licensed songs (CC0 / CC BY / public domain), trimmed and edited for the reel. We always show the credit the licence requires.
+- **Original** (17): instrumental compositions generated with Lyria (Google) from a prompt written by us. They do not imitate any existing song. Each prompt is summarized below; if you want to suggest changes, say which instrument, rhythm or mood you would change.
 
-*English:* 6 free-library tracks (public domain / CC0 / CC BY, credited as the licence requires) and 17 original instrumentals generated with Google's Lyria from our own prompts. No audio files in this repo.
-
-| id | Título | Género | Crédito / licencia | Origen y resumen del prompt |
+| id | Title | Genre | Credit / licence | Origin and prompt summary |
 |---|---|---|---|---|
-| `lib-blackmoor-colossus` | Blackmoor Colossus | global | "Blackmoor Colossus" - Matthew Pablo - OpenGameArt - CC BY 3.0, edited | Biblioteca libre, editada para el reel |
-| `lib-epic-boss-battle` | Epic Boss Battle | global | "Epic Boss Battle" - Juhani Junkala - OpenGameArt - CC0, edited | Biblioteca libre, editada para el reel |
-| `lib-fantasy-choir-2` | Fantasy Choir 2 | global | "Fantasy Choir 2" - Cesar da Rocha - OpenGameArt - CC0, edited | Biblioteca libre, editada para el reel |
-| `dark-choir-b` | Dark Choir B | global | Original (Lyria), sin crédito de autor externo | Coro oscuro orquestal. Generada con Lyria en una sesión anterior; el prompt no se conservó. |
-| `lib-mountain-king-end-a` | In the Hall of the Mountain King (retirada: ya no sale en recaps nuevos) | global | "In the Hall of the Mountain King" (Grieg) - Musopen Symphony - Public Domain | Biblioteca libre, editada para el reel |
-| `lib-mozart-lacrimosa-restored-a` | Mozart - Lacrimosa | global | "Lacrimosa" (Mozart) - Krips, Vienna Hofmusikkapelle - Public Domain | Biblioteca libre, editada para el reel |
-| `lib-mozart-dies-irae` | Mozart - Dies Irae | global | "Dies Irae" (Mozart) - Krips, Vienna Hofmusikkapelle - Public Domain | Biblioteca libre, editada para el reel |
-| `salsa-dura-b` | Salsa dura B | salsa | Original (Lyria), sin crédito de autor externo | Salsa dura estilo Nueva York años 70. Generada con Lyria; el prompt no se conservó. |
-| `compare-lyria3pro-salsa` | Salsa dura (Lyria 3 Pro) | salsa | Original (Lyria), sin crédito de autor externo | Salsa de fiesta peruana, instrumental, 200 BPM, clave 2-3: cuatro trombones al frente, trompetas, sax barítono, montuno de piano, congas, timbales y campana; sin cuerdas. |
-| `salsa-orquestal` | Salsa orquestal | salsa | Original (Lyria), sin crédito de autor externo | Salsa con orquesta (montuno de piano, trombones, trompetas, congas-timbales-bongó). Generada con Lyria; el prompt no se conservó. |
-| `pro-merengue-a` | Merengue A | merengue | Original (Lyria), sin crédito de autor externo | Merengue dominicano rápido, 150 BPM, instrumental: tambora, güira, bajo, piano, sección de saxos y dos trompetas; sin cuerdas ni sintetizadores. |
-| `cumbia-peruana-b` | Cumbia peruana B | cumbia-peruana | Original (Lyria), sin crédito de autor externo | Chicha andina (cumbia amazónica con huayno), ~103 BPM: guitarra con wah-wah y fuzz más órgano; güiro, timbales y congas; quena y charango. |
-| `cumbia-villera-b` | Cumbia villera B | cumbia-villera | Original (Lyria), sin crédito de autor externo | Cumbia villera del conurbano bonaerense, ~95 BPM, cruda y lo-fi: teclado portátil con sonido deliberadamente barato, bombo seco, güiro de lata. |
-| `cl-reggaeton-a` | Reggaeton chileno A | reggaeton-cl | Original (Lyria), sin crédito de autor externo | Reggaetón clásico de los 2000 (perreo), ~95 BPM: stabs de sintetizador tipo metal con trompetas reales, dembow, sub-bajo, timbales y sirena. |
-| `reggaeton-g` | Reggaeton G (retirada: ya no sale en recaps nuevos) | reggaeton-cl | Original (Lyria), sin crédito de autor externo | Híbrido reggaetón-reparto, ~104 BPM: sección de metales pesada al frente, dembow con claves de rumba y loop de marimba sintética. |
-| `mx-c` | Mexico C | mexico | Original (Lyria), sin crédito de autor externo | Son jarocho de Veracruz, ~120 BPM en 6/8: arpa jarocha, requinto y jaranas, zapateado en tarima y quijada. |
-| `brasil-pro-pagode-c` | Pagode C | brasil | Original (Lyria), sin crédito de autor externo | Pagode con metales (churrasco de domingo), ~110 BPM: trompeta y trombón, cuíca, pandeiro, tantã, repique de mão y surdo. |
-| `v2-hardbass-a` | Hardbass A | hardbass | Original (Lyria), sin crédito de autor externo | Hardbass ruso/CIS, 155 BPM, menor: bajo "donk" a contratiempo, stabs de sintetizador y bombo a cuatro tiempos. |
-| `v2-guofeng-b` | Guofeng B | guofeng | Original (Lyria), sin crédito de autor externo | Percusión guofeng, 136 BPM, pentatónica en re menor: pipa y erhu en llamada y respuesta sobre tambores tanggu, gongs y platillos. |
-| `v2-budots-b` | Budots B | budots | Original (Lyria), sin crédito de autor externo | Budots filipino, 145 BPM, arranca a plena energía: silbido "tiw tiw", bombo a cuatro tiempos y bajo trance a contratiempo. |
-| `v2-funkot-b` | Funkot B | funkot | Original (Lyria), sin crédito de autor externo | Funkot / jedag-jedug indonesio, 160 BPM, arranca a plena energía: sintetizador chillón, patrón de kendang y bombo muy rápido. |
-| `v2-molam-a` | Molam A | molam | Original (Lyria), sin crédito de autor externo | Molam / luk thung del noreste de Tailandia, 150 BPM: riff rápido de laúd phin, percusión de mano, bajo eléctrico y khaen de fondo. |
-| `v2-vinahouse-c` | Vinahouse C | vinahouse | Original (Lyria), sin crédito de autor externo | Vinahouse vietnamita, 128 BPM: house con stab de piano percusivo como gancho. |
+| `lib-blackmoor-colossus` | Blackmoor Colossus | global | "Blackmoor Colossus" - Matthew Pablo - OpenGameArt - CC BY 3.0, edited | Free library, edited for the reel |
+| `lib-epic-boss-battle` | Epic Boss Battle | global | "Epic Boss Battle" - Juhani Junkala - OpenGameArt - CC0, edited | Free library, edited for the reel |
+| `lib-fantasy-choir-2` | Fantasy Choir 2 | global | "Fantasy Choir 2" - Cesar da Rocha - OpenGameArt - CC0, edited | Free library, edited for the reel |
+| `dark-choir-b` | Dark Choir B | global | Original (Lyria), no external author credit | Dark orchestral choir. Generated with Lyria in an earlier session; the prompt was not kept. |
+| `lib-mountain-king-end-a` | In the Hall of the Mountain King (retired: no longer appears in new recaps) | global | "In the Hall of the Mountain King" (Grieg) - Musopen Symphony - Public Domain | Free library, edited for the reel |
+| `lib-mozart-lacrimosa-restored-a` | Mozart - Lacrimosa | global | "Lacrimosa" (Mozart) - Krips, Vienna Hofmusikkapelle - Public Domain | Free library, edited for the reel |
+| `lib-mozart-dies-irae` | Mozart - Dies Irae | global | "Dies Irae" (Mozart) - Krips, Vienna Hofmusikkapelle - Public Domain | Free library, edited for the reel |
+| `salsa-dura-b` | Salsa dura B | salsa | Original (Lyria), no external author credit | Hard salsa in the 1970s New York style. Generated with Lyria; the prompt was not kept. |
+| `compare-lyria3pro-salsa` | Salsa dura (Lyria 3 Pro) | salsa | Original (Lyria), no external author credit | Peruvian party salsa, instrumental, 200 BPM, 2-3 clave: four trombones up front, trumpets, baritone sax, piano montuno, congas, timbales and cowbell; no strings. |
+| `salsa-orquestal` | Salsa orquestal | salsa | Original (Lyria), no external author credit | Salsa with orchestra (piano montuno, trombones, trumpets, congas-timbales-bongo). Generated with Lyria; the prompt was not kept. |
+| `pro-merengue-a` | Merengue A | merengue | Original (Lyria), no external author credit | Fast Dominican merengue, 150 BPM, instrumental: tambora, güira, bass, piano, sax section and two trumpets; no strings or synthesizers. |
+| `cumbia-peruana-b` | Cumbia peruana B | cumbia-peruana | Original (Lyria), no external author credit | Andean chicha (Amazonian cumbia with huayno), ~103 BPM: guitar with wah-wah and fuzz plus organ; güiro, timbales and congas; quena and charango. |
+| `cumbia-villera-b` | Cumbia villera B | cumbia-villera | Original (Lyria), no external author credit | Cumbia villera from the Buenos Aires suburbs, ~95 BPM, raw and lo-fi: portable keyboard with a deliberately cheap sound, dry kick drum, tin güiro. |
+| `cl-reggaeton-a` | Reggaeton chileno A | reggaeton-cl | Original (Lyria), no external author credit | Classic 2000s reggaeton (perreo), ~95 BPM: brass-style synth stabs with real trumpets, dembow, sub-bass, timbales and siren. |
+| `reggaeton-g` | Reggaeton G (retired: no longer appears in new recaps) | reggaeton-cl | Original (Lyria), no external author credit | Reggaeton-reparto hybrid, ~104 BPM: heavy brass section up front, dembow with rumba claves and a synthetic marimba loop. |
+| `mx-c` | Mexico C | mexico | Original (Lyria), no external author credit | Son jarocho from Veracruz, ~120 BPM in 6/8: jarocho harp, requinto and jaranas, zapateado on a wooden platform and quijada. |
+| `brasil-pro-pagode-c` | Pagode C | brasil | Original (Lyria), no external author credit | Pagode with brass (Sunday barbecue), ~110 BPM: trumpet and trombone, cuíca, pandeiro, tantã, repique de mão and surdo. |
+| `v2-hardbass-a` | Hardbass A | hardbass | Original (Lyria), no external author credit | Russian/CIS hardbass, 155 BPM, minor key: off-beat "donk" bass, synth stabs and a four-on-the-floor kick. |
+| `v2-guofeng-b` | Guofeng B | guofeng | Original (Lyria), no external author credit | Guofeng percussion, 136 BPM, D minor pentatonic: pipa and erhu in call and response over tanggu drums, gongs and cymbals. |
+| `v2-budots-b` | Budots B | budots | Original (Lyria), no external author credit | Filipino budots, 145 BPM, starts at full energy: "tiw tiw" whistle, four-on-the-floor kick and off-beat trance bass. |
+| `v2-funkot-b` | Funkot B | funkot | Original (Lyria), no external author credit | Indonesian funkot / jedag-jedug, 160 BPM, starts at full energy: shrill synthesizer, kendang pattern and a very fast kick. |
+| `v2-molam-a` | Molam A | molam | Original (Lyria), no external author credit | Molam / luk thung from northeast Thailand, 150 BPM: fast phin lute riff, hand percussion, electric bass and khaen in the background. |
+| `v2-vinahouse-c` | Vinahouse C | vinahouse | Original (Lyria), no external author credit | Vietnamese vinahouse, 128 BPM: house with a percussive piano stab as the hook. |
 
-## Cómo dar feedback sobre una canción
+## How to give feedback on a song
 
-Usa el [formulario de música](https://github.com/mejorame/dota-recap-i18n/issues/new?template=musica.yml). Desde la web, el botón de feedback del reel ya llena el id de la canción y el segundo exacto donde pasó algo.
+Use the [music form](https://github.com/mejorame/dota-recap-i18n/issues/new?template=musica.yml). From the site, the reel's feedback button already fills in the song id and the exact second where something happened.
 
-**Canciones que sí podemos usar:** CC0, CC BY o dominio público, con link a la fuente. **Canciones famosas, comerciales o con copyright no se pueden usar**, aunque sean "solo 30 segundos".
+**Songs we can use:** CC0, CC BY or public domain, with a link to the source. **Famous, commercial or copyrighted songs cannot be used**, even if it is "only 30 seconds".

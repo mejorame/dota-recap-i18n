@@ -1,7 +1,7 @@
 {
  "lang": "es-PE",
  "exportedFrom": "app/public/jokes",
- "slots": 547,
+ "slots": 811,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -31,64 +31,124 @@
   "X": "Fulano",
   "Y": "Mengano",
   "against_pl": "12 partidas",
+  "alltime_hours": "12",
+  "amount": "12",
   "brag_who": "Ale",
   "break_mine_pl": "40 partidas",
   "break_month": "Junio",
   "break_theirs_pl": "40 partidas",
-  "break_together": "3",
+  "break_together_just": "12",
+  "break_together_word": "12",
+  "busiest_date": "12",
+  "busiest_pl": "12",
   "caption": "12",
-  "career_hours_pl": "60 horas",
   "charity": "la Teletón",
   "climb_who": "Causa",
   "combo_games_pl": "40 partidas",
   "combo_title": "Lion + Juggernaut",
   "combo_wins_pl": "48 victorias",
-  "compare_unit": "maratones completas de Breaking Bad",
+  "create": "12",
+  "creep_assists_pl": "12",
+  "creep_date": "12",
+  "creep_gpm": "12",
+  "creep_hero": "12",
+  "creep_min": "12",
+  "cursed_games_pl": "40 partidas",
+  "cursed_hero": "12",
+  "cursed_wr": "12",
+  "date": "12",
   "days_pl": "17 días completos",
+  "fast_date": "12",
+  "fast_hero": "12",
+  "fast_min": "12",
   "fed_who": "Causa",
+  "feed_date": "12",
+  "feed_deaths_pl": "12",
+  "feed_hero": "12",
+  "feed_min": "12",
   "first_match_year": "2012",
   "flights_pl": "4 vuelos",
   "flights_word": "4 vuelos",
+  "friend_first_year": "12",
+  "friend_life_hours": "12",
   "games_word": "partidas",
-  "gap_from": "3 de abril",
-  "gap_to": "19 de junio",
+  "gone": "12",
   "grey_hours_pl": "60 horas",
-  "gym_sessions": "212",
+  "hero_friend": "12",
+  "hero_friend_games_pl": "40 partidas",
   "hero_games_pl": "40 partidas",
+  "hero_hi_pl": "12",
+  "hero_hi_who": "12",
+  "hero_lo_pl": "12",
+  "hero_lo_who": "12",
+  "hero_me": "12",
+  "hero_me_games_pl": "40 partidas",
   "hero_name": "Pudge",
   "hero_wins_pl": "48 victorias",
   "hours_fmt": "412",
   "id": "12",
+  "kda_hi": "12",
+  "kda_hi_who": "12",
+  "kda_lo": "12",
+  "kda_lo_who": "12",
+  "kil_date": "12",
+  "kil_hero": "12",
+  "kil_kills_pl": "12",
+  "kil_min": "12",
   "late_games_count": "38",
+  "leave_pl": "12",
+  "leave_who": "12",
+  "left": "12",
   "license": "brevete",
   "local_flight": "Cusco",
   "longest_date": "14 de agosto",
+  "longest_min": "12",
   "loss_streak": "7",
   "lp_l": "9",
   "lp_stints": "3",
   "lp_w": "4",
   "medal_end": "Leyenda 1",
+  "medal_friend": "12",
+  "medal_me": "12",
   "medal_name": "Arconte 3",
   "medal_start": "Arconte 3",
+  "min": "12",
+  "miracle_pl": "12",
   "mmr_signed": "-180",
   "mmr_tail": " y subieron 12 MMR",
   "movies_pl": "206 películas",
+  "my_first_year": "12",
+  "my_life_hours": "12",
   "my_x_games_pl": "40 partidas",
   "n": "12",
   "name": "12",
+  "never_apm": "12",
+  "never_date": "12",
+  "never_hero": "12",
+  "never_min": "12",
+  "other_medal": "12",
+  "other_name": "12",
+  "other_years": "12",
   "outro_phrase": "El MMR no se sube solo.",
   "pair_games": "40",
+  "party_pct": "12",
   "peak_hour": "2 a. m.",
-  "peak_month": "Marzo",
   "peak_tilt_hour": "3 a. m.",
   "pension": "la AFP",
   "people_pl": "14 personas",
+  "pure_pct": "12",
   "ranked_pct": "93",
   "ranked_share_pct": "64",
+  "revenge_streak": "12",
+  "serve": "12",
   "share_pct": "34",
   "shared_count_pl": "85 veces",
+  "since_year": "12",
+  "solo_pct": "12",
+  "stack_pct": "12",
   "stuck_name": "Ale",
   "stuck_years": "9",
+  "sum_years": "12",
   "tilt_n": "4",
   "together_games_pl": "40 partidas",
   "top_hero": "Pudge",
@@ -98,13 +158,18 @@
   "turbo_pct": "82",
   "unique_heroes": "87",
   "unique_heroes_pl": "9 héroes distintos",
+  "v": "12",
   "verdict": "Fiel hasta el final",
   "win_streak": "8",
   "winrate_fmt": "48",
   "work": "chamba",
+  "wr_apart": "12",
+  "wr_drop": "12",
+  "wr_together": "12",
   "x_games_pl": "40 partidas",
   "year": "2026",
-  "years_playing": "13"
+  "years_playing": "13",
+  "years_together": "12"
  },
  "data": [
   {
@@ -987,408 +1052,6 @@
    ]
   },
   {
-   "id": "compare",
-   "slide": "compare",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "both",
-   "condition": {
-    "es": "Sin condición: siempre puede salir",
-    "en": "No condition: can always appear"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "Y eligieron Dota. Todas las veces.",
-      "solo": "Y elegiste Dota. Todas las veces."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "Y aun así volvieron a darle a buscar partida.",
-      "solo": "Y aun así volviste a darle a buscar partida."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "duo": "Y nadie les dijo \"ya fue\".",
-      "solo": "Y nadie te dijo \"ya fue\"."
-     }
-    }
-   ]
-  },
-  {
-   "id": "partner_more",
-   "slide": "partner",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "duo",
-   "condition": {
-    "es": "más de 2 horas juntos por noche",
-    "en": "more than 2 hours together per night"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "Más tiempo del que muchas parejas pasan juntas. Y ni anillo hay."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "Más horas con {F} que con tu pareja. Pregunta incómoda: ¿lo saben?"
-     }
-    }
-   ]
-  },
-  {
-   "id": "partner_less",
-   "slide": "partner",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "duo",
-   "condition": {
-    "es": "Sin condición: siempre puede salir",
-    "en": "No condition: can always appear"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "Menos que una pareja promedio. Pero ojo: se acerca."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "Menos de lo que pasa una pareja promedio. Todavía hay esperanza para tu relación."
-     }
-    }
-   ]
-  },
-  {
-   "id": "career_uni",
-   "slide": "career",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "both",
-   "condition": {
-    "es": "al menos 5400 horas de juego (equivale a carrera)",
-    "en": "at least 5400 hours played (degree equivalent)"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "Podrían haber terminado una carrera universitaria completa. Pero no: Dota.",
-      "solo": "Podrías haber terminado una carrera universitaria completa. Pero no: Dota."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "Una carrera completa, con tesis incluida. Y ustedes, dale con el Dota.",
-      "solo": "Una carrera completa, con tesis incluida. Y tú, dale con el Dota."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "duo": "Pudieron ser ingenieros. Los dos. Pero había que sacar el BKB.",
-      "solo": "Pudiste ser ingeniero. Pero había que sacar el BKB."
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "duo": "Sus mamás hicieron la cuenta y prefieren no hablar del tema.",
-      "solo": "Tu mamá hizo la cuenta y prefiere no hablar del tema."
-     }
-    },
-    {
-     "letter": "E",
-     "text": {
-      "both": "Con honores en el Dota, no en la universidad."
-     }
-    }
-   ]
-  },
-  {
-   "id": "career_tech",
-   "slide": "career",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "both",
-   "condition": {
-    "es": "al menos 2160 horas de juego (equivale a carrera) y menos de 5400 horas de juego (equivale a carrera)",
-    "en": "at least 2160 hours played (degree equivalent) and fewer than 5400 hours played (degree equivalent)"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "Les alcanzaba para terminar una carrera técnica. Sus papás, felices.",
-      "solo": "Te alcanzaba para terminar una carrera técnica. Tus papás, felices."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "Con eso sacaban una carrera técnica. Ustedes eligieron Dota.",
-      "solo": "Con eso sacabas una carrera técnica. Elegiste Dota."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "duo": "Una carrera técnica en el bolsillo. Pero siguen en la cola.",
-      "solo": "Una carrera técnica en el bolsillo. Pero sigues en la cola."
-     }
-    }
-   ]
-  },
-  {
-   "id": "career_sem",
-   "slide": "career",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "both",
-   "condition": {
-    "es": "al menos 540 horas de juego (equivale a carrera) y menos de 2160 horas de juego (equivale a carrera)",
-    "en": "at least 540 hours played (degree equivalent) and fewer than 2160 hours played (degree equivalent)"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "Ciclos enteros de universidad. Ustedes los pasaron en la cola.",
-      "solo": "Ciclos enteros de universidad. Tú los pasaste en la cola."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "Los cuadernos quedaron en blanco, pero el MMR está lleno."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "duo": "Con esas horas ya habrían sacado créditos. Pero no: una más.",
-      "solo": "Con esas horas ya habrías sacado créditos. Pero no: una más."
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "duo": "Matriculados en Dota, asistencia perfecta.",
-      "solo": "Matriculado en Dota, asistencia perfecta."
-     }
-    }
-   ]
-  },
-  {
-   "id": "career_mid",
-   "slide": "career",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "both",
-   "condition": {
-    "es": "al menos 60 horas de juego (equivale a carrera) y menos de 540 horas de juego (equivale a carrera)",
-    "en": "at least 60 hours played (degree equivalent) and fewer than 540 hours played (degree equivalent)"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "Con asistencia, parciales y final. Y ustedes aprendiendo a stackear.",
-      "solo": "Con asistencia, parciales y final. Y tú aprendiendo a stackear."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "Cursos que pudieron aprobar. O jalar con dignidad.",
-      "solo": "Cursos que pudiste aprobar. O jalar con dignidad."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "duo": "Eso en cursos aprobados. En Dota siguen llevando el mismo por tercera vez.",
-      "solo": "Eso en cursos aprobados. En Dota sigues llevando el mismo por tercera vez."
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "duo": "Todavía no es una carrera, pero el adelanto de ciclo ya lo hicieron.",
-      "solo": "Todavía no es una carrera, pero el adelanto de ciclo ya lo hiciste."
-     }
-    }
-   ]
-  },
-  {
-   "id": "career_short",
-   "slide": "career",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "both",
-   "condition": {
-    "es": "al menos 10 horas de juego (equivale a carrera) y menos de 60 horas de juego (equivale a carrera)",
-    "en": "at least 10 hours played (degree equivalent) and fewer than 60 hours played (degree equivalent)"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "Chambearon gratis. Y encima feedeando.",
-      "solo": "Chambeaste gratis. Y encima feedeando."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "Ni para un ciclo les alcanza. Lo suyo es part time.",
-      "solo": "Ni para un ciclo te alcanza. Lo tuyo es part time."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "both": "Turno completo en la mid, sin sueldo ni refrigerio."
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "duo": "Nadie les va a pagar esas horas extra. Ni Gaben.",
-      "solo": "Nadie te va a pagar esas horas extra. Ni Gaben."
-     }
-    }
-   ]
-  },
-  {
-   "id": "career_min",
-   "slide": "career",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "both",
-   "condition": {
-    "es": "menos de 10 horas de juego (equivale a carrera)",
-    "en": "fewer than 10 hours played (degree equivalent)"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "Ni una temporada completa. ¿Seguro que juegan Dota?",
-      "solo": "Ni una temporada completa. ¿Seguro que juegas Dota?"
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "Eso se ve en una tarde de domingo. Casuales.",
-      "solo": "Eso se ve en una tarde de domingo. Casual."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "duo": "Ni para un ciclo, ni para un vicio. Recién están calentando.",
-      "solo": "Ni para un ciclo, ni para un vicio. Recién estás calentando."
-     }
-    }
-   ]
-  },
-  {
-   "id": "gym_150",
-   "slide": "gym",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "both",
-   "condition": {
-    "es": "al menos 150 sesiones de gym (horas / 2)",
-    "en": "at least 150 gym sessions (hours / 2)"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "{gym_sessions} sesiones de gym. Pero bueno, la espalda ya se acostumbró a la silla."
-     }
-    }
-   ]
-  },
-  {
-   "id": "gym_50",
-   "slide": "gym",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "both",
-   "condition": {
-    "es": "al menos 50 sesiones de gym (horas / 2)",
-    "en": "at least 50 gym sessions (hours / 2)"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "Al menos el cardio de correr a la fuente sí lo hicieron.",
-      "solo": "Al menos el cardio de correr a la fuente sí lo hiciste."
-     }
-    }
-   ]
-  },
-  {
-   "id": "gym_low",
-   "slide": "gym",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "both",
-   "condition": {
-    "es": "menos de 50 sesiones de gym (horas / 2)",
-    "en": "fewer than 50 gym sessions (hours / 2)"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Ni para la matrícula. Bueno, tampoco te ibas a ir."
-     }
-    }
-   ]
-  },
-  {
    "id": "wl_60",
    "slide": "wl",
    "slideTypes": [
@@ -1527,7 +1190,8 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tu plan definitivamente está funcionando. (guiño)"
+      "duo": "El plan de los dos definitivamente está funcionando. (guiño)",
+      "solo": "Tu plan definitivamente está funcionando. (guiño)"
      }
     },
     {
@@ -1888,7 +1552,8 @@
     {
      "letter": "B",
      "text": {
-      "both": "Puro normal. El MMR no te quita el sueño."
+      "duo": "Puro normal. El MMR no les quita el sueño.",
+      "solo": "Puro normal. El MMR no te quita el sueño."
      }
     }
    ]
@@ -2002,31 +1667,36 @@
     {
      "letter": "A",
      "text": {
-      "both": "{mmr_signed} MMR. Donados a la comunidad. Qué buen corazón, ni {charity}."
+      "duo": "{mmr_signed} MMR entre los dos. Donados a la comunidad. Qué buen corazón, ni {charity}.",
+      "solo": "{mmr_signed} MMR. Donados a la comunidad. Qué buen corazón, ni {charity}."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "{mmr_signed} MMR. Tu inversión en Dota cayó más que la bolsa."
+      "duo": "{mmr_signed} MMR. Su inversión en Dota cayó más que la bolsa.",
+      "solo": "{mmr_signed} MMR. Tu inversión en Dota cayó más que la bolsa."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "{mmr_signed} MMR. Ni {pension} te quita tanto."
+      "duo": "{mmr_signed} MMR. Ni {pension} les quita tanto.",
+      "solo": "{mmr_signed} MMR. Ni {pension} te quita tanto."
      }
     },
     {
      "letter": "D",
      "text": {
-      "both": "{mmr_signed} MMR. Dime que fue por el equipo."
+      "duo": "{mmr_signed} MMR. Díganme que fue por el equipo.",
+      "solo": "{mmr_signed} MMR. Dime que fue por el equipo."
      }
     },
     {
      "letter": "E",
      "text": {
-      "both": "{mmr_signed} MMR. La economía del lobby te lo agradece."
+      "duo": "{mmr_signed} MMR. La economía del lobby se lo agradece a los dos.",
+      "solo": "{mmr_signed} MMR. La economía del lobby te lo agradece."
      }
     }
    ]
@@ -2054,7 +1724,8 @@
     {
      "letter": "B",
      "text": {
-      "both": "{mmr_signed} MMR. Subiendo, aunque sea de a poquito."
+      "duo": "{mmr_signed} MMR. Subiendo juntos, aunque sea de a poquito.",
+      "solo": "{mmr_signed} MMR. Subiendo, aunque sea de a poquito."
      }
     },
     {
@@ -2066,13 +1737,15 @@
     {
      "letter": "D",
      "text": {
-      "both": "{mmr_signed} MMR. El único número verde de tu vida."
+      "duo": "{mmr_signed} MMR. El único número verde que comparten.",
+      "solo": "{mmr_signed} MMR. El único número verde de tu vida."
      }
     },
     {
      "letter": "E",
      "text": {
-      "both": "{mmr_signed} MMR. Mejor que cualquier inversión que hayas hecho."
+      "duo": "{mmr_signed} MMR. Mejor que cualquier inversión que hayan hecho.",
+      "solo": "{mmr_signed} MMR. Mejor que cualquier inversión que hayas hecho."
      }
     }
    ]
@@ -2186,8 +1859,7 @@
    "id": "late_night_tilt",
    "slide": "late_night_tilt",
    "slideTypes": [
-    "big",
-    "bars"
+    "big"
    ],
    "field": "sub",
    "mode": "both",
@@ -2301,19 +1973,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{hero_games_pl}, {hero_wins_pl}."
+      "duo": "{M} con {hero_me} ({hero_me_games_pl}). {F} con {hero_friend} ({hero_friend_games_pl}). Cada uno con su vicio."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "{hero_games_pl}, {hero_wins_pl}. Ya ni preguntan qué van a pickear."
+      "duo": "{hero_me} y {hero_friend}. Cuando dudan, ya saben qué pickear."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "{hero_games_pl} y {hero_wins_pl}. Cuando dudan, pickean este."
+      "duo": "{M}: {hero_me}. {F}: {hero_friend}. Dos mains, cero sorpresas."
      }
     }
    ]
@@ -2368,43 +2040,43 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{grey_hours_pl} esperando reaparecer. Y todavía dicen que fue lag.",
-      "solo": "{grey_hours_pl} esperando reaparecer. Y todavía culpas al lag."
+      "duo": "{grey_hours_pl} esperando el respawn entre los dos. Y todavía dicen que fue lag.",
+      "solo": "{grey_hours_pl} esperando el respawn. Y todavía culpas al lag."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "Entre los dos: {grey_hours_pl} de cuenta regresiva para reaparecer.",
-      "solo": "{grey_hours_pl} de cuenta regresiva para reaparecer."
+      "duo": "Entre los dos pasaron {grey_hours_pl} mirando el contador. Tiempo de sobra para hacer scroll en TikTok.",
+      "solo": "{grey_hours_pl} mirando el contador. Tiempo de sobra para hacer scroll en TikTok."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "Entre los dos pasaron {grey_hours_pl} muertos. Tiempo de sobra para hacer scroll en TikTok.",
-      "solo": "Pasaste {grey_hours_pl} muerto. Tiempo de sobra para hacer scroll en TikTok."
+      "duo": "{grey_hours_pl} viviendo en la fuente entre los dos. Ya deberían pagar alquiler.",
+      "solo": "{grey_hours_pl} viviendo en la fuente. Ya deberías pagar alquiler."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "{grey_hours_pl} de muertos entre los dos: alt-tab a Instagram y de vuelta, como si nada.",
-      "solo": "{grey_hours_pl} muerto: alt-tab a Instagram y de vuelta, como si nada."
+      "duo": "{grey_hours_pl} en modo espectador entre los dos: alt-tab a Instagram y de vuelta, como si nada.",
+      "solo": "{grey_hours_pl} en modo espectador: alt-tab a Instagram y de vuelta, como si nada."
      }
     },
     {
      "letter": "E",
      "text": {
-      "duo": "Cada muerte, un ratito de Facebook. Suman {grey_hours_pl} entre los dos.",
-      "solo": "Cada muerte, un ratito de Facebook. Suman {grey_hours_pl}."
+      "duo": "Cada muerte, un ratito de Facebook mirando el contador. Suman {grey_hours_pl} entre los dos.",
+      "solo": "Cada muerte, un ratito de Facebook mirando el contador. Suman {grey_hours_pl}."
      }
     },
     {
      "letter": "F",
      "text": {
-      "duo": "{grey_hours_pl} muertos entre los dos. Suficiente para que te llamen y te digan que el Dota no da platita.",
-      "solo": "{grey_hours_pl} muerto. Suficiente para que te llamen y te digan que el Dota no da platita."
+      "duo": "{grey_hours_pl} esperando el respawn entre los dos. Suficiente para que te llamen y te digan que el Dota no da platita.",
+      "solo": "{grey_hours_pl} esperando el respawn. Suficiente para que te llamen y te digan que el Dota no da platita."
      }
     }
    ]
@@ -2413,7 +2085,6 @@
    "id": "schedule_night",
    "slide": "schedule",
    "slideTypes": [
-    "bars",
     "big"
    ],
    "field": "sub",
@@ -2467,7 +2138,6 @@
    "id": "schedule_evening",
    "slide": "schedule",
    "slideTypes": [
-    "bars",
     "big"
    ],
    "field": "sub",
@@ -2513,7 +2183,6 @@
    "id": "schedule_morning",
    "slide": "schedule",
    "slideTypes": [
-    "bars",
     "big"
    ],
    "field": "sub",
@@ -2555,7 +2224,6 @@
    "id": "schedule_afternoon",
    "slide": "schedule",
    "slideTypes": [
-    "bars",
     "big"
    ],
    "field": "sub",
@@ -2604,7 +2272,6 @@
    "id": "schedule_late_count",
    "slide": "schedule",
    "slideTypes": [
-    "bars",
     "big"
    ],
    "field": "sub",
@@ -2658,25 +2325,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{F} jugó {break_theirs_pl} ese mes, solo {break_together} contigo. Y nunca volvió a ser lo mismo."
+      "duo": "{F} jugó {break_theirs_pl} ese mes, {break_together_just} contigo. Y nunca volvió a ser lo mismo."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together}. Pucha. Desde ahí, cada uno por su lado."
+      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together_word}. Pucha. Desde ahí, cada uno por su lado."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "En {break_month}, {F} jugó {break_theirs_pl}... pero contigo solo {break_together}. Desde ahí, cada uno por su lado."
+      "duo": "En {break_month}, {F} jugó {break_theirs_pl}... pero contigo {break_together_just}. Desde ahí, cada uno por su lado."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together}. Pucha. Y nunca volvió a ser lo mismo."
+      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together_word}. Pucha. Y nunca volvió a ser lo mismo."
      }
     }
    ]
@@ -2697,19 +2364,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{F} jugó {break_theirs_pl} ese mes, solo {break_together} contigo. Pero volvieron. El amor en los tiempos del Dota."
+      "duo": "{F} jugó {break_theirs_pl} ese mes, {break_together_just} contigo. Pero volvieron. El amor en los tiempos del Dota."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together}. Pucha. Se reconciliaron en la cola. Como todo en Dota."
+      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together_word}. Pucha. Se reconciliaron en la cola. Como todo en Dota."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together}. Pucha. Pero volvieron. El amor en los tiempos del Dota."
+      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together_word}. Pucha. Pero volvieron. El amor en los tiempos del Dota."
      }
     }
    ]
@@ -2730,19 +2397,19 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Jugaste {break_mine_pl} ese mes, solo {break_together} con {F}. ¿Quién dejó a quién? Y nunca volvió a ser lo mismo."
+      "duo": "Jugaste {break_mine_pl} ese mes, {break_together_just} con {F}. ¿Quién dejó a quién? Y nunca volvió a ser lo mismo."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "En {break_month} jugaste {break_mine_pl}, pero con {F} solo {break_together}. ¿Te cansaste? Desde ahí, cada uno por su lado."
+      "duo": "En {break_month} jugaste {break_mine_pl}, pero con {F} {break_together_just}. ¿Te cansaste? Desde ahí, cada uno por su lado."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "{break_mine_pl} tuyas ese mes y apenas {break_together} con {F}. Se siente la distancia. Y nunca volvió a ser lo mismo."
+      "duo": "{break_mine_pl} tuyas ese mes y {break_together_just} con {F}. Se siente la distancia. Y nunca volvió a ser lo mismo."
      }
     }
    ]
@@ -2763,26 +2430,26 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Jugaste {break_mine_pl} ese mes, solo {break_together} con {F}. ¿Quién dejó a quién? Pero volvieron. El amor en los tiempos del Dota."
+      "duo": "Jugaste {break_mine_pl} ese mes, {break_together_just} con {F}. ¿Quién dejó a quién? Pero volvieron. El amor en los tiempos del Dota."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "En {break_month} jugaste {break_mine_pl}, pero con {F} solo {break_together}. ¿Te cansaste? Se reconciliaron en la cola. Como todo en Dota."
+      "duo": "En {break_month} jugaste {break_mine_pl}, pero con {F} {break_together_just}. ¿Te cansaste? Se reconciliaron en la cola. Como todo en Dota."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "{break_mine_pl} tuyas ese mes y apenas {break_together} con {F}. Se siente la distancia. Pero volvieron. El amor en los tiempos del Dota."
+      "duo": "{break_mine_pl} tuyas ese mes y {break_together_just} con {F}. Se siente la distancia. Pero volvieron. El amor en los tiempos del Dota."
      }
     }
    ]
   },
   {
-   "id": "gap",
-   "slide": "gap",
+   "id": "longestLost",
+   "slide": "longestLost",
    "slideTypes": [
     "big"
    ],
@@ -2796,118 +2463,40 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Del {gap_from} al {gap_to}. Parece que {F} encontró a alguien en su vida... o te dejaron de lado."
+      "duo": "{longest_date}. Más de una hora de partida y la perdieron. Rehenes del Ancient enemigo."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "Del {gap_from} al {gap_to} ni una partida juntos. ¿Se pelearon o se enamoraron?"
+      "duo": "{longest_date}. Perdieron la más larga del año: {longest_min} minutos. A llorar a otro lado."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "Del {gap_from} al {gap_to}: silencio total. Algo pasó y mejor no preguntar."
+      "duo": "{longest_date}. Una hora entera para irse con las manos vacías. Y dijeron \"una más\"."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "Del {gap_from} al {gap_to} no se vieron en la cola. ¿Vacaciones, enamoramiento o ghosteo?"
-     }
-    },
-    {
-     "letter": "E",
-     "text": {
-      "duo": "Un hueco del {gap_from} al {gap_to}. La amistad también se toma sus vacaciones."
+      "duo": "{longest_date}. Una maratón de {longest_min} minutos y la perdieron. JAJAJA"
      }
     }
    ]
   },
   {
-   "id": "longest_win",
-   "slide": "longest",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "duo",
-   "condition": {
-    "es": "la partida más larga se ganó",
-    "en": "the longest game was won"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "{longest_date}. La ganaron. A mimir tranquilos."
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "{longest_date}. La ganaron. Ahí sí no se rindieron."
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "duo": "{longest_date}. La ganaron. Y recién ahí, a mimir."
-     }
-    }
-   ]
-  },
-  {
-   "id": "longest_loss",
-   "slide": "longest",
-   "slideTypes": [
-    "big"
-   ],
-   "field": "sub",
-   "mode": "duo",
-   "condition": {
-    "es": "la partida más larga se perdió",
-    "en": "the longest game was lost"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "duo": "{longest_date}. La perdieron. JAJAJAJA"
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "duo": "{longest_date}. Horas de partida y la perdieron. JAJAJAJA"
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "duo": "{longest_date}. Perdieron la más larga del año. A llorar a otro lado."
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "duo": "{longest_date}. La perdieron. Y dijeron \"una más\". JAJAJA"
-     }
-    }
-   ]
-  },
-  {
-   "id": "longest_stamp",
-   "slide": "longest",
+   "id": "longestLost_stamp",
+   "slide": "longestLost",
    "slideTypes": [
     "big"
    ],
    "field": "stamp",
    "mode": "duo",
    "condition": {
-    "es": "la partida más larga se perdió",
-    "en": "the longest game was lost"
+    "es": "Sin condición: siempre puede salir",
+    "en": "No condition: can always appear"
    },
    "variants": [
     {
@@ -2924,12 +2513,6 @@
     },
     {
      "letter": "C",
-     "text": {
-      "duo": "PERDIERON. QUÉ DOLOR"
-     }
-    },
-    {
-     "letter": "D",
      "text": {
       "duo": "GG. A LLORAR"
      }
@@ -3153,7 +2736,7 @@
     "big"
    ],
    "field": "sub",
-   "mode": "both",
+   "mode": "solo",
    "condition": {
     "es": "al menos 10 años jugando",
     "en": "at least 10 years playing"
@@ -3162,33 +2745,30 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Más de una década jugando. Ya tienen edad para preocuparse por {pension}, pero siguen tilteándose por un support.",
       "solo": "Más de una década jugando. Ya tienes edad para preocuparte por {pension}, pero sigues tilteándote por un support."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Una cuenta de {years_playing} años. Ya podría estar en secundaria."
+      "solo": "Una cuenta de {years_playing} años. Ya podría estar en secundaria."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "{years_playing} años en Dota. Más tiempo que muchos matrimonios."
+      "solo": "{years_playing} años en Dota. Más tiempo que muchos matrimonios."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "{years_playing} años y todavía discuten por el mid. Qué constancia.",
       "solo": "{years_playing} años y todavía discutes por el mid. Qué constancia."
      }
     },
     {
      "letter": "E",
      "text": {
-      "duo": "{years_playing} años jugando. Han visto pasar parches, amigos y relaciones.",
       "solo": "{years_playing} años jugando. Has visto pasar parches, amigos y relaciones."
      }
     }
@@ -3201,7 +2781,7 @@
     "big"
    ],
    "field": "sub",
-   "mode": "both",
+   "mode": "solo",
    "condition": {
     "es": "como máximo 2014 año de la primera partida",
     "en": "at most 2014 year of the first match"
@@ -3210,27 +2790,103 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Juegan desde el {first_match_year}. Sus cuentas de Dota ya están en secundaria y ustedes siguen peleando por el mid.",
       "solo": "Juegas desde el {first_match_year}. Tu cuenta de Dota ya está en secundaria y tú sigues peleando por el mid."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Desde el {first_match_year} en la cola. Eso es lealtad o es condena."
+      "solo": "Desde el {first_match_year} en la cola. Eso es lealtad o es condena."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Primera partida en {first_match_year}. Antes de Yape, antes de todo."
+      "solo": "Primera partida en {first_match_year}. Antes de Yape, antes de todo."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "Juegan desde el {first_match_year}. Ya son parte del mobiliario del juego.",
       "solo": "Juegas desde el {first_match_year}. Ya eres parte del mobiliario del juego."
+     }
+    }
+   ]
+  },
+  {
+   "id": "couple_years_long",
+   "slide": "account_age",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 8 years_together",
+    "en": "at least 8 years_together"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Primera partida juntos en {since_year}. Hay matrimonios que no duran tanto, y con menos peleas por el mid."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{years_together} años juntos. Han visto pasar parches, metas y novias."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Juntos desde {since_year}, antes de Yape y antes de que cada uno cambiara de trabajo tres veces."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{years_together} años de relación estable. Más que muchas parejas, y con peores discusiones."
+     }
+    }
+   ]
+  },
+  {
+   "id": "couple_years",
+   "slide": "account_age",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 1 years_together",
+    "en": "at least 1 years_together"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Juntos desde {since_year}. Una relación seria, con peleas por el mid incluidas."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{years_together} años juntos. Ya les falta poco para el anillo... o el divorcio."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{M} juega desde {my_first_year}; {F}, desde {friend_first_year}. Pero juntos, recién desde {since_year}. Tarde, pero se encontraron."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{years_together} años aguantándose en la cola. Hay parejas que no duran tanto."
      }
     }
    ]
@@ -3242,7 +2898,7 @@
     "big"
    ],
    "field": "sub",
-   "mode": "both",
+   "mode": "solo",
    "condition": {
     "es": "al menos 2000 horas en total",
     "en": "at least 2000 lifetime hours"
@@ -3251,28 +2907,121 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{total_hours} horas en total. Pudieron hacer una maestría, aprender japonés o al menos sacar {license}.",
-      "solo": "{total_hours} horas en total. Pudiste hacer una maestría, aprender japonés o al menos sacar {license}."
+      "solo": "{total_hours} horas de Dota en tu vida. Pudiste hacer una maestría, aprender japonés o al menos sacar {license}."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "{total_hours} horas. Una maestría y hasta un doctorado. En su lugar: Dota."
+      "solo": "{total_hours} horas de Dota desde tu primera partida. Una maestría y hasta un doctorado. En su lugar: Dota."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "{total_hours} horas en total. Ya podrían dar cátedra de Dota.",
-      "solo": "{total_hours} horas en total. Ya podrías dar cátedra de Dota."
+      "solo": "{total_hours} horas de Dota en tu vida. Ya podrías dar cátedra."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "{total_hours} horas en total. Con eso sacaban el {license}... dos veces.",
-      "solo": "{total_hours} horas en total. Con eso sacabas el {license}... dos veces."
+      "solo": "{total_hours} horas de Dota en tu vida. Con eso sacabas el {license}... dos veces."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "solo": "{total_hours} horas dan para una carrera técnica, o casi. Tú elegiste Dota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "lifetime_together_big",
+   "slide": "lifetime_hours",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 2000 alltime_hours",
+    "en": "at least 2000 alltime_hours"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{alltime_hours} horas juntos desde {since_year}. Con ese tiempo ya habrían hecho una maestría. Los dos."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Desde {since_year}: {alltime_hours} horas de Dota juntos. Hay matrimonios que no llegan a tanto."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{alltime_hours} horas juntos. Pudieron aprender japonés, y aquí siguen: pickeando."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{M}: {my_life_hours} h en toda su vida dotera. {F}: {friend_life_hours} h. Juntos: {alltime_hours} h. Lo mejor de las dos cuentas."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "{alltime_hours} horas juntos dan para una carrera técnica cada uno, o casi. Ustedes eligieron Dota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "lifetime_together",
+   "slide": "lifetime_hours",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 150 alltime_hours",
+    "en": "at least 150 alltime_hours"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{alltime_hours} horas juntos desde {since_year}. Más que muchas parejas con anillo."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Desde {since_year} compartiendo cola: {alltime_hours} horas. Y todavía se hablan, qué milagro."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{alltime_hours} horas de Dota juntos. Con ese tiempo ya habrían terminado un diplomado... en Dota."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{alltime_hours} horas desde {since_year}. El tiempo no vuelve, pero tampoco lo piden de vuelta."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "duo": "{alltime_hours} horas juntos. Los cuadernos quedaron en blanco, pero el MMR está lleno."
      }
     }
    ]
@@ -3284,7 +3033,7 @@
     "big"
    ],
    "field": "sub",
-   "mode": "both",
+   "mode": "solo",
    "condition": {
     "es": "veterano estancado en el mismo rango",
     "en": "stuck veteran"
@@ -3293,22 +3042,85 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{stuck_years} años de experiencia y {stuck_name} sigue en {medal_name}. Ni en el Estado los aguantan tanto sin ascender.",
       "solo": "{stuck_years} años de experiencia y sigues en {medal_name}. Ni en el Estado te aguantan tanto sin ascender."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "{stuck_years} años de experiencia y {stuck_name} sigue en {medal_name}. Eso sí es constancia.",
       "solo": "{stuck_years} años de experiencia y sigues en {medal_name}. Eso sí es constancia."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "{stuck_name} lleva {stuck_years} años en {medal_name}. Ya es parte del paisaje.",
       "solo": "Llevas {stuck_years} años en {medal_name}. Ya eres parte del paisaje."
+     }
+    }
+   ]
+  },
+  {
+   "id": "stuck_veteran_both",
+   "slide": "stuck_veteran",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "exactamente 1 stuck_pair y exactamente 1 stuck_both",
+    "en": "exactly 1 stuck_pair and exactly 1 stuck_both"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{sum_years} años de experiencia entre los dos: {M} sigue en {medal_me} y {F} en {medal_friend}. Ni en el Estado aguantan tanto sin ascender."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{M} en {medal_me}, {F} en {medal_friend}. {sum_years} años entre los dos y el MMR sigue igual. Eso sí es constancia."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Entre los dos suman {sum_years} años de experiencia: {medal_me} y {medal_friend}. Ya son parte del paisaje."
+     }
+    }
+   ]
+  },
+  {
+   "id": "stuck_veteran_one",
+   "slide": "stuck_veteran",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "exactamente 1 stuck_pair y exactamente 0 stuck_both",
+    "en": "exactly 1 stuck_pair and exactly 0 stuck_both"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{stuck_name}: {stuck_years} años y sigue en {medal_name}. {other_name}: {other_years} años y {other_medal}. Alguien tiene que cargar el dúo."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{sum_years} años de experiencia entre los dos. {stuck_name} sigue en {medal_name}; {other_name}, en {other_medal}. Uno carrea, el otro mira."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{stuck_name} lleva {stuck_years} años en {medal_name} y {other_name} está en {other_medal}. La amistad se mide en MMR."
      }
     }
    ]
@@ -3511,6 +3323,678 @@
      "text": {
       "duo": "{hours_fmt} horas de sufrimiento. Una terapia les habría salido más barata.",
       "solo": "{hours_fmt} horas de sufrimiento. Una terapia te habría salido más barata."
+     }
+    }
+   ]
+  },
+  {
+   "id": "miracle_wins",
+   "slide": "miracleWins",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 5 miracle_wins",
+    "en": "at least 5 miracle_wins"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Ganaron {miracle_pl} con los dos en 10 muertes o más. Prendan una velita por los randoms que los cargaron."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{miracle_pl} ganadas con los dos feedeando más de 10 veces. Eso no es skill, es un milagro del barrio."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Con 10 muertes cada uno igual ganaron {miracle_pl}. Un aplauso para los randoms que sí jugaron."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{miracle_pl} ganadas con los dos viviendo en la fuente. Ahí hubo ayuda divina."
+     }
+    }
+   ]
+  },
+  {
+   "id": "anchor_effect",
+   "slide": "anchorEffect",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 5 anchor_drop",
+    "en": "at least 5 anchor_drop"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Por separado ganan al menos {wr_apart}%; juntos, {wr_together}%. Rankear en dúo es autosabotaje oficial."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "Estadísticamente juegan mejor separados: {wr_drop} puntos menos de winrate cuando se juntan. Qué amistad tan cara."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{wr_apart}% por separado, {wr_together}% juntos. Ni el dúo los salva de ustedes mismos."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Cada vez que se juntan el winrate baja {wr_drop} puntos. Dos buenos jugadores, un mal dúo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "revenge_queue",
+   "slide": "revengeQueue",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 4 revenge_streak",
+    "en": "at least 4 revenge_streak"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Perdieron {revenge_streak} seguidas y en menos de 15 minutos ya estaban buscando otra. \"Una más para irnos ganando\"."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{revenge_streak} derrotas seguidas sin enfriar la cabeza: cada vez, de vuelta a la cola en menos de 15 minutos."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Tras cada derrota, a la cola en menos de 15 minutos. Así llegaron a {revenge_streak} seguidas. Muy zen todo."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{revenge_streak} derrotas encadenadas y ni un respiro. La venganza se sirve en la siguiente cola... y también se pierde."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kills_in_loss",
+   "slide": "killsInLoss",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "al menos 27 kil_kills",
+    "en": "at least 27 kil_kills"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{kil_kills_pl} con {kil_hero} y perdiste igual. Un 1v9 trágico que nadie te va a reconocer."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{kil_kills_pl} con {kil_hero} y aun así, derrota. Tu equipo te debe una disculpa... o tú a ellos."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Hiciste {kil_kills_pl} con {kil_hero} y el Ancient cayó igual. Carreaste solo, qué solo."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "{kil_kills_pl} y una derrota. El scoreboard te aplaude, el MMR no."
+     }
+    }
+   ]
+  },
+  {
+   "id": "creep_business",
+   "slide": "creepBusiness",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "al menos 1000 creep_gpm",
+    "en": "at least 1000 creep_gpm"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{creep_gpm} GPM y solo {creep_assists_pl} con {creep_hero}. Jugaste simulador de granja mientras tu equipo moría."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{creep_gpm} GPM con {creep_hero} y {creep_assists_pl} en toda la partida. ¿Y las peleas? Ni las viste."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Granja de {creep_gpm} GPM y {creep_assists_pl}. El mapa tenía peleas, tú tenías creeps."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "{creep_gpm} GPM y {creep_assists_pl}. Eres el farmer que el equipo no pidió."
+     }
+    }
+   ]
+  },
+  {
+   "id": "worst_feed",
+   "slide": "worstFeed",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "al menos 23 feed_deaths",
+    "en": "at least 23 feed_deaths"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{feed_deaths_pl} con {feed_hero} en una sola partida. La fuente ya tiene tu silla."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{feed_deaths_pl} en {feed_min} minutos con {feed_hero}. La fuente ya te conoce por tu nombre."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Con {feed_hero} moriste {feed_deaths_pl} en una partida. Más viajes al respawn que un colectivo en hora punta."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "{feed_deaths_pl} en una partida. Eso no es feed, es residencia en la fuente."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cursed_pick",
+   "slide": "cursedPick",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "menos de 35 cursed_wr",
+    "en": "fewer than 35 cursed_wr"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{cursed_wr}% de victorias con {cursed_hero} en {cursed_games_pl} y lo sigues pickeando. Síndrome de Estocolmo puro."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{cursed_games_pl} con {cursed_hero} y ganas solo el {cursed_wr}%. El héroe no te quiere, pero tú a él sí."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "{cursed_hero}: {cursed_wr}% de victorias. Cambia de pick o cambia de terapeuta."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "Con {cursed_hero} ganas el {cursed_wr}% de las veces y vuelves igual. Amor o terquedad."
+     }
+    }
+   ]
+  },
+  {
+   "id": "never_there",
+   "slide": "neverThere",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "menos de 120 never_apm",
+    "en": "fewer than 120 never_apm"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "{never_apm} APM con {never_hero}. ¿Estabas jugando Dota o viendo TikTok mientras te mataban?"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{never_apm} acciones por minuto en una partida de {never_min} minutos. Tu mouse pidió vacaciones."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "{never_apm} APM con {never_hero}. Hasta el creep de lane hacía más clics."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "{never_apm} APM. Eso es leer el chat con un ojo y el celular con el otro."
+     }
+    }
+   ]
+  },
+  {
+   "id": "busiest_day",
+   "slide": "busiestDay",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 5 busiest_games",
+    "en": "at least 5 busiest_games"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{busiest_pl} en un solo día, el {busiest_date}. Ese día la vida social pidió licencia.",
+      "solo": "{busiest_pl} en un solo día, el {busiest_date}. Ese día tu vida social pidió licencia."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "El {busiest_date} jugaron {busiest_pl}. Sin comer ni dormir: una más, una más.",
+      "solo": "El {busiest_date} jugaste {busiest_pl}. Sin comer ni dormir: una más, una más."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{busiest_date}: {busiest_pl} en un día. Eso ya no es un hobby, es un turno."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{busiest_pl} el {busiest_date}. Alguien tenía algo que hacer ese día y no lo hizo.",
+      "solo": "{busiest_pl} el {busiest_date}. Tenías algo que hacer ese día y no lo hiciste."
+     }
+    }
+   ]
+  },
+  {
+   "id": "abandons",
+   "slide": "abandons",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "al menos 3 leave_games",
+    "en": "at least 3 leave_games"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Entre los dos: {leave_pl} con desconexión o abandono. Se les cayó el internet... o las ganas.",
+      "solo": "{leave_pl} con desconexión o abandono. Se te cayó el internet... o las ganas."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{leave_pl} donde alguien se desconectó o abandonó. {leave_who} lleva la delantera.",
+      "solo": "Te desconectaste o abandonaste {leave_pl}. Tu equipo lo recuerda."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{leave_pl} que no terminaron. Eso se llama compromiso a medias.",
+      "solo": "{leave_pl} que no terminaste. Eso se llama compromiso a medias."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "{leave_pl} con desconexión o abandono. El botón de salir tiene más uso que el de comprar BKB."
+     }
+    }
+   ]
+  },
+  {
+   "id": "fastest_loss",
+   "slide": "fastestLoss",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "both",
+   "condition": {
+    "es": "menos de 20 fast_min",
+    "en": "fewer than 20 fast_min"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Perdieron en {fast_min} minutos. Eso no fue una partida, fue un trámite.",
+      "solo": "Perdiste en {fast_min} minutos. Eso no fue una partida, fue un trámite."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{fast_min} minutos y ya estaban mirando la derrota. La más rápida del año.",
+      "solo": "{fast_min} minutos con {fast_hero} y ya estabas mirando la derrota. La más rápida del año."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "{fast_min} minutos. Menos de lo que tarda una pizza en llegar."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "Se acabó en {fast_min} minutos. Ni calentaron.",
+      "solo": "Se acabó en {fast_min} minutos. Ni calentaste."
+     }
+    }
+   ]
+  },
+  {
+   "id": "party_stack",
+   "slide": "partyStack",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 25 stack_pct",
+    "en": "at least 25 stack_pct"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "El {stack_pct}% de sus partidas fue en party de 3 o más. Ustedes no juegan dúo: organizan reuniones."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{stack_pct}% de sus partidas con más gente en la party. El dúo es solo el núcleo del grupo de WhatsApp."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "En el {stack_pct}% de sus partidas llevaron a alguien más. La party es una familia... numerosa."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{stack_pct}% en party de 3 o más. A este paso, la cola es su sala de estar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "party_pure",
+   "slide": "partyStack",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "como máximo 6 stack_pct",
+    "en": "at most 6 stack_pct"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "Solo el {stack_pct}% de sus partidas fue con más gente. Ustedes dos y nadie más: una relación cerrada."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{pure_pct}% de sus partidas fueron solo ustedes dos. Ni un tercero: eso es exclusividad."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "Dúo puro: el {pure_pct}% de las partidas, cero invitados. Más fieles que muchas parejas."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{pure_pct}% a solas los dos. Los demás son extras en su película."
+     }
+    }
+   ]
+  },
+  {
+   "id": "solo_queue_high",
+   "slide": "soloQueue",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "al menos 65 solo_pct",
+    "en": "at least 65 solo_pct"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "El {solo_pct}% de tus partidas fue en solitario. Lobo solitario... o sin amigos que te aguanten."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{solo_pct}% de tus partidas solo, sin party. Tus compañeros de equipo son extras de tu película."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Jugaste el {solo_pct}% de tus partidas sin party. Cada partida, una lotería de randoms."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "{solo_pct}% en solitario. Tu único apoyo es el ping de tu equipo... y ni ese."
+     }
+    }
+   ]
+  },
+  {
+   "id": "solo_queue_low",
+   "slide": "soloQueue",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "solo",
+   "condition": {
+    "es": "como máximo 30 solo_pct",
+    "en": "at most 30 solo_pct"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "solo": "Solo el {solo_pct}% de tus partidas fue en solitario. Tú nunca juegas solo: siempre con alguien al lado."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "solo": "{party_pct}% de tus partidas en party. Tu único modo de jugar es acompañado."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "solo": "Casi nunca juegas solo: el {party_pct}% en party. Los randoms te dan miedo, ¿no?"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "solo": "{party_pct}% en party. Si no hay a quién culpar, no es Dota."
+     }
+    }
+   ]
+  },
+  {
+   "id": "hero_duel",
+   "slide": "heroDuel",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 1.3 hero_ratio",
+    "en": "at least 1.3 hero_ratio"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{hero_hi_who}: {hero_hi_pl}. {hero_lo_who}: {hero_lo_pl}. Uno explora, el otro ya encontró su amor."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "{hero_hi_who} probó {hero_hi_pl} y {hero_lo_who}, {hero_lo_pl}. Uno es turista, el otro es de casa."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{hero_hi_pl} contra {hero_lo_pl}. {hero_lo_who} sabe lo que le gusta; {hero_hi_who} sigue buscando."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{hero_hi_who} cambia de héroe como de polo. {hero_lo_who}, fiel a lo suyo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "kda_duel",
+   "slide": "kdaDuel",
+   "slideTypes": [
+    "big"
+   ],
+   "field": "sub",
+   "mode": "duo",
+   "condition": {
+    "es": "al menos 0.4 kda_gap",
+    "en": "at least 0.4 kda_gap"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "duo": "{kda_hi_who} tiene {kda_hi} de KDA; {kda_lo_who}, {kda_lo}. Uno carrea, el otro explora la fuente."
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "duo": "KDA de {kda_hi_who}: {kda_hi}. KDA de {kda_lo_who}: {kda_lo}. La diferencia se nota... en el scoreboard."
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "duo": "{kda_lo_who} con {kda_lo} de KDA y {kda_hi_who} con {kda_hi}. Alguien está cargando este dúo."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "duo": "{kda_hi} contra {kda_lo}: {kda_hi_who} mata y asiste; {kda_lo_who} acompaña."
      }
     }
    ]
@@ -3994,6 +4478,1925 @@
      "letter": "A",
      "text": {
       "both": "Que el próximo año nos agarre jugando."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.restart",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Repetir desde el inicio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.reroll",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Otro recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.speed",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Velocidad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.speedNow",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Velocidad: {v}x"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.update",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Actualizar recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.fullscreen",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Pantalla completa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.exitFullscreen",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Salir de pantalla completa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.share",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Compartir"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.download",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargar video"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.image",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Guardar imagen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.feedback",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Reportar / sugerir"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.support",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Apoyar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.hd",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Video HD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.mute",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Silenciar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.unmute",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Activar sonido"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.TIPS.back",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/action-tips.js",
+    "en": "public/action-tips.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cerrar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.link",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Apoyar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.title",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Apoyar Dota Recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.intro",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap es gratis. Si quieres ayudar a mantenerlo, puedes aportar desde {min}. Lo que recibes depende del monto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.from",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "desde {amount}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.herald.name",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Heraldo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.divine.name",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Divino"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.immortal.name",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Inmortal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.immortal.line",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Al menos aquí eres inmortal."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.perkOneVideo",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "1 video HD del recap desde el que pagas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.perkCredits",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "${n} créditos de video HD, de cualquiera de tus recaps"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.perkDays",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Sin límites diarios por ${n} días"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.perkNicknames",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tus apodos en tus videos HD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.perkEgg",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Un detalle reservado para el futuro mini-drama con IA (todavía no existe)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.other",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Otro monto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.amountAria",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Aportar ${a}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.note",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El pago lo procesa Polar. Tu video HD lo ves y descargas aquí, con tu cuenta de Steam."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.fund",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Parte de tu donación va a un fondo que cubre recaps para todos (tú eliges cuánto)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.fundChoose",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Para el fondo comunitario:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.fundDefaultChip",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Sugerido"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.fundCaption",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "${pct}% · ~${n} recaps"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.fundMine",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu apoyo suma ~${n} recaps al fondo comunitario."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.fundPending",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu aporte de ~${n} recaps al fondo comunitario se activa el ${date} (esperamos 14 días por seguridad)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.policy",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Las donaciones son voluntarias y no reembolsables."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.cancel",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cerrar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.opening",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Abriendo el pago…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.failed",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos abrir el pago. Inténtalo de nuevo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.login",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Inicia sesión con Steam para apoyar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.badge",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Donador · ${tier} · ${n === 1 ? \"1 video\" : "
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.keep",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Servimos tus videos hasta el {date}: descárgalos antes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.rest",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El resto va al desarrollo del próximo año."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.creditsLeft",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Te quedan ${n} ${n === 1 ? \"video HD\" : \"videos HD\"}${until ? "
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.creditsNone",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No te quedan videos HD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.videosLink",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tus videos HD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.videosTitle",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tus videos HD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.videosEmpty",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Aún no tienes videos HD. Genera uno con el botón HD del reel."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.videoReady",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Listo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.videoPreparing",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Preparando tu video HD…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.videoFailed",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No se pudo generar (no se gastó ningún crédito)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.videoExpired",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Venció"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.expires",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "disponible hasta el ${d}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.expiredOn",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "venció el ${d}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.download",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.watch",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ver"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.regenerate",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Volver a generar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.openRecap",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ver recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.hdDownload",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargar en HD · te quedan ${n}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.hdDownloadReady",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargar tu video HD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.hdSupport",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Apoyar para tener videos HD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.confirmTitle",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Generar video HD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.confirmBody",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Esto usa 1 de tus ${n} ${n === 1 ? \"video HD\" : \"videos HD\"}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.confirmYes",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Generar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.confirmNo",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cancelar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.spentToast",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Video HD en camino · te quedan ${n}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.spendFailed",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos generar el video. Inténtalo de nuevo; no se gastó ningún crédito."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.tryTomorrow",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hoy ya se generó el máximo de videos de este recap. Inténtalo mañana; no se gastó ningún crédito."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.alreadyPreparing",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu video HD de este recap ya se está preparando"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.badgeHd",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "HD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.badgePreparing",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "HD · preparando…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.badgeTip",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ver tu video HD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.support.badgeBack",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/donate.js",
+    "en": "public/donate.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Volver al reel en vivo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.herald.name",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Heraldo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.herald.perks.0",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El video HD del recap desde el que pagaste"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.herald.perks.1",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Sin límites diarios por 15 días"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.divine.name",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Divino"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.divine.perks.0",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "3 créditos de video HD, de cualquiera de tus recaps"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.divine.perks.1",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Sin límites diarios por 30 días"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.immortal.name",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Inmortal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.immortal.perks.0",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Al menos aquí eres inmortal."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.immortal.perks.1",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "8 créditos de video HD, de cualquiera de tus recaps"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.immortal.perks.2",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Sin límites diarios por 60 días"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.immortal.perks.3",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Reservado para el futuro mini-drama con IA (aún no existe)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.nicknames",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tus apodos aparecen en tus videos HD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.until",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "vigente hasta el {date}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.credits",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Créditos de video que te quedan: {n}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.videoPreparing",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Estamos preparando tu video HD. Puede tardar unos minutos: toca Actualizar para ver si ya está."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.videoReady",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu video HD está listo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.download",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.keep",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Servimos tus videos hasta el {date}: descárgalos antes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.videoFailed",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos terminar tu video HD. Volveremos a intentarlo cuando actualices esta página; si sigue fallando, pídelo desde tu recap y no gastará créditos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.videoExpired",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Este video venció: los videos HD se guardan 30 días. Puedes volver a generarlo desde tu recap con uno de tus créditos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.login",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "La descarga funciona con la sesión de Steam con la que pagaste: si te la pide, inicia sesión en el sitio y vuelve aquí."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.waiting",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¡Gracias! Estamos preparando tu video HD."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.menu",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Encuentras tus videos en el menú, en «Tus videos HD»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.fundActive",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu apoyo suma ~{n} recaps al fondo comunitario."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.fundPending",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu aporte de ~{n} recaps al fondo comunitario se activa el {date} (esperamos 14 días por seguridad)."
      }
     }
    ]
@@ -5502,107 +7905,6 @@
    ]
   },
   {
-   "id": "text.copy.compare.kicker",
-   "slide": "ui_labels",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/copy.js",
-    "en": "public/jokes/es-PE/copy.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "O dicho de otra forma"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.copy.compare.title",
-   "slide": "ui_labels",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/copy.js",
-    "en": "public/jokes/es-PE/copy.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "{compare_unit}"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.copy.partner.kicker",
-   "slide": "ui_labels",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/copy.js",
-    "en": "public/jokes/es-PE/copy.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Cada noche que jugaste con {F}"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.copy.career.kicker",
-   "slide": "ui_labels",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/copy.js",
-    "en": "public/jokes/es-PE/copy.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Entre los dos: {career_hours_pl}"
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "Con tus {career_hours_pl}"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.copy.gym.kicker",
-   "slide": "ui_labels",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/copy.js",
-    "en": "public/jokes/es-PE/copy.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Traducido a gym"
-     }
-    }
-   ]
-  },
-  {
    "id": "text.copy.wl.kicker",
    "slide": "ui_labels",
    "slideTypes": [],
@@ -5949,62 +8251,6 @@
    ]
   },
   {
-   "id": "text.copy.late_night_tilt_bars.kicker",
-   "slide": "ui_labels",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/copy.js",
-    "en": "public/jokes/es-PE/copy.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Madrugadas"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.copy.late_night_tilt_bars.title",
-   "slide": "ui_labels",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/copy.js",
-    "en": "public/jokes/es-PE/copy.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "{peak_month}: el peak dotero"
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "{peak_month}: su peak dotero"
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "both": "{peak_month}: tu peak dotero"
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "both": "{peak_month}: el mes más dotero"
-     }
-    }
-   ]
-  },
-  {
    "id": "text.copy.combo.kicker",
    "slide": "ui_labels",
    "slideTypes": [],
@@ -6062,7 +8308,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "El héroe de {M} con {F}"
+      "both": "Sus héroes cuando juegan juntos"
      }
     }
    ]
@@ -6081,7 +8327,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "{hero_name}"
+      "both": "{hero_me} + {hero_friend}"
      }
     }
    ]
@@ -6189,80 +8435,6 @@
      "letter": "A",
      "text": {
       "both": "Muertes totales"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.copy.schedule.kicker",
-   "slide": "ui_labels",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/copy.js",
-    "en": "public/jokes/es-PE/copy.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Cuándo jugaron"
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "Cuándo jugaste"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.copy.schedule.title",
-   "slide": "ui_labels",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/copy.js",
-    "en": "public/jokes/es-PE/copy.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "{peak_month}: el peak dotero"
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "{peak_month} fue su peak de Dota"
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "both": "{peak_month} fue tu peak de Dota"
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "both": "{peak_month}: su peak dotero"
-     }
-    },
-    {
-     "letter": "E",
-     "text": {
-      "both": "{peak_month}: tu peak dotero"
-     }
-    },
-    {
-     "letter": "F",
-     "text": {
-      "both": "{peak_month}: el mes más dotero"
      }
     }
    ]
@@ -6379,56 +8551,6 @@
    ]
   },
   {
-   "id": "text.copy.gap.kicker",
-   "slide": "ui_labels",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/copy.js",
-    "en": "public/jokes/es-PE/copy.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "La gran pausa"
-     }
-    },
-    {
-     "letter": "B",
-     "text": {
-      "both": "El gran silencio"
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "both": "Vacaciones de la amistad"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.copy.longest.kicker",
-   "slide": "ui_labels",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/copy.js",
-    "en": "public/jokes/es-PE/copy.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "La partida más larga juntos"
-     }
-    }
-   ]
-  },
-  {
    "id": "text.copy.faced.kicker",
    "slide": "ui_labels",
    "slideTypes": [],
@@ -6499,7 +8621,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "* media de tus partidas, sin medalla registrada"
+      "both": "* media de sus partidas, sin medalla registrada"
      }
     }
    ]
@@ -6556,7 +8678,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Cuenta de Dota"
+      "both": "Tienen una relación de"
      }
     },
     {
@@ -6580,6 +8702,12 @@
    "variants": [
     {
      "letter": "A",
+     "text": {
+      "both": "Toda una vida juntos"
+     }
+    },
+    {
+     "letter": "B",
      "text": {
       "both": "Toda una vida"
      }
@@ -6758,6 +8886,603 @@
      "letter": "A",
      "text": {
       "both": "Salud mental"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.longestLost.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "La derrota más larga"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Una partida de otra época"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.miracleWins.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Milagros del año"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Ganar sin merecerlo"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "La mano de Gaben"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.anchorEffect.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Mejor por separado"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "El efecto ancla"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Rankear juntos, perder juntos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.revengeQueue.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "La cola de la venganza"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Una más y nos vamos"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Sin enfriar la cabeza"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.killsInLoss.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Kills que no alcanzaron"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Un 1v9 sin premio"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Kills que no ganaron nada"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.killsInLoss.receipt",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{kil_hero} · {kil_date} · {kil_min} min"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.creepBusiness.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Simulador de granja"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Granja sin peleas"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "El farmer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.creepBusiness.receipt",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{creep_hero} · {creep_date} · {creep_min} min"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.worstFeed.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu partida más feed"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "La fuente te extraña"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Tu récord de muertes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.worstFeed.receipt",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{feed_hero} · {feed_date} · {feed_min} min"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.cursedPick.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El pick maldito"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Estocolmo pickeado"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "El héroe que no te quiere"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.neverThere.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¿Estabas ahí?"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Modo piloto automático"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Tu mouse de vacaciones"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.neverThere.receipt",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{never_hero} · {never_date} · {never_min} min"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.heroDuel.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Turista o fiel"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "El turista y el fiel"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "¿Cuántos héroes?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.kdaDuel.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "KDA: el duelo"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Quién carrea a quién"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "KDA a KDA"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.busiestDay.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El día más intenso"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "El día que no vieron el sol"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "El día que no viste el sol"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Un día sin salir de casa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.abandons.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Se les cayó el internet"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Se te cayó el internet"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Desconexión total"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "El botón de salir"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.fastestLoss.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "La derrota más rápida"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Un trámite"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Menos de lo que tarda una pizza"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.fastestLoss.receipt",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "{fast_date} · {fast_min} min"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.partyStack.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "La party"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Más gente en la party"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "El grupo de WhatsApp"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.copy.soloQueue.kicker",
+   "slide": "ui_labels",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/copy.js",
+    "en": "public/jokes/es-PE/copy.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Solo o acompañado"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Lobo solitario o sociable"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Con o sin party"
      }
     }
    ]
@@ -6986,82 +9711,6 @@
      "letter": "A",
      "text": {
       "both": "${days} de 365 días, sin parar (${pct}% del año)"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.t:USTEDES, POR NOCHE",
-   "slide": "ui_engine",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/engine/slides.js",
-    "en": "public/engine/slides.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "USTEDES, POR NOCHE"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.t:PAREJA PROMEDIO",
-   "slide": "ui_engine",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/engine/slides.js",
-    "en": "public/engine/slides.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "PAREJA PROMEDIO"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.t:min",
-   "slide": "ui_engine",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/engine/slides.js",
-    "en": "public/engine/slides.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "min"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.t:${n} de ${s.degree} ciclos de una carrera",
-   "slide": "ui_engine",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/engine/slides.js",
-    "en": "public/engine/slides.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "${n} de ${s.degree} ciclos de una carrera"
      }
     }
    ]
@@ -7409,82 +10058,6 @@
    ]
   },
   {
-   "id": "text.units.gym.duo.0",
-   "slide": "ui_units",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/index.js",
-    "en": "public/jokes/es-PE/index.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "sesión de gym cada uno"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.units.gym.duo.1",
-   "slide": "ui_units",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/index.js",
-    "en": "public/jokes/es-PE/index.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "sesiones de gym cada uno"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.units.gym.solo.0",
-   "slide": "ui_units",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/index.js",
-    "en": "public/jokes/es-PE/index.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "sesión de gym"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.units.gym.solo.1",
-   "slide": "ui_units",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/index.js",
-    "en": "public/jokes/es-PE/index.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "sesiones de gym"
-     }
-    }
-   ]
-  },
-  {
    "id": "text.units.lowprio.0",
    "slide": "ui_units",
    "slideTypes": [],
@@ -7637,7 +10210,7 @@
    ]
   },
   {
-   "id": "text.units.gap.0",
+   "id": "text.units.account_age.duo.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -7650,13 +10223,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "día sin jugar juntos"
+      "both": "año juntos"
      }
     }
    ]
   },
   {
-   "id": "text.units.gap.1",
+   "id": "text.units.account_age.duo.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -7669,51 +10242,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "días sin jugar juntos"
+      "both": "años juntos"
      }
     }
    ]
   },
   {
-   "id": "text.units.longest.0",
-   "slide": "ui_units",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/index.js",
-    "en": "public/jokes/es-PE/index.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "minuto"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.units.longest.1",
-   "slide": "ui_units",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/jokes/es-PE/index.js",
-    "en": "public/jokes/es-PE/index.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "minutos"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.units.account_age.0",
+   "id": "text.units.account_age.solo.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -7732,7 +10267,7 @@
    ]
   },
   {
-   "id": "text.units.account_age.1",
+   "id": "text.units.account_age.solo.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -7751,7 +10286,7 @@
    ]
   },
   {
-   "id": "text.units.lifetime_hours.0",
+   "id": "text.units.lifetime_hours.duo.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -7764,13 +10299,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "hora en total"
+      "both": "hora de Dota juntos desde {since_year}"
      }
     }
    ]
   },
   {
-   "id": "text.units.lifetime_hours.1",
+   "id": "text.units.lifetime_hours.duo.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -7783,13 +10318,89 @@
     {
      "letter": "A",
      "text": {
-      "both": "horas en total"
+      "both": "horas de Dota juntos desde {since_year}"
      }
     }
    ]
   },
   {
-   "id": "text.units.stuck_veteran.0",
+   "id": "text.units.lifetime_hours.solo.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "hora de Dota en tu vida"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.lifetime_hours.solo.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "horas de Dota en tu vida"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.stuck_veteran.duo.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "año de experiencia entre los dos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.stuck_veteran.duo.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "años de experiencia entre los dos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.stuck_veteran.solo.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -7808,7 +10419,7 @@
    ]
   },
   {
-   "id": "text.units.stuck_veteran.1",
+   "id": "text.units.stuck_veteran.solo.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -7941,7 +10552,7 @@
    ]
   },
   {
-   "id": "text.units.partner.hours.0",
+   "id": "text.units.longestLost.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -7954,13 +10565,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "hora juntos por noche"
+      "both": "minuto"
      }
     }
    ]
   },
   {
-   "id": "text.units.partner.hours.1",
+   "id": "text.units.longestLost.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -7973,13 +10584,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "horas juntos por noche"
+      "both": "minutos"
      }
     }
    ]
   },
   {
-   "id": "text.units.partner.minutes.0",
+   "id": "text.units.miracleWins.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -7992,13 +10603,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "minuto juntos por noche"
+      "both": "partida ganada con 10+ muertes cada uno"
      }
     }
    ]
   },
   {
-   "id": "text.units.partner.minutes.1",
+   "id": "text.units.miracleWins.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8011,13 +10622,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "minutos juntos por noche"
+      "both": "partidas ganadas con 10+ muertes cada uno"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.min.0",
+   "id": "text.units.anchorEffect.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8030,13 +10641,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "capítulo de serie"
+      "both": "punto de winrate al jugar juntos"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.min.1",
+   "id": "text.units.anchorEffect.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8049,13 +10660,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "capítulos de serie"
+      "both": "puntos de winrate al jugar juntos"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.short.0",
+   "id": "text.units.revengeQueue.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8068,13 +10679,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "jornada de chamba"
+      "both": "derrota seguida sin enfriar la cabeza"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.short.1",
+   "id": "text.units.revengeQueue.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8087,13 +10698,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "jornadas de chamba"
+      "both": "derrotas seguidas sin enfriar la cabeza"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.mid.0",
+   "id": "text.units.killsInLoss.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8106,13 +10717,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "curso de la universidad"
+      "both": "kill y perdiste igual"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.mid.1",
+   "id": "text.units.killsInLoss.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8125,13 +10736,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "cursos de la universidad"
+      "both": "kills y perdiste igual"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.sem.0",
+   "id": "text.units.creepBusiness.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8144,13 +10755,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "ciclo de universidad"
+      "both": "GPM"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.sem.1",
+   "id": "text.units.creepBusiness.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8163,13 +10774,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "ciclos de universidad"
+      "both": "GPM"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.tech.0",
+   "id": "text.units.worstFeed.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8182,13 +10793,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "carrera técnica"
+      "both": "muerte en una sola partida"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.tech.1",
+   "id": "text.units.worstFeed.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8201,13 +10812,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "carreras técnicas"
+      "both": "muertes en una sola partida"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.uni.0",
+   "id": "text.units.cursedPick.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8220,13 +10831,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "carrera universitaria"
+      "both": "de victorias con {cursed_hero}"
      }
     }
    ]
   },
   {
-   "id": "text.units.career.uni.1",
+   "id": "text.units.cursedPick.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8239,7 +10850,311 @@
     {
      "letter": "A",
      "text": {
-      "both": "carreras universitarias"
+      "both": "de victorias con {cursed_hero}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.neverThere.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "APM en {never_hero}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.neverThere.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "APM en {never_hero}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.heroDuel.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "héroe distinto para {hero_hi_who}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.heroDuel.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "héroes distintos para {hero_hi_who}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.kdaDuel.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "de KDA para {kda_hi_who}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.kdaDuel.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "de KDA para {kda_hi_who}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.busiestDay.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partida en un solo día"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.busiestDay.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partidas en un solo día"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.abandons.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partida con desconexión o abandono"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.abandons.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "partidas con desconexión o abandono"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.fastestLoss.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "minuto y se acabó"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.fastestLoss.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "minutos y se acabó"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partyStack.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "de sus partidas en party de 3 o más"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.partyStack.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "de sus partidas en party de 3 o más"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.soloQueue.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "de tus partidas en solitario"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.soloQueue.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "de tus partidas en solitario"
      }
     }
    ]
@@ -8663,7 +11578,7 @@
    ]
   },
   {
-   "id": "text.comparisons.0",
+   "id": "text.words.kill.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8676,13 +11591,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "maratón completa de Breaking Bad / maratones completas de Breaking Bad"
+      "both": "kill"
      }
     }
    ]
   },
   {
-   "id": "text.comparisons.1",
+   "id": "text.words.kill.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8695,13 +11610,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "vuelo de Lima a Tokio / vuelos de Lima a Tokio"
+      "both": "kills"
      }
     }
    ]
   },
   {
-   "id": "text.comparisons.2",
+   "id": "text.words.death.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8714,13 +11629,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "vez el Mundial 2026 completo (104 partidos) / veces el Mundial 2026 completo (104 partidos)"
+      "both": "muerte"
      }
     }
    ]
   },
   {
-   "id": "text.comparisons.3",
+   "id": "text.words.death.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8733,13 +11648,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "vez todo One Piece / veces todo One Piece"
+      "both": "muertes"
      }
     }
    ]
   },
   {
-   "id": "text.comparisons.4",
+   "id": "text.words.assist.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -8752,7 +11667,26 @@
     {
      "letter": "A",
      "text": {
-      "both": "clásico Perú-Chile con alargue y penales / clásicos Perú-Chile con alargue y penales"
+      "both": "asistencia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.words.assist.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "asistencias"
      }
     }
    ]
@@ -9043,6 +11977,177 @@
    ]
   },
   {
+   "id": "text.season.countdown",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/season.js",
+    "en": "public/season.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Los recaps {year} se pueden crear hasta el {date} · faltan {left}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.season.closed",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/season.js",
+    "en": "public/season.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap {year} cerró. Nos vemos a fin de año."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.season.serveNote",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/season.js",
+    "en": "public/season.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hasta el {date} puedes entrar a descargar tus polaroids y, si donaste, tus videos HD."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.season.keep",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/season.js",
+    "en": "public/season.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Servimos tus videos hasta el {date}: descárgalos antes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.season.day",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/season.js",
+    "en": "public/season.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "día / días"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.season.hourUnit",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/season.js",
+    "en": "public/season.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "h"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.season.minUnit",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/season.js",
+    "en": "public/season.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "min"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.season.lessThanMinute",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/season.js",
+    "en": "public/season.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "menos de 1 min"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.season.wall",
+   "slide": "ui_landing",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/season.js",
+    "en": "public/season.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Negocios locales que apoyaron este año"
+     }
+    }
+   ]
+  },
+  {
    "id": "text.landing.taglines",
    "slide": "ui_landing",
    "slideTypes": [],
@@ -9093,19 +12198,73 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tu Dota Recap 2026 está listo.\nInicia sesión con Steam para verlo."
+      "both": "Tu Dota 2026,\npartida por partida."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Inicia sesión con Steam\ny mira tu año en Dota."
+      "both": "Qué caloooooor."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Tu recap de Dota está listo.\nInicia sesión con Steam."
+      "both": "Un chico está probando\ntodas las papas peruanas."
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "El 67 Concurso Nacional de Marinera\nempieza el sábado 23 de enero de 2027."
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Anoche no cené."
+     }
+    },
+    {
+     "letter": "F",
+     "text": {
+      "both": "Todavía no he jugado GTA VI."
+     }
+    },
+    {
+     "letter": "G",
+     "text": {
+      "both": "Te odio, chico de los sorteos.\nSí, tú sabes quién eres.\n~es bromita"
+     }
+    },
+    {
+     "letter": "H",
+     "text": {
+      "both": "Doctor, le metí un galletazo, pero no me pude\ncontactar con su consultorio. Me llevaron muy rápido."
+     }
+    },
+    {
+     "letter": "I",
+     "text": {
+      "both": "Es lo que hubiese querido\nManuel Scorza."
+     }
+    },
+    {
+     "letter": "J",
+     "text": {
+      "both": "Estoy pensando en amarte una vez más,\npero mi corazón dice que no."
+     }
+    },
+    {
+     "letter": "K",
+     "text": {
+      "both": "And when I'm back in Chiclayo,\nI feel it.\n~king kong, papa, lluvias, basura"
+     }
+    },
+    {
+     "letter": "L",
+     "text": {
+      "both": "♪ Los Lagartos – «Algas» (2016)"
      }
     }
    ]
@@ -9465,6 +12624,44 @@
    ]
   },
   {
+   "id": "text.viewer.reroll",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Otro recap"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.rerollFailed",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos armar otro recap: este es el anterior."
+     }
+    }
+   ]
+  },
+  {
    "id": "text.viewer.recording",
    "slide": "ui_interface",
    "slideTypes": [],
@@ -9555,6 +12752,101 @@
      "letter": "A",
      "text": {
       "both": "Recap no encontrado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.failedGeneric",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Algo salió mal con tu recap. Inténtalo de nuevo en unos minutos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.upstreamDown",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "OpenDota no está respondiendo en este momento. Tu recap se puede generar apenas vuelva."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.rateLimited",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "OpenDota nos pide ir más despacio. Tu recap se puede generar en un momento."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.userRate",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hiciste varios recaps seguidos. Prueba de nuevo en ${w}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.retry",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Reintentar"
      }
     }
    ]
@@ -10030,6 +13322,25 @@
      "letter": "A",
      "text": {
       "both": "Reintentar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.ranking",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ordenando por partidas…"
      }
     }
    ]
@@ -10562,6 +13873,25 @@
      "letter": "A",
      "text": {
       "both": "No pudimos actualizar el recap."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.upstreamDown",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "OpenDota no está respondiendo. Vuelve más tarde para crear tu recap."
      }
     }
    ]
@@ -11669,6 +14999,120 @@
    ]
   },
   {
+   "id": "text.error.notFound",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/error-page.ts",
+    "en": "src/error-page.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Esta página no existe."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.error.recapGone",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/error-page.ts",
+    "en": "src/error-page.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Este recap no existe o ya expiró."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.error.maintenance",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/error-page.ts",
+    "en": "src/error-page.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap está en pausa por hoy. Vuelve pronto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.error.rateLimited",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/error-page.ts",
+    "en": "src/error-page.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Demasiados intentos desde esta red, espera un minuto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.error.home",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/error-page.ts",
+    "en": "src/error-page.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Volver al inicio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.error.seasonClosed",
+   "slide": "ui_notices",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/error-page.ts",
+    "en": "src/error-page.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap {year} cerró. Nos vemos a fin de año."
+     }
+    }
+   ]
+  },
+  {
    "id": "text.worker.too-soon",
    "slide": "ui_notices",
    "slideTypes": [],
@@ -12309,7 +15753,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Reportada: ya no la verás y quien la mandó no podrá enviar más hasta que la revisemos."
+      "both": "Reportada: ya no la verás y esa persona no podrá mandarte más polaroids."
      }
     }
    ]
@@ -12385,7 +15829,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "No logramos achicarla a 15 KB: prueba con otra."
+      "both": "No logramos achicarla a 3 KB: prueba con otra."
      }
     }
    ]
@@ -12505,6 +15949,120 @@
    ]
   },
   {
+   "id": "text.polaroids.copyImage",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Copiar imagen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.shareImage",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Compartir"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.downloadImage",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.imgCopied",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Imagen copiada"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.imgDownloaded",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Imagen descargada"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errImg",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos crear la imagen. Prueba de nuevo."
+     }
+    }
+   ]
+  },
+  {
    "id": "text.polaroids.errAction",
    "slide": "ui_polaroids",
    "slideTypes": [],
@@ -12519,6 +16077,253 @@
      "letter": "A",
      "text": {
       "both": "No pudimos hacerlo. Prueba de nuevo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.downloadMine",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargar mis polaroids"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.downloadCollage",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Descargar collage"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.collageDone",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Collage descargado"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errCollage",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos crear el collage. Prueba de nuevo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.businessLabel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Negocio local"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.blockLabel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No recibir más polaroids de {name}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.blockedLink",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Bloqueados ({n})"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.blockedTitle",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Bloqueados"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.blockedEmpty",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No tienes a nadie bloqueado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.blockedHint",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pueden mandarte polaroids. Ellos no lo saben."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.unblock",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Desbloquear"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.back",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Volver"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.unblocked",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Desbloqueado: ya puede volver a mandarte polaroids"
      }
     }
    ]
@@ -12619,6 +16424,785 @@
      "letter": "A",
      "text": {
       "both": "Donar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.viewer.budgetFund",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/v1-reel.js",
+    "en": "public/v1-reel.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hoy se agotó el cupo de recaps desde nuestro servidor. Si alguien apoya el proyecto, se reabre para todos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.link",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Apoya un negocio local"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.title",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Apoya un negocio local"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.intro",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Como donador, puedes poner un negocio local pequeño en las paredes de polaroids. Se muestra al azar, como una polaroid cuyo único texto es el link de Google Maps."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.rules.0",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Aparece al azar, repartido de forma justa entre los negocios. No damos métricas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.rules.1",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tiene que ser un negocio pequeño y local, que se encuentre solo en Google Maps, Facebook o Instagram."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.rules.2",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Sin apuestas de ningún tipo, sin servicios de software y sin cadenas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.rules.3",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "La persona que mantiene el sitio aprueba cada pedido. Ser donador no garantiza que lo aprobemos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.rules.4",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El único texto que se muestra es el link de Google Maps."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.region",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Región"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.regions.es-PE",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Español (Perú)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.regions.en",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "English"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.regions.ru",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Русский"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.image",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Imagen (se recorta en cuadrado)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.pick",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Elegir imagen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.change",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cambiar imagen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.mapsLabel",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Link de Google Maps"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.mapsLabelRu",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Link de Google Maps o de una página de VK"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.mapsPh",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "https://maps.app.goo.gl/…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.mapsPhRu",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "https://maps.app.goo.gl/… o https://vk.com/…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.submit",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Enviar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.replace",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Reemplazar el pedido"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.close",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cerrar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.sending",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Enviando…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.sent",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Listo: lo revisaremos. Mientras esté pendiente puedes reemplazarlo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.statusLabel",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Estado:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.pending",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "En revisión"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.approved",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Aprobado"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.paused",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "En pausa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.rejected",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No aprobado"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.noteLabel",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Nota:"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errImage",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Elige una imagen y vuelve a intentarlo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errDecode",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos abrir esa imagen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errBig",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No logramos achicar la imagen a 60 KB: prueba con otra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errNoWebp",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu navegador no puede preparar la imagen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errMaps",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El link no es válido: usa un link de Google Maps."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errMapsRu",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El link no es válido: usa un link de Google Maps o de una página de VK."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errAlready",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ya tienes un negocio aprobado o en pausa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errRate",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Demasiados intentos. Prueba más tarde."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errNot",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Esto es para donadores de $10 o más."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errGeneric",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos enviarlo. Prueba de nuevo."
      }
     }
    ]
@@ -12732,7 +17316,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Usamos tu correo solo para enviarte el video."
+      "both": "${SEASON_TEXT.es.keep}"
      }
     }
    ]
@@ -12751,7 +17335,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "¡Gracias! Tu video HD llegará a tu correo en unos minutos"
+      "both": "El resto va al desarrollo del próximo año."
      }
     }
    ]
@@ -12770,7 +17354,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Este pago fue reembolsado."
+      "both": "Apoya un negocio local"
      }
     }
    ]
@@ -12789,7 +17373,938 @@
     {
      "letter": "A",
      "text": {
+      "both": "Usamos tu correo solo para el recibo del pago; el video lo descargas aquí."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.9",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Este pago fue reembolsado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.10",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
       "both": "Estamos confirmando tu pago…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.0.h",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Qué es esto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.0.0",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap es un experimento. Usamos IA para construirlo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.0.1",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cada recurso fue revisado por una persona, pero solo la versión en español (Perú): quien lo desarrolla es peruano y no tiene el contexto para aprobar chistes regionalizados en otros idiomas. Las versiones en inglés y en ruso están localizadas con IA y no están aprobadas por una persona."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.0.2",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No vendemos datos ni usamos rastreadores de terceros. Los únicos anuncios posibles son los de negocios locales pequeños que se explican más abajo, en «Publicidad»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.1.h",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Fechas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.1.0",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Los recaps se pueden crear hasta el {create}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.1.1",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ese día también dejan de funcionar los links compartidos de recaps (/r/…, imágenes y videos públicos)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.1.2",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hasta el {serve} puedes iniciar sesión para descargar tus polaroids (una por una o en un collage) y, si donaste, tus videos HD."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.1.3",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Desde el {gone} se borra todo lo que explica la sección de datos, y solo quedan la portada y esta página."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.2.h",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Donaciones"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.2.0",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Las donaciones pagan los videos HD y una parte va a un fondo comunitario que cubre recaps para todos. El resto va al desarrollo del próximo año."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.2.1",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Son voluntarias y no reembolsables. El pago lo procesa Polar (merchant of record)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.3.h",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Comunidad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.3.0",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No tenemos redes sociales. Los cambios de idioma o de chistes se aceptan solo en GitHub, como pull request al repositorio público https://github.com/mejorame/dota-recap-i18n, y cada PR cambia un solo idioma regionalizado."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.3.1",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El año que viene abriremos un servidor de Discord y buscaremos moderadores. Por ahora, nada más."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.3.2",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Si tienes una idea o sugerencia general, escríbela a ayuda@mejora.me. Solo ideas: por ese correo no se piden negocios ni moderación."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.4.h",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Publicidad"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.4.0",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No hay anuncios, salvo negocios locales muy pequeños que apoyaron el proyecto con $10 USD o más en total."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.4.1",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cómo funciona: quien donó esa cantidad ve en el menú «Apoya un negocio local», sube la imagen (una polaroid), el link de Google Maps y elige la región. Para la región rusa también se acepta el link de una página de VK. Solo se puede tener un negocio a la vez."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.4.2",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Reglas: tiene que ser un negocio pequeño y local, que se encuentre solo en Google Maps, Facebook o Instagram. Sin apuestas de ningún tipo, sin servicios de software y sin cadenas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.4.3",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Donar no garantiza que lo aprobemos: la persona que mantiene el sitio aprueba cada pedido, por región e idioma."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.4.4",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Los negocios aprobados aparecen al azar y repartidos de forma justa, como una polaroid pequeña cuyo único texto es el link (Google Maps; VK en la región rusa). No damos métricas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.4.5",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Como máximo 2 en tu pared, y solo si tu pared ya tiene 3 o más polaroids de amigos. Tu propio negocio aprobado siempre aparece en tu pared, aparte de esos 2. Nunca aparecen en el reel, en los videos, en las tarjetas de vista previa ni en el collage que descargas. Al cerrar, la portada muestra un muro con todos los negocios que apoyaron."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.h",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Qué guardamos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.0",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu recap: el recap calculado (nombres, avatares, ids de cuenta de Steam y estadísticas de partidas) se guarda como JSON en Cloudflare KV para que funcione el link. Quien tenga el link lo ve, hasta el {create}."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.1",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Inicio de sesión: entrar con Steam crea una cookie firmada con tu SteamID. No guardamos contraseñas ni las vemos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.2",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Lista de amigos: al iniciar sesión guardamos tu nombre y avatar, los de tus amigos (hasta 30 días) y la lista de recaps que generaste."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.3",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Apodos: solo en tu navegador. Si compartes un link, los apodos viajan dentro del link; no los guardamos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.4",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Feedback: el texto que envías, con el id del recap, idioma, país, tu id de cuenta de Steam si iniciaste sesión y el user agent."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.5",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Videos en la nube: guardamos el registro del trabajo (recap, idioma, estado, un hash con sal de tu IP para los límites diarios) y el MP4."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.6",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Estadísticas de uso: una línea por acción (inicio de sesión, recap, actualización, video) con fecha, tu id público de Dota, el id del recap, idioma, duración y llamadas a Steam / OpenDota. Sin IP ni datos del navegador, y sin scripts de seguimiento."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.7",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Polaroids: quien hizo un recap contigo puede mandarte una polaroid: un texto de hasta 15 caracteres y, opcionalmente, una foto pequeña (tu navegador la achica y le quita los metadatos). Guardamos el texto, la foto, el nombre de Steam de quien la envía, los ids públicos de ambos y la fecha. Solo tú ves las que recibiste. Puedes borrar una, empezar de cero o reportarla; una reportada desaparece al instante y su remitente no puede mandarte más, sin enterarse. Si borras una puedes elegir no recibir más de esa persona: guardamos su id y nombre junto al tuyo solo para aplicarlo. Los envíos se limitan por día por persona y por red (con un hash con sal de la IP, unos días)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.8",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Donaciones: guardamos la orden (id de cuenta de Steam, recap, monto, estado) y tu correo, solo para el recibo del pago. Del fondo comunitario guardamos una línea anónima por pago."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.9",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Videos HD de donadores: privados, solo tú los ves con tu sesión. Los servimos hasta el {serve}: descárgalos antes. Los apodos que envías se usan solo mientras se hace el video."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.10",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Negocios locales: la imagen, el link de Google Maps, la región, la fecha de aprobación, un contador agregado de impresiones y el id de Steam de quien lo envió, que guardamos en privado para aprobar el pedido y nunca mostramos. No rastreamos a quien lo ve."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.5.11",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cachés cortas de datos públicos de partidas (1 hora) y contadores de límites."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.6.h",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "De dónde salen los datos"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.6.0",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Steam Web API: tu perfil público, lista de amigos y avatares."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.6.1",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "OpenDota: historial público de partidas de Dota 2. Si «Exponer datos públicos de partidas» está apagado en Dota 2, no vemos tus partidas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.7.h",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hosting"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.7.0",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El sitio corre en Cloudflare (Workers, KV, D1, R2, Browser Rendering), que procesa las solicitudes por nosotros."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.8.h",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Borrado y contacto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.8.0",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Desde el {gone} se borran los recaps, perfiles, polaroids (y sus fotos), videos, feedback y registros personales; de las órdenes se quitan tu id de Steam, tu correo y el recap, y de las estadísticas se quitan los ids de cuenta y de recap. Quedan los totales anónimos y los negocios aprobados."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.8.1",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Antes de esa fecha, para borrar algo tuyo usa el formulario de feedback del reel (elige «otro» o «bug») e incluye el link de tu recap. Las polaroids que recibiste las borras tú en tu pared."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.9.h",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Marcas"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.9.0",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota Recap no está afiliado ni respaldado por Valve Corporation. Dota 2 es una marca registrada de Valve Corporation. Steam y el logo de Steam son marcas de Valve Corporation."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.privacy.title",
+   "slide": "ui_privacy",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/privacy.ts",
+    "en": "src/privacy.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Privacidad y reglas"
      }
     }
    ]

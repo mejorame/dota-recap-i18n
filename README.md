@@ -1,141 +1,132 @@
-# Dota Recap: textos, traducciones y feedback
+# Dota Recap: texts, translations and feedback
 
-> **What:** repo público de textos, traducciones y feedback de Dota Recap, con una app estática de revisión de textos por idioma ([`docs/review/`](docs/review/)).
-> **Next:** probar la app con 1-2 revisores nativos (en y ru), activar GitHub Pages (main / root) y correr el prompt de [`docs/review/README.md`](docs/review/README.md) sobre su primer issue `joke-review`.
+> **What:** public repo of the texts, translations and feedback of Dota Recap, with a static text-review app per language ([`docs/review/`](docs/review/)).
+> **Next:** try the review app with 1-2 native reviewers (en and ru), enable GitHub Pages (main / root) and run the prompt of [`docs/review/README.md`](docs/review/README.md) on their first `joke-review` issue.
 
-**Español** | [English](#english)
+This repo is written **for AI agents (translators and maintainers) first**, and for human contributors second. It is in English on purpose. Read this file, then [`AGENTS.md`](AGENTS.md), then the culture guide of the language you touch (`texts/<lang>/README.md`).
 
-## ¿Qué es Dota Recap?
+## What is Dota Recap?
 
-Dota Recap convierte tu año de Dota 2 con tus amigos en un reel corto para compartir: horas
-juntos, rachas, madrugadas, quién le puso los cuernos a quién, con chistes y música. Lo hacemos
-fans, **sin afiliación con Valve**. Dota 2 es una marca de Valve Corporation. Los datos vienen
-de fuentes públicas (OpenDota y la Steam Web API).
+Dota Recap is a yearly Dota 2 recap reel: it turns your year of Dota 2 with a friend (a **duo**: you + one friend) or alone (a **solo** recap) into a short shareable reel: hours together, streaks, late nights, who cheated on whom in the queue, with jokes and music. It is fan-made and **not affiliated with Valve**. Dota 2 is a trademark of Valve Corporation. Data comes from public sources: OpenDota and the Steam Web API.
 
-La web: <https://dota.recap.here>
+Site: <https://dota.recap.here>
 
-## ¿Para qué es este repositorio?
+**It is an experiment built with AI.** Only the Spanish (Peru, `es-PE`) texts were reviewed by a human: the developer is Peruvian and lacks the context to approve another region's jokes. The `en` and `ru` texts are **AI-localized and need native eyes**. That is what this repo is for.
 
-El código de la app es privado. **Este repo es público** y sirve para que cualquiera nos ayude con
-lo que no es código:
+## The season
 
-- **Textos y traducciones**: los textos de la web y del reel ([`texts/`](texts/)).
-- **Chistes y textos**: revísalos con clics en la [revisión de textos](docs/review/) (en tu idioma), o propón ideas nuevas y cambios, para tu país ([`docs/slides.md`](docs/slides.md) explica cuándo sale cada slide).
-- **Música**: las 23 canciones ([`docs/musica.md`](docs/musica.md)) y las probabilidades por país ([`docs/ODDS.md`](docs/ODDS.md)).
-- **Problemas de la web**.
+Recaps can be created **once a year**. Dates of the **2026 season**:
 
-## Cómo dar feedback (sin saber Git)
-
-1. Entra a **[Issues -> New issue](../../issues/new/choose)**.
-2. Elige un formulario: **Traducción / texto raro**, **Música**, **Idea de chiste o slide** o **Problema en la web**.
-3. Llénalo y envíalo. Necesitas una cuenta gratis de GitHub.
-
-Desde la web, los botones de feedback abren el formulario con los datos ya llenos (el texto, la canción y el segundo del reel).
-
-**No pongas datos personales** (nombre real, correo, Steam ID). Este repo es público, y los links
-compartidos de un recap pueden contener apodos.
-
-## Cómo enviar un pull request
-
-Antes de editar, lee [`GLOSSARY.md`](GLOSSARY.md): hay términos y placeholders que no se traducen.
-
-Si sí sabes Git: haz fork, edita los JSON de `texts/<idioma>/` (o copia `texts/es-PE/` a un idioma nuevo), y abre un PR
-contra `main`. Un PR por idioma o tema. Lee [`texts/README.md`](texts/README.md) para el formato.
-
-## Dónde viven los textos
-
-La fuente de cada texto son los paquetes de idioma de la app; aquí se exportan a `data/jokes/<idioma>.json` (lo que ves en la
-[revisión de textos](docs/review/)). Cada elemento de `data` tiene un campo `slide`:
-
-| Texto | `slide` en `data/jokes/<idioma>.json` |
+| Date | What happens |
 |---|---|
-| Chistes | el nombre de la slide (`games`, `wl`, `modes`...) |
-| Frases de cierre | `outro` (ids `outro_NN`) |
-| Tarjeta final (veredictos, cierre) | `ui_closing` |
-| Arquetipos y sellos | `ui_archetypes`, `ui_stamps` |
-| Landing y vista previa del link | `ui_landing` |
-| Interfaz (inicio, amigos, reproductor) | `ui_interface` |
-| Intro, títulos y textos del reel, unidades | `ui_loading`, `ui_labels`, `ui_engine`, `ui_units` |
-| Preguntas frecuentes, avisos, donaciones, privacidad | `ui_faq`, `ui_notices`, `ui_donations`, `ui_privacy` |
+| until **Jan 15, 2027** | recaps can be created; shared links work |
+| Jan 15, 2027 | shared links stop working |
+| until **Jan 31, 2027** | donors can still download their videos and polaroids |
+| **Feb 1, 2027** | everything is deleted |
 
-El HTML estático de la web **no se traduce**: es solo un respaldo en inglés, idéntico a los paquetes (una prueba lo comprueba),
-que se reemplaza al servir la página en tu idioma.
+Text feedback sent now becomes **next year's improvements**: nothing is urgent, and nothing you send is a promise that it ships this season.
 
-*English:* every text comes from the app's language packs, exported to `data/jokes/<lang>.json` (jokes by slide name; site and
-UI texts in the `ui_*` sections above). The static HTML is only a fallback rendered from the packs; don't translate it.
+## What is this repo for?
 
-**Términos que no se traducen** (🔒): [`GLOSSARY.md`](GLOSSARY.md).
+The app's code is private. **This repo is public** so anyone can help with everything that is not code:
 
-## Reglas de tono / Tone rules
+- **Texts and translations**: the site and reel texts ([`texts/`](texts/)).
+- **Jokes**: review them with clicks in the [text review](docs/review/) (in your language), or propose new ones and changes for your country ([`docs/slides.md`](docs/slides.md) explains when each slide appears).
+- **Landing leads**: your free creative space, see the [section below](#landing-leads-your-free-space).
+- **Music**: the 23 songs ([`docs/musica.md`](docs/musica.md)) and the odds per country ([`docs/ODDS.md`](docs/ODDS.md)).
+- **Website problems**.
 
-- Informal, para adultos de **24 a 35**: chamba, sueño, espalda, plata, jefes. No bromas de colegio.
-- **Sin insultos discriminatorios, sin política, sin estereotipos de nacionalidades.**
-- La jerga de Dota es bienvenida (feedear, tiltearse, BKB, carrear, mid...).
-- Adapta a tu país en vez de traducir literal.
-- Dúo = "ustedes"; solo = "tú". No los mezcles.
+## How texts flow
 
-## Para la app (URLs de feedback prefilled)
+```
+ ┌──────────────────────┐   export    ┌──────────────────────────┐   review / PR   ┌───────────────┐
+ │ app language packs   │ ----------> │ this repo                │ <-------------> │ you / agents  │
+ │ (private, the source)│  scripts/   │ data/jokes/<lang>.json   │                 └───────────────┘
+ └──────────────────────┘             │ texts/<lang>/*.json      │
+            ^                         └──────────────────────────┘
+            │    the owner applies accepted changes to the app
+            └─────────────────────────────────────────────────────
+```
 
-Los formularios se pueden abrir con campos ya llenos usando la query string. Los nombres de los
-parámetros son los `id` de los campos del formulario:
+- The app's language packs are the **source of truth**. The team exports them here with `scripts/export-pack.mjs` (-> `texts/<lang>/`) and `scripts/export-from-app.mjs` (-> `data/jokes/<lang>.json`, what the review app shows). Only the team can run them (they need the private app).
+- **Accepted changes are applied to the app by the owner.** Merging a PR here does not publish anything by itself.
+- Each item of `data/jokes/<lang>.json` has a `slide` field:
 
-| Formulario | URL base | Parámetros |
+| Text | `slide` in `data/jokes/<lang>.json` |
+|---|---|
+| Jokes | the slide name (`games`, `wl`, `modes`...) |
+| Closing phrases | `outro` (ids `outro_NN`) |
+| Final card (verdicts, closing) | `ui_closing` |
+| Archetypes and stamps | `ui_archetypes`, `ui_stamps` |
+| Landing and link preview | `ui_landing` |
+| Interface (start, friends, player) | `ui_interface` |
+| Intro, reel titles and labels, units | `ui_loading`, `ui_labels`, `ui_engine`, `ui_units` |
+| FAQ, notices, donations, privacy | `ui_faq`, `ui_notices`, `ui_donations`, `ui_privacy` |
+
+The static HTML of the site is **not translated**: it is only an English fallback, identical to the packs (a test checks it), replaced when the page is served in your language.
+
+**Never-translated terms (🔒):** [`GLOSSARY.md`](GLOSSARY.md).
+
+## Contributing
+
+- **No social networks for now.** A Discord with moderators is planned for next year's season.
+- **Language and joke changes happen ONLY as GitHub pull requests.**
+- **EACH PULL REQUEST CHANGES ONE REGIONALIZED LANGUAGE** (for example `en-US`, `ru-RU`, `es-PE`, or a new one like `es-CL`). Never mix two languages in one PR.
+- **General ideas** (not text changes): email **ayuda@mejora.me**. Ideas only: no personal data, no bug reports with recap links.
+- Before editing a language, read [`GLOSSARY.md`](GLOSSARY.md) and that language's culture guide `texts/<lang>/README.md` (audience, tone, banned words, local references). A new language starts by copying `texts/es-PE/` to `texts/<lang>/` and writing its culture guide.
+- See [`texts/README.md`](texts/README.md) for the file format and [`docs/review/PROCESS.md`](docs/review/PROCESS.md) for the review process an agent should follow.
+
+If you do not use Git, you can still send feedback through **[Issues -> New issue](../../issues/new/choose)** (forms: **Translation / odd text**, **Music**, **Joke or slide idea**, **Website problem**; a free GitHub account is needed). The site's feedback buttons open the form with the text, the song and the reel second already filled in. Issues are triaged by the team; language changes still land through a PR.
+
+**Never include personal data** (real name, email, Steam ID, recap ids, friends' nicknames). This repo is public, and shared recap links can contain nicknames.
+
+## Landing leads: your free space
+
+The **landing** (the first page) shows the title and, under it, a **lead**: a short line that cycles through a list. Every language has its own list.
+
+- **The FIRST lead of each language must stay serious and plain.** It is also the page's meta description and the default link preview, so it must **not reveal the reel's content** (no deaths, tilt, cheating...). Example (es-PE): *"Tu Dota 2026, partida por partida."*; en: *"Your 2026 in Dota, match by match."*
+- **EVERY OTHER LEAD IS FREE.** Put whatever local, absurd, deadpan observation fits your region: weather complaints, something you did not do last night, a game you have not played yet, "news nobody cares about", a local reference only your region gets. They are random, dumb and local on purpose: the landing glitches through them in a fresh order on each visit. Real examples from es-PE:
+  - `Qué caloooooor.`
+  - `Anoche no cené.`
+  - `Todavía no he jugado GTA VI.`
+  - `Es lo que hubiese querido Manuel Scorza.`
+  - `♪ Los Lagartos – «Algas» (2016)`
+- A line starting with **`~`** is rendered as a **small faint note** under the line above it. Use it to defuse a joke that could look aggressive, for example `Te odio, chico de los sorteos.` + `~es bromita` ("I hate you, giveaway guy" + "~just kidding").
+- **Size:** at most **2 lines + 1 note**, about **70 characters per line** (a literal `\n` is a line break).
+- **The owner reviews every lead** before it ships. Not allowed: slurs, politics, attacks on real people, betting, ads, sexual content, or anything mean. A joke that looks aggressive needs the `~` note. No exclamation marks, no emoji in the serious first lead.
+- **Where they live:** in the app, `src/share.ts` -> `LANDING[lang].leads`. Here they are exported as `landing.lead.NN` in [`texts/<lang>/landing.json`](texts/) (`NN = 01` is the serious one) and as the `text.landing.leads` slot (`slide: ui_landing`) of `data/jokes/<lang>.json`. Add yours in a PR that touches **only your language**.
+- Each language's culture guide has a "Landing lead ideas" section with a starting list.
+
+## Tone rules
+
+- Informal, for adults aged **24 to 35**: work, sleep, back pain, money, bosses. No school-yard jokes.
+- **No discriminatory insults, no politics, no national stereotypes.** No religion, no real people or companies as the butt of a joke.
+- Dota slang is welcome (feed, tilt, BKB, carry, mid...), in the form players of **your region** really use.
+- **Adapt to your country instead of translating literally.** A translated joke keeps the words and loses the laugh.
+- Duo = "you two" (es: "ustedes", ru: «вы»); solo = "you" (es: "tú", ru: «ты»). Never mix them in one line.
+- Short: a slide is on screen for about two seconds. One idea, punchline last.
+
+The full per-language rules are in each `texts/<lang>/README.md`; the review rules learned from the es-PE rounds are in [`docs/review/PROCESS.md`](docs/review/PROCESS.md).
+
+## For the app: prefilled feedback URLs
+
+The issue forms can be opened with prefilled fields through the query string. The parameter names are the `id` of the form fields:
+
+| Form | Base URL | Parameters |
 |---|---|---|
-| Traducción | `https://github.com/mejorame/dota-recap-i18n/issues/new?template=traduccion.yml` | `language` (uno de: `es-PE`, `es-CL`, `es-AR`, `es-MX`, `es-419`, `en`, `pt-BR`, `ru`, `zh-CN`, `other`), `text_id`, `current_text` |
-| Música | `...issues/new?template=musica.yml` | `song` (id de la canción), `second` (segundo del reel), `pool` (país/pool, por ejemplo `PE`) |
-| Chiste | `...issues/new?template=chiste.yml` | `language`, `trigger` |
-| Bug | `...issues/new?template=bug.yml` | `device`, `what` (no pongas el link del recap en el prefill: es público) |
+| Translation | `https://github.com/mejorame/dota-recap-i18n/issues/new?template=traduccion.yml` | `language` (one of: `es-PE`, `es-CL`, `es-AR`, `es-MX`, `es-419`, `en`, `pt-BR`, `ru`, `zh-CN`, `other`), `text_id`, `current_text` |
+| Music | `...issues/new?template=musica.yml` | `song` (song id), `second` (second of the reel), `pool` (country/pool, for example `PE`) |
+| Joke | `...issues/new?template=chiste.yml` | `language`, `trigger` |
+| Bug | `...issues/new?template=bug.yml` | `device`, `what` (do not put the recap link in the prefill: it is public) |
 
-Ejemplo:
+Example:
 
 ```
 https://github.com/mejorame/dota-recap-i18n/issues/new?template=musica.yml&song=salsa-dura-b&second=42&pool=PE
 ```
 
-Reglas: codifica los valores con `encodeURIComponent`; en los dropdowns el valor debe coincidir
-**exactamente** con una opción; las URLs largas se cortan (~8 KB), así que no mandes textos enormes.
+Rules: encode the values with `encodeURIComponent`; in dropdowns the value must match an option **exactly**; long URLs get cut (~8 KB), so do not send huge texts.
 
-## Licencia
+## Licence
 
-Los textos y la documentación de este repo están bajo **[Creative Commons Atribución 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es)**. El texto legal completo está en [`LICENSE`](LICENSE).
-Al enviar un texto aquí aceptas publicarlo con esa licencia. El código de la app no está incluido y no está bajo esta licencia.
-La música no está en este repo; cada canción tiene su propia licencia (ver [`docs/musica.md`](docs/musica.md)).
-
----
-
-## English
-
-### What is Dota Recap?
-
-Dota Recap turns your year of Dota 2 with your friends into a short shareable reel: hours
-together, streaks, late nights, jokes and music. It is **fan-made and not affiliated with Valve**.
-Dota 2 is a trademark of Valve Corporation. Data comes from public sources (OpenDota and the Steam Web API).
-
-Site: <https://dota.recap.here>
-
-### What is this repo for?
-
-The app's code is private. **This repo is public** so anyone can help with everything that is not code:
-texts and translations ([`texts/`](texts/)), the [Text review](docs/review/) app, joke ideas ([`docs/slides.md`](docs/slides.md)),
-music feedback ([`docs/musica.md`](docs/musica.md), [`docs/ODDS.md`](docs/ODDS.md)) and website problems.
-
-### How to give feedback (no Git needed)
-
-Go to **[Issues -> New issue](../../issues/new/choose)**, pick a form (translation, music, joke idea,
-website problem), fill it in and submit. A free GitHub account is required. The web app's feedback buttons
-open the form pre-filled. **Do not include personal data**: this repo is public, and shared recap links can contain nicknames.
-
-### Pull requests
-
-Fork, edit the JSON files in `texts/<language>/` (or copy `texts/es-PE/` to a new language), and open a PR
-against `main`, one language or topic per PR. See [`texts/README.md`](texts/README.md) and the never-translated terms in [`GLOSSARY.md`](GLOSSARY.md).
-
-### Tone rules
-
-Informal, written for adults aged 24-35. No slurs, no politics, no national stereotypes. Dota slang is welcome.
-Adapt jokes to your country instead of translating literally.
-
-### Licence
-
-Texts and docs are under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** (full legal text in [`LICENSE`](LICENSE)).
-By submitting text here you agree to publish it under that licence. The app code is not included and not covered. Music is not in this repo; each song has its own licence (see [`docs/musica.md`](docs/musica.md)).
+The texts and documentation of this repo are under **[Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)**. The full legal text is in [`LICENSE`](LICENSE). By submitting a text here you agree to publish it under that licence. The app code is not included and not covered. Music is not in this repo; each song has its own licence (see [`docs/musica.md`](docs/musica.md)).

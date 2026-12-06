@@ -1,35 +1,30 @@
-# Glosario: términos que no se traducen / Never-translated terms
+# Glossary: never-translated terms
 
-Escríbelos **exactamente así** en todos los idiomas: ni traducidos, ni transliterados, ni con otras mayúsculas.
 Write them **exactly like this** in every language: never translated, transliterated or re-capitalised.
 
-## Placeholders (los rellena el código / filled by code)
+## Placeholders (filled by code)
 
-| En el texto / In the text | Se ve / Shows as |
+| In the text | Shows as |
 |---|---|
 | `{org}` | mejora.me |
 | `{site}` | dota.recap.here |
 
-Déjalos entre llaves: no escribas el nombre a mano. / Keep the braces: don't type the name yourself.
+Keep the braces: don't type the name yourself.
 
-## Términos / Terms
+## Terms
 
-| Término / Term | Por qué / Why |
+| Term | Why |
 |---|---|
-| mejora.me, dota.recap.here | Nuestro nombre y dirección: traducido deja de existir. / Our name and address. |
-| Dota 2, Dota, Valve, Valve Corporation | Marcas de Valve, usadas en el aviso legal. / Valve's trademarks, used in the legal notice. |
-| OpenDota, Steam, Steam Web API, SteamID | Servicios de donde vienen los datos. / The services the data comes from. |
-| MMR, BKB, Turbo | Términos del juego que dejamos en su forma original. / Game terms we keep as they are. |
+| mejora.me, dota.recap.here | Our name and address: translated, they stop existing. |
+| Dota 2, Dota, Valve, Valve Corporation | Valve's trademarks, used in the legal notice. |
+| OpenDota, Steam, Steam Web API, SteamID | The services the data comes from. |
+| MMR, BKB, Turbo | Game terms we keep as they are (in Russian too: Latin `MMR`, `BKB`, `Turbo`). |
 
-## La regla / The rule
+## The rule
 
-- Textos de la web y del reel (landing, interfaz, etiquetas): cada idioma lleva **los mismos** términos y placeholders que la fuente es-PE.
-  Site and reel texts carry **the same** terms and placeholders as the es-PE source.
-- "Dota" solo (sin el 2) puede aparecer o no según la frase. / A bare "Dota" may come and go with the phrasing.
-- Chistes, frases de cierre y arquetipos se **adaptan**: pueden usar o no estos términos, pero nunca una marca mal escrita.
-  Jokes, closing lines and archetypes are **adapted**: they may use these or not, but never a respelled brand.
-- La jerga propia de un país (por ejemplo "low" / "lowcito" en es-PE) no está en esta lista: adáptala.
-  Local slang is not on this list: adapt it.
+- Site and reel texts (landing, interface, labels): every language carries **the same** terms and placeholders as the es-PE source.
+- A bare "Dota" (without the 2) may come and go with the phrasing.
+- Jokes, closing phrases and archetypes are **adapted**: they may use these terms or not, but never a respelled brand.
+- A country's own slang (for example "low" / "lowcito" in es-PE, "лоу прио" in ru) is not on this list: adapt it. Each language's culture guide (`texts/<lang>/README.md`) lists its banned and preferred words.
 
-En la [app de revisión](docs/review/) aparecen con 🔒. La app de Dota Recap lo comprueba automáticamente antes de publicar.
-They show with a 🔒 in the [review app](docs/review/); the app checks this automatically before release.
+They show with a 🔒 in the [review app](docs/review/); the Dota Recap app checks this automatically before release.

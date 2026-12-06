@@ -54,7 +54,7 @@ flat("words", pack.words, reel);
 flat("verdict", pack.verdict, reel);
 flat("months", pack.months, reel);
 flat("medals", pack.medals, reel);
-pack.comparisons.forEach((c, i) => (reel[`comparison.${i + 1}.unit`] = c.unit));
+(pack.comparisons ?? []).forEach((c, i) => (reel[`comparison.${i + 1}.unit`] = c.unit));
 write("reel.json", reel);
 
 // 3) Jokes: text per variant + a meta file (when it triggers) for context.
@@ -70,5 +70,15 @@ write("jokes.meta.json", meta);
 
 // 4) Closing phrases.
 write("outro.json", Object.fromEntries(OUTRO_PHRASES.map((p, i) => [`outro.phrase.${String(i + 1).padStart(2, "0")}`, p])));
+
+// 5) Landing copy (src/share.ts LANDING[lang]): taglines + leads. The FIRST lead is serious (meta description); the rest are free.
+const share = await import(pathToFileURL(join(src, "app/src/share.ts")).href);
+const landing = share.LANDING[lang];
+if (landing) {
+  const land = {};
+  landing.taglines.forEach((t, i) => (land[`landing.tagline.${String(i + 1).padStart(2, "0")}`] = t));
+  landing.leads.forEach((t, i) => (land[`landing.lead.${String(i + 1).padStart(2, "0")}`] = t));
+  write("landing.json", land);
+}
 
 console.log("exported:", Object.keys(uiFlat).length, "ui,", Object.keys(reel).length, "reel,", Object.keys(jokes).length, "jokes,", OUTRO_PHRASES.length, "outro");
