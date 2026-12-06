@@ -19,9 +19,8 @@ Recaps can be created **once a year**. Dates of the **2026 season**:
 
 | Date | What happens |
 |---|---|
-| until **Jan 15, 2027** | recaps can be created; shared links work |
-| Jan 15, 2027 | shared links stop working |
-| until **Jan 31, 2027** | everyone can still download their polaroids; donors their HD videos |
+| until **Jan 15, 2027** | recaps can be created and updated |
+| until **Jan 31, 2027** | shared recap links still work; everyone can download their polaroids; donors their HD videos |
 | **Feb 1, 2027** | everything is deleted |
 
 Text feedback sent now becomes **next year's improvements**: nothing is urgent, and nothing you send is a promise that it ships this season.
