@@ -1,7 +1,7 @@
 {
  "lang": "es-PE",
  "exportedFrom": "app/public/jokes",
- "slots": 496,
+ "slots": 547,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -36,6 +36,7 @@
   "break_month": "Junio",
   "break_theirs_pl": "40 partidas",
   "break_together": "3",
+  "caption": "12",
   "career_hours_pl": "60 horas",
   "charity": "la Teletón",
   "climb_who": "Causa",
@@ -57,6 +58,7 @@
   "hero_name": "Pudge",
   "hero_wins_pl": "48 victorias",
   "hours_fmt": "412",
+  "id": "12",
   "late_games_count": "38",
   "license": "brevete",
   "local_flight": "Cusco",
@@ -72,6 +74,8 @@
   "mmr_tail": " y subieron 12 MMR",
   "movies_pl": "206 películas",
   "my_x_games_pl": "40 partidas",
+  "n": "12",
+  "name": "12",
   "outro_phrase": "El MMR no se sube solo.",
   "pair_games": "40",
   "peak_hour": "2 a. m.",
@@ -9052,25 +9056,25 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tu año en Dota ya está listo"
+      "both": "Tu recap está listo"
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Tu 2026 en Dota, listo para ver"
+      "both": "Tu Dota Recap 2026"
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Ya llegó lo tuyo"
+      "both": "Tu año en Dota, resumido"
      }
     },
     {
      "letter": "D",
      "text": {
-      "both": "Pasa, que ya salió"
+      "both": "Tu recap de Dota está listo"
      }
     }
    ]
@@ -9089,25 +9093,19 @@
     {
      "letter": "A",
      "text": {
-      "both": "Algo te estaba esperando este 2026.\nEntra con Steam."
+      "both": "Tu Dota Recap 2026 está listo.\nInicia sesión con Steam para verlo."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Ya está tu Dota Recap.\nEntra y mira cómo te fue."
+      "both": "Inicia sesión con Steam\ny mira tu año en Dota."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Tu 2026 ya quedó guardado.\nEntra con Steam a verlo."
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "both": "Preparamos algo con tu Dota.\nEntra con Steam y pasa a verlo."
+      "both": "Tu recap de Dota está listo.\nInicia sesión con Steam."
      }
     }
    ]
@@ -10417,6 +10415,120 @@
    ]
   },
   {
+   "id": "text.app.menuSend",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Enviar polaroid"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.menuCopyId",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Copiar ID de Dota"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.yourId",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu ID: {id}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.copyId",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "copiar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.idCopied",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ID copiado: ${id}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.idLabel",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ID de Dota"
+     }
+    }
+   ]
+  },
+  {
    "id": "text.app.tooSoon",
    "slide": "ui_interface",
    "slideTypes": [],
@@ -11571,6 +11683,885 @@
      "letter": "A",
      "text": {
       "both": "Podrás actualizarlo mañana."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.title",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Polaroids"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sectionHint",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Lo que te mandó la gente con la que hiciste un recap."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.wallTitle",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tus polaroids"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.close",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cerrar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.viewAll",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ver todas ({n})"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.more",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "+{n}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.from",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "de {name}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.defaultFrom",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "tu mascota"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.ofLabel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Polaroid de {name}: {caption}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.defaultLabel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Polaroid de tu mascota: {caption}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.del",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Borrar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.report",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Reportar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sure",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¿Seguro?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.reset",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Empezar de cero"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.resetSure",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¿Borrar todas?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.resetHint",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Borra todas las que recibiste."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sendTitle",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Mándale una polaroid a {name}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sendLead",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Solo la ve esa persona. Si ya le mandaste una, esta la reemplaza."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.captionLabel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Texto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.captionPh",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Algo cortito"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.photoLabel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Foto (opcional)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.pick",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Elegir foto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.change",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cambiar foto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.remove",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Quitar foto"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.photoHint",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Hasta 1 MB. La achicamos en tu dispositivo y no subimos datos de la foto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.compressing",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Achicando la foto…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.send",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Enviar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sending",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Enviando…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.cancel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Cancelar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sent",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Polaroid enviada"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.deleted",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Polaroid borrada"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.resetDone",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu pared volvió a empezar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.reported",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Reportada: ya no la verás y quien la mandó no podrá enviar más hasta que la revisemos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errBig",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Esa foto pesa más de 1 MB."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errType",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Usa una foto jpg, png, webp o heic."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errDecode",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos abrir esa foto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errComplex",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No logramos achicarla a 15 KB: prueba con otra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errNoWebp",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tu navegador no puede achicar fotos. Puedes mandarla solo con texto."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errCaption",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El texto debe tener de 1 a 15 caracteres, sin saltos de línea."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errBlocked",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Por ahora no puedes mandar polaroids."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errShared",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Solo puedes mandarle polaroids a quien hizo un recap contigo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errCap",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Llegaste al límite de hoy. Prueba mañana."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errGeneric",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos enviarla. Prueba de nuevo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errAction",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No pudimos hacerlo. Prueba de nuevo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.defaultPhrase",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Alguien pensó en ti"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Aquí va tu polaroid"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Ya te escribirán, ya verás"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Un misterio, te lo juro"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Sonríe, que ya sale"
      }
     }
    ]

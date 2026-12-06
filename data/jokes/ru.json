@@ -1,7 +1,7 @@
 {
  "lang": "ru",
  "exportedFrom": "app/public/jokes",
- "slots": 523,
+ "slots": 574,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -36,6 +36,7 @@
   "break_month": "июнь",
   "break_theirs_pl": "40 матчей",
   "break_together": "3",
+  "caption": "12",
   "career_hours_pl": "60 часов",
   "charity": "благотворительный фонд",
   "climb_who": "Миша",
@@ -57,6 +58,7 @@
   "hero_name": "Pudge",
   "hero_wins_pl": "48 побед",
   "hours_fmt": "412",
+  "id": "12",
   "late_games_pl": "38 матчей начались",
   "license": "права",
   "local_flight": "Казань",
@@ -73,6 +75,8 @@
   "mmr_tail": " и набрали 12 MMR",
   "movies_pl": "206 фильмов",
   "my_x_games_pl": "40 матчей",
+  "n": "12",
+  "name": "12",
   "outro_phrase": "ММР сам себя не поднимет.",
   "pair_games": "40",
   "peak_hour": "2 ночи",
@@ -9780,25 +9784,25 @@
     {
      "letter": "A",
      "text": {
-      "both": "Твой год в Доте уже готов"
+      "both": "Твой recap готов"
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Твой 2026 в Доте, можно смотреть"
+      "both": "Твой Dota Recap 2026"
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Твоё уже пришло"
+      "both": "Твой год в Доте, коротко"
      }
     },
     {
      "letter": "D",
      "text": {
-      "both": "Заходи, уже вышло"
+      "both": "Твой recap по Доте готов"
      }
     }
    ]
@@ -9817,25 +9821,19 @@
     {
      "letter": "A",
      "text": {
-      "both": "Что-то ждало тебя в этом 2026-м.\nЗаходи через Steam."
+      "both": "Твой Dota Recap 2026 готов.\nВойди через Steam, чтобы посмотреть."
      }
     },
     {
      "letter": "B",
      "text": {
-      "both": "Твой Dota Recap уже здесь.\nЗаходи и смотри, как всё прошло."
+      "both": "Войди через Steam\nи посмотри свой год в Доте."
      }
     },
     {
      "letter": "C",
      "text": {
-      "both": "Твой 2026 уже сохранён.\nЗаходи через Steam и посмотри."
-     }
-    },
-    {
-     "letter": "D",
-     "text": {
-      "both": "Мы кое-что сделали из твоей Доты.\nЗаходи через Steam и загляни."
+      "both": "Твой recap по Доте готов.\nВойди через Steam."
      }
     }
    ]
@@ -11133,6 +11131,120 @@
    ]
   },
   {
+   "id": "text.app.menuSend",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Отправить полароид"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.menuCopyId",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Скопировать Dota ID"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.yourId",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Твой ID: {id}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.copyId",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "копировать"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.idCopied",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "ID скопирован: ${id}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.app.idLabel",
+   "slide": "ui_interface",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/app.js",
+    "en": "public/app.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Dota ID"
+     }
+    }
+   ]
+  },
+  {
    "id": "text.app.tooSoon",
    "slide": "ui_interface",
    "slideTypes": [],
@@ -12268,6 +12380,885 @@
      "letter": "A",
      "text": {
       "both": "январь, февраль, март, апрель, май, июнь, июль, август, сентябрь, октябрь, ноябрь, декабрь"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.title",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Полароиды"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sectionHint",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "То, что прислали люди, с которыми у тебя есть рекап."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.wallTitle",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Твои полароиды"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.close",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Закрыть"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.viewAll",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Показать все ({n})"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.more",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "+{n}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.from",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "от {name}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.defaultFrom",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "твой маскот"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.ofLabel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Полароид от {name}: {caption}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.defaultLabel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Полароид от твоего маскота: {caption}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.del",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Удалить"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.report",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Пожаловаться"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sure",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Точно?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.reset",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Начать заново"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.resetSure",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Удалить все?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.resetHint",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Удаляет все полученные полароиды."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sendTitle",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Отправить полароид: {name}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sendLead",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Его увидит только этот человек. Если ты уже отправлял, новый заменит старый."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.captionLabel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Подпись"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.captionPh",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Что-нибудь короткое"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.photoLabel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Фото (по желанию)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.pick",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Выбрать фото"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.change",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Другое фото"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.remove",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Убрать фото"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.photoHint",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "До 1 МБ. Мы уменьшаем фото на твоём устройстве и не загружаем его метаданные."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.compressing",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Уменьшаем фото…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.send",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Отправить"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sending",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Отправляем…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.cancel",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Отмена"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.sent",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Полароид отправлен"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.deleted",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Полароид удалён"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.resetDone",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Стена начинается заново"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.reported",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Жалоба отправлена: ты больше его не увидишь, а отправитель не сможет писать, пока мы не проверим."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errBig",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Это фото больше 1 МБ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errType",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Нужно фото jpg, png, webp или heic."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errDecode",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не удалось открыть это фото."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errComplex",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не получилось уместить в 30 КБ: попробуй другое."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errNoWebp",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Браузер не умеет уменьшать фото. Можно отправить только текст."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errCaption",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Подпись: от 1 до 15 символов, без переносов строки."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errBlocked",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Сейчас отправлять полароиды нельзя."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errShared",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Полароид можно отправить только тем, с кем у тебя есть рекап."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errCap",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "На сегодня лимит исчерпан. Попробуй завтра."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errGeneric",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не получилось отправить. Попробуй ещё раз."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.errAction",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Не получилось. Попробуй ещё раз."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.polaroids.defaultPhrase",
+   "slide": "ui_polaroids",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/polaroid/text.js",
+    "en": "public/polaroid/text.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Кто-то думал о тебе"
+     }
+    },
+    {
+     "letter": "B",
+     "text": {
+      "both": "Здесь будет твой полароид"
+     }
+    },
+    {
+     "letter": "C",
+     "text": {
+      "both": "Тебе скоро напишут"
+     }
+    },
+    {
+     "letter": "D",
+     "text": {
+      "both": "Загадка, честное слово"
+     }
+    },
+    {
+     "letter": "E",
+     "text": {
+      "both": "Улыбнись, проявляется"
      }
     }
    ]

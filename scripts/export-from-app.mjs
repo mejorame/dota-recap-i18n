@@ -124,7 +124,7 @@ const VARIANTS_KEY = (j) => j.variants ?? [j.text];
 const strings = await import(pathToFileURL(join(src, "lab/i18n/visible-strings.mjs")).href);
 const everything = await strings.collect();
 const { PROTECTED_PLACEHOLDERS, PROTECTED_TERMS } = await imp("i18n/protected.js");
-const SECTION_IDS = ["closing", "archetypes", "stamps", "loading", "labels", "engine", "units", "landing", "interface", "faq", "notices", "donations", "privacy"];
+const SECTION_IDS = ["closing", "archetypes", "stamps", "loading", "labels", "engine", "units", "landing", "interface", "faq", "notices", "polaroids", "donations", "privacy"];
 if (SECTION_IDS.length !== strings.REVIEW_GROUPS.length) throw new Error("SECTION_IDS out of step with REVIEW_GROUPS");
 const sectionOf = (group) => `ui_${SECTION_IDS[strings.REVIEW_GROUPS.indexOf(group)]}`;
 
