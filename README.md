@@ -76,6 +76,13 @@ The static HTML of the site is **not translated**: it is only an English fallbac
 - Before editing a language, read [`GLOSSARY.md`](GLOSSARY.md) and that language's culture guide `texts/<lang>/README.md` (audience, tone, banned words, local references). A new language starts by copying `texts/es-PE/` to `texts/<lang>/` and writing its culture guide.
 - See [`texts/README.md`](texts/README.md) for the file format and [`docs/review/PROCESS.md`](docs/review/PROCESS.md) for the review process an agent should follow.
 
+### Using AI, and what to expect
+
+- **Use AI. It is expected.** These docs are written so an agent can do a whole language (or a batch of landing leads) fast: point your agent at this README, [`AGENTS.md`](AGENTS.md), the language's culture guide and [`docs/review/PROCESS.md`](docs/review/PROCESS.md). A native speaker should still read the result before opening the PR: you are the one who knows if it is funny in your region.
+- **PRs are reviewed quickly and mostly on trust.** The owner cannot judge every regional joke, so keep each PR small, one language, and say in the description what you changed and why.
+- **No contributor credits.** Contributions are not credited in the app or on the site (the owner often cannot verify who wrote what). If you need credit, do not contribute here.
+- **Only send what you have the right to send.** By opening a PR you confirm that you wrote the text yourself (with or without AI help) or that you may publish it under CC BY 4.0. No copied jokes from other people's work, no song lyrics beyond a very short reference, no trademarks used against their owner, nothing about real private people. Maintainers may remove any text at any time without notice.
+
 If you do not use Git, you can still send feedback through **[Issues -> New issue](../../issues/new/choose)** (forms: **Translation / odd text**, **Music**, **Joke or slide idea**, **Website problem**; a free GitHub account is needed). The site's feedback buttons open the form with the text, the song and the reel second already filled in. Issues are triaged by the team; language changes still land through a PR.
 
 **Never include personal data** (real name, email, Steam ID, recap ids, friends' nicknames). This repo is public, and shared recap links can contain nicknames.

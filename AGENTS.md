@@ -33,3 +33,7 @@ Summary: apply discards and fixes, write new variants if asked, watch the tone, 
 
 `node scripts/export-from-app.mjs <path to the app repo> es-PE en ru` (data for the review app, `data/jokes/`) and
 `node scripts/export-pack.mjs <lang> <path to the app repo>` (texts of `texts/<lang>/`, including `landing.json`). The team runs them because it has access to the app. `<path to the app repo>` is the repo root (the one that contains `app/public/jokes/`).
+
+## Contributors use AI
+
+Contributors are expected to use AI agents. Keep PRs small (one regionalized language), describe what changed and why, and never add text you could not publish under CC BY 4.0 (copied jokes, long lyrics, real private people). There are no contributor credits.
