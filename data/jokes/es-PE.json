@@ -1,7 +1,7 @@
 {
  "lang": "es-PE",
  "exportedFrom": "app/public/jokes",
- "slots": 811,
+ "slots": 809,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -5015,25 +5015,6 @@
    ]
   },
   {
-   "id": "text.support.perkEgg",
-   "slide": "ui_undefined",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/donate.js",
-    "en": "public/donate.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Un detalle reservado para el futuro mini-drama con IA (todavía no existe)"
-     }
-    }
-   ]
-  },
-  {
    "id": "text.support.other",
    "slide": "ui_undefined",
    "slideTypes": [],
@@ -6112,25 +6093,6 @@
      "letter": "A",
      "text": {
       "both": "Sin límites diarios por 60 días"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.thanks.immortal.perks.3",
-   "slide": "ui_undefined",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "src/polar.ts",
-    "en": "src/polar.ts"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Reservado para el futuro mini-drama con IA (aún no existe)"
      }
     }
    ]

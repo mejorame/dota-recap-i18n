@@ -1,7 +1,7 @@
 {
  "lang": "en",
  "exportedFrom": "app/public/jokes",
- "slots": 773,
+ "slots": 772,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -5056,25 +5056,6 @@
      "letter": "A",
      "text": {
       "both": "Your nicknames in your HD videos"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.support.perkEgg",
-   "slide": "ui_undefined",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/donate.js",
-    "en": "public/donate.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Something reserved for the future AI mini-drama (it doesn't exist yet)"
      }
     }
    ]

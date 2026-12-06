@@ -1,7 +1,7 @@
 {
  "lang": "ru",
  "exportedFrom": "app/public/jokes",
- "slots": 824,
+ "slots": 823,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -5069,25 +5069,6 @@
      "letter": "A",
      "text": {
       "both": "Твои ники в HD-видео"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.support.perkEgg",
-   "slide": "ui_undefined",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/donate.js",
-    "en": "public/donate.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Зарезервировано для будущей ИИ-мини-драмы (её пока нет)"
      }
     }
    ]
