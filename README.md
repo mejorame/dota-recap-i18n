@@ -1,7 +1,7 @@
 # Dota Recap: texts, translations and feedback
 
 > **What:** public repo of the texts, translations and feedback of Dota Recap, with a static text-review app per language ([`docs/review/`](docs/review/)).
-> **Next:** try the review app with 1-2 native reviewers (en and ru), enable GitHub Pages (main / root) and run the prompt of [`docs/review/README.md`](docs/review/README.md) on their first `joke-review` issue.
+> **Next:** get one native reviewer each for `en` and `ru` to read their culture guide and send a first PR (landing leads are the easiest start).
 
 This repo is written **for AI agents (translators and maintainers) first**, and for human contributors second. It is in English on purpose. Read this file, then [`AGENTS.md`](AGENTS.md), then the culture guide of the language you touch (`texts/<lang>/README.md`).
 
@@ -21,7 +21,7 @@ Recaps can be created **once a year**. Dates of the **2026 season**:
 |---|---|
 | until **Jan 15, 2027** | recaps can be created; shared links work |
 | Jan 15, 2027 | shared links stop working |
-| until **Jan 31, 2027** | donors can still download their videos and polaroids |
+| until **Jan 31, 2027** | everyone can still download their polaroids; donors their HD videos |
 | **Feb 1, 2027** | everything is deleted |
 
 Text feedback sent now becomes **next year's improvements**: nothing is urgent, and nothing you send is a promise that it ships this season.
