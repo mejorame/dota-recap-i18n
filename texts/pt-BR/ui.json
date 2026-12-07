@@ -39,6 +39,7 @@
   "ui.options": "Opções",
   "ui.update": "Atualizar recap",
   "ui.menuSend": "Mandar polaroid",
+  "ui.menuSee": "Ver o recap dessa pessoa",
   "ui.menuCopyId": "Copiar ID de Dota",
   "ui.yourId": "Seu ID: {id}",
   "ui.copyId": "copiar",

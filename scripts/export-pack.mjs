@@ -39,7 +39,7 @@ const grab = (re) => {
 const ui = grab(/const UI = (\{[\s\S]*?\n\})\[lang\];/);
 const faq = grab(/const FAQ = (\{[\s\S]*?\n\});/);
 // ru is left out on purpose: its UI strings call pluralRu(), which this script does not load.
-const uiLang = { "es-PE": "es", en: "en", "es-419": "es-419", "pt-BR": "pt", "en-PH": "en-PH" }[lang];
+const uiLang = { "es-PE": "es", en: "en", "es-MX": "es-MX", "es-AR": "es-AR", "es-CO": "es-CO", "es-CL": "es-CL", "es-CAR": "es-CAR", "pt-BR": "pt", "pt-BR-CE": "pt-CE", "en-PH": "en-PH" }[lang];
 const uiFlat = {};
 if (uiLang) {
 for (const [k, v] of Object.entries(ui[uiLang])) uiFlat[`ui.${k}`] = typeof v === "function" ? v("{m}") : v;
