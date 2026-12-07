@@ -23,15 +23,19 @@ Read this **before editing** `texts/es-PE/` or writing a regional variant (`es-C
 | respawn / "esperando reaparecer" / "muerto" | what a dead player is doing |
 | ranked, normal, Turbo | mode names; `Turbo`, `MMR`, `BKB` are protected ([`GLOSSARY.md`](../../GLOSSARY.md)) |
 
-**Banned in this pack** (`banned.js`; a test checks every visible string, ignoring case, accents and hyphens). Each ban is an owner complaint of the form "players don't say this":
+**Banned in this pack** (`banned.js`; a test checks every visible string, ignoring case, accents and hyphens; an entry may be `word: true`, whole word only, or list `allow` phrases that stay fine). Each ban is an owner complaint of the form "players don't say this":
 
 | Banned | Use instead | Why |
 |---|---|---|
 | `low priority`, `low prio`, `lowprio` | *Low / Lowcito* | players use their own word |
 | `dota jail`, `cárcel de dota`, `cárcel del dota` | *Low / Lowcito* | the English image does not work in Spanish |
-| `pantalla gris` | *muerto / esperando reaparecer* | owner, round 2: "en Dota no existe pantalla gris" |
+| `pantalla gris` | *muerto / esperando reaparecer* | owner, round 2: "en Dota no existe pantalla gris"; it stays banned |
 | `lobbies` | *tu media* (rank slides) | owner, round 1 |
 | `promedio del lobby` | *la media de tus partidas* | same |
+| `cola`, `colas`, `queue` (whole word: "escolar" and "Coca-Cola" are fine) | *buscar partida*, *darle a buscar*, *la búsqueda*, *meterse a otra* | owner, round 11: nobody says "cola" for the matchmaking queue |
+| `dúo` (whole word), `dúos` | *ustedes dos*, *los dos*, *la yunta*, *causas* | owner, round 11: nobody says "dúo" alone. Exception by design: `dúo dinámico` is allowed (`allow`), sparingly |
+
+Round 11 also removed the stamp variant *"GG. A LLORAR"* from the reel (owner's call); the remaining two `longestLost` stamp variants stay.
 
 ## 3. Local reference tokens
 

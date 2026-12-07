@@ -1,7 +1,7 @@
 {
  "lang": "ru",
  "exportedFrom": "app/public/jokes",
- "slots": 823,
+ "slots": 834,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -137,7 +137,6 @@
   "peak_tilt_hour": "3 ночи",
   "pension": "ипотека",
   "people_pl": "14 человек",
-  "pure_pct": "12",
   "ranked_pct": "93",
   "ranked_share_pct": "64",
   "revenge_streak": "12",
@@ -146,7 +145,6 @@
   "shared_count_pl": "85 раз",
   "since_year": "12",
   "solo_pct": "12",
-  "stack_pct": "12",
   "stuck_name": "Саша",
   "stuck_years": "9",
   "sum_years": "12",
@@ -3840,25 +3838,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{stack_pct}% ваших матчей — в пати из трёх и больше. Вы не дуо, вы устраиваете сборы."
+      "duo": "Вы не дуо, вы устраиваете сборы."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "В пати больше двух — {stack_pct}% матчей. Дуо — лишь ядро общего чата."
+      "duo": "Дуо — лишь ядро общего чата."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "В {stack_pct}% матчей вы тащили кого-то ещё. Пати — это семья... большая."
+      "duo": "Вы всегда тащите кого-то ещё. Пати — это семья... большая."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "{stack_pct}% в пати из трёх и больше. Так и очередь скоро станет вашей гостиной."
+      "duo": "Так и очередь скоро станет вашей гостиной."
      }
     }
    ]
@@ -3879,25 +3877,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Только {stack_pct}% матчей — с кем-то ещё. Вы вдвоём и больше никого: закрытые отношения."
+      "duo": "Почти всегда вы вдвоём и больше никого: закрытые отношения."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "{pure_pct}% матчей — только вы двое. Третьего лишнего нет: это эксклюзив."
+      "duo": "Третьего лишнего нет: это эксклюзив."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "Чистое дуо: {pure_pct}% матчей, ноль гостей. Верность выше, чем у многих пар."
+      "duo": "Чистое дуо, ноль гостей. Верность выше, чем у многих пар."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "{pure_pct}% — только вы вдвоём. Остальные в вашем кино — массовка."
+      "duo": "Остальные в вашем кино — массовка."
      }
     }
    ]
@@ -4556,25 +4554,6 @@
      "letter": "A",
      "text": {
       "both": "Сначала"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.TIPS.reroll",
-   "slide": "ui_undefined",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/action-tips.js",
-    "en": "public/action-tips.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Ещё вариант"
      }
     }
    ]
@@ -9275,7 +9254,7 @@
    ]
   },
   {
-   "id": "text.t:tu dúo",
+   "id": "text.t:tu yunta",
    "slide": "ui_engine",
    "slideTypes": [],
    "field": "text",
@@ -9465,7 +9444,7 @@
    ]
   },
   {
-   "id": "text.t:tu dúo",
+   "id": "text.t:tu yunta",
    "slide": "ui_engine",
    "slideTypes": [],
    "field": "text",
@@ -10282,7 +10261,7 @@
    ]
   },
   {
-   "id": "text.units.satire_ai_bkb.0",
+   "id": "text.units.satire_ai_bkb.duo.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -10295,13 +10274,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "час"
+      "both": "час вместе за год"
      }
     }
    ]
   },
   {
-   "id": "text.units.satire_ai_bkb.1",
+   "id": "text.units.satire_ai_bkb.duo.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -10314,13 +10293,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "часа"
+      "both": "часа вместе за год"
      }
     }
    ]
   },
   {
-   "id": "text.units.satire_ai_bkb.2",
+   "id": "text.units.satire_ai_bkb.duo.2",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -10333,7 +10312,64 @@
     {
      "letter": "A",
      "text": {
-      "both": "часов"
+      "both": "часов вместе за год"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.solo.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "час в игре за год"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.solo.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часа в игре за год"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.solo.2",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/ru/index.js",
+    "en": "public/jokes/ru/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "часов в игре за год"
      }
     }
    ]
@@ -11264,7 +11300,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "ваших матчей — в пати из трёх и больше"
+      "both": "ваших матчей — с кем-то ещё в пати"
      }
     }
    ]
@@ -11283,7 +11319,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "ваших матчей — в пати из трёх и больше"
+      "both": "ваших матчей — с кем-то ещё в пати"
      }
     }
    ]
@@ -11302,7 +11338,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "ваших матчей — в пати из трёх и больше"
+      "both": "ваших матчей — с кем-то ещё в пати"
      }
     }
    ]
@@ -12499,7 +12535,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "До {date} можно войти и скачать свои полароиды."
+      "both": "Создавать рекапы уже нельзя. До {date} ссылки на рекапы остаются открытыми, а ещё можно войти и скачать свои полароиды и, если ты донор, HD-видео."
      }
     }
    ]
@@ -13054,44 +13090,6 @@
      "letter": "A",
      "text": {
       "both": "Обновить рекап"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.viewer.reroll",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/v1-reel.js",
-    "en": "public/v1-reel.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Ещё вариант"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.viewer.rerollFailed",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/v1-reel.js",
-    "en": "public/v1-reel.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Не удалось собрать ещё один вариант: показываем предыдущий."
      }
     }
    ]
@@ -16953,7 +16951,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Как донор, ты можешь поставить один маленький местный бизнес на стены с полароидами. Он показывается случайно, как полароид, единственный текст на котором — ссылка на Google Maps."
+      "both": "Как донор, ты можешь поставить один маленький местный бизнес на стены с полароидами. Он показывается случайно, как полароид друга: твоя картинка, короткая фраза и название бизнеса."
      }
     }
    ]
@@ -17048,7 +17046,216 @@
     {
      "letter": "A",
      "text": {
-      "both": "Единственный текст, который показывается, — ссылка."
+      "both": "Полароид показывает твою картинку, короткую фразу и название бизнеса, которое открывает ссылку."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.caption",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Короткая фраза (от руки на полароиде)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.captionPh",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Напр.: Кофе у дома"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.label",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Название бизнеса (открывает ссылку)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.labelPh",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Напр.: Кафе «Луна»"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.preview",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Так это будет выглядеть"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.tag",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Местный бизнес"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.textHint",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Без ссылок, телефонов и эмодзи."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errCaption",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Фраза: от 1 до 15 символов, без ссылок, телефонов и эмодзи."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errLabel",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Название: от 1 до 24 символов, без ссылок, телефонов и эмодзи."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errText",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Напиши фразу и название бизнеса."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.notice",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Сайт будет открыт до 31 января: до этой даты можно смотреть рекапы и скачивать полароиды. После этого всё удаляется."
      }
     }
    ]
@@ -17789,7 +17996,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "В этот же день перестают работать общие ссылки на рекапы (/r/…, публичные картинки и видео)."
+      "both": "После этой даты рекапы больше нельзя создавать и обновлять, но уже созданные рекапы и общие ссылки на них (/r/…, публичные картинки и видео) остаются открытыми до {serve}, а «Ещё вариант» продолжает работать."
      }
     }
    ]
@@ -18017,7 +18224,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Как это работает: тот, кто пожертвовал столько, видит в меню «Поддержать местный бизнес», загружает картинку (полароид), ссылку на Google Maps (для русского региона — или на страницу во ВКонтакте) и выбирает регион. Одновременно — один бизнес."
+      "both": "Как это работает: тот, кто пожертвовал столько, видит в меню «Поддержать местный бизнес», загружает картинку, короткую фразу (до 15 символов, без ссылок, телефонов и эмодзи), название бизнеса (до 24), ссылку на Google Maps (для русского региона — или на страницу во ВКонтакте) и выбирает регион. Одновременно — один бизнес."
      }
     }
    ]
@@ -18074,7 +18281,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Одобренные бизнесы показываются случайно и справедливо распределённо, как маленький полароид, единственный текст на котором — ссылка (Google Maps или VK). Метрик мы не даём."
+      "both": "Одобренные бизнесы показываются случайно и справедливо распределённо, как маленький полароид друга: твоя картинка, короткая фраза и название бизнеса, которое открывает ссылку (Google Maps или VK), с пометкой «Местный бизнес». Метрик мы не даём."
      }
     }
    ]
@@ -18131,7 +18338,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Твой рекап: посчитанный рекап (имена, аватары, id аккаунтов Steam и статистика матчей) хранится как JSON в Cloudflare KV, чтобы работала ссылка. Её видит любой, у кого она есть, до {create}."
+      "both": "Твой рекап: посчитанный рекап (имена, аватары, id аккаунтов Steam и статистика матчей) хранится как JSON в Cloudflare KV, чтобы работала ссылка. Её видит любой, у кого она есть, до {serve}."
      }
     }
    ]
@@ -18321,7 +18528,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Местные бизнесы: картинка, ссылка, регион, дата одобрения, общий счётчик показов и id Steam того, кто отправил заявку: он хранится приватно для одобрения и не показывается. Мы не следим за тем, кто это видит."
+      "both": "Местные бизнесы: картинка, фраза, название бизнеса, ссылка, регион, дата одобрения, общий счётчик показов и id Steam того, кто отправил заявку: он хранится приватно для одобрения и не показывается. Мы не следим за тем, кто это видит."
      }
     }
    ]

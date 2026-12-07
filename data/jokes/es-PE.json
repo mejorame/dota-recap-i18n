@@ -1,7 +1,7 @@
 {
  "lang": "es-PE",
  "exportedFrom": "app/public/jokes",
- "slots": 809,
+ "slots": 822,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -136,7 +136,6 @@
   "peak_tilt_hour": "3 a. m.",
   "pension": "la AFP",
   "people_pl": "14 personas",
-  "pure_pct": "12",
   "ranked_pct": "93",
   "ranked_share_pct": "64",
   "revenge_streak": "12",
@@ -145,7 +144,6 @@
   "shared_count_pl": "85 veces",
   "since_year": "12",
   "solo_pct": "12",
-  "stack_pct": "12",
   "stuck_name": "Ale",
   "stuck_years": "9",
   "sum_years": "12",
@@ -716,7 +714,7 @@
     {
      "letter": "C",
      "text": {
-      "duo": "Ningún otro fijo en la cola de {F}. Fiel a ti, causa. Qué bonita la lealtad."
+      "duo": "Ningún otro fijo con {F}. Fiel a ti, causa. Qué bonita la lealtad."
      }
     },
     {
@@ -761,7 +759,7 @@
     {
      "letter": "D",
      "text": {
-      "duo": "{F} tuvo a alguien más en la cola, pero siempre volvió contigo."
+      "duo": "{F} jugó con alguien más, pero siempre volvió contigo."
      }
     },
     {
@@ -1111,7 +1109,7 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Más victorias que derrotas. El dúo funciona.",
+      "duo": "Más victorias que derrotas. La yunta funciona.",
       "solo": "Más victorias que derrotas. Algo estás haciendo bien."
      }
     },
@@ -2156,7 +2154,7 @@
     {
      "letter": "B",
      "text": {
-      "both": "Hora pico: {peak_hour}. Del cole, la universidad o la {work}: directo a la cola."
+      "both": "Hora pico: {peak_hour}. Del cole, la universidad o la {work}: directo a buscar partida."
      }
     },
     {
@@ -2168,13 +2166,13 @@
     {
      "letter": "D",
      "text": {
-      "both": "Cena rápida y a la cola: hora pico a las {peak_hour}."
+      "both": "Cena rápida y a buscar partida: hora pico a las {peak_hour}."
      }
     },
     {
      "letter": "E",
      "text": {
-      "both": "Apenas termina el día, empieza la cola. Hora pico: {peak_hour}."
+      "both": "Apenas termina el día, empieza la búsqueda. Hora pico: {peak_hour}."
      }
     }
    ]
@@ -2370,7 +2368,7 @@
     {
      "letter": "B",
      "text": {
-      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together_word}. Pucha. Se reconciliaron en la cola. Como todo en Dota."
+      "duo": "{break_theirs_pl} de {F} ese mes. Contigo, {break_together_word}. Pucha. Se reconciliaron buscando partida. Como todo en Dota."
      }
     },
     {
@@ -2436,7 +2434,7 @@
     {
      "letter": "B",
      "text": {
-      "duo": "En {break_month} jugaste {break_mine_pl}, pero con {F} {break_together_just}. ¿Te cansaste? Se reconciliaron en la cola. Como todo en Dota."
+      "duo": "En {break_month} jugaste {break_mine_pl}, pero con {F} {break_together_just}. ¿Te cansaste? Se reconciliaron buscando partida. Como todo en Dota."
      }
     },
     {
@@ -2509,12 +2507,6 @@
      "letter": "B",
      "text": {
       "duo": "PERDIERON. JAJAJA"
-     }
-    },
-    {
-     "letter": "C",
-     "text": {
-      "duo": "GG. A LLORAR"
      }
     }
    ]
@@ -2796,7 +2788,7 @@
     {
      "letter": "B",
      "text": {
-      "solo": "Desde el {first_match_year} en la cola. Eso es lealtad o es condena."
+      "solo": "Desde el {first_match_year} buscando partida. Eso es lealtad o es condena."
      }
     },
     {
@@ -2886,7 +2878,7 @@
     {
      "letter": "D",
      "text": {
-      "duo": "{years_together} años aguantándose en la cola. Hay parejas que no duran tanto."
+      "duo": "{years_together} años aguantándose las partidas. Hay parejas que no duran tanto."
      }
     }
    ]
@@ -3003,7 +2995,7 @@
     {
      "letter": "B",
      "text": {
-      "duo": "Desde {since_year} compartiendo cola: {alltime_hours} horas. Y todavía se hablan, qué milagro."
+      "duo": "Desde {since_year} compartiendo partidas: {alltime_hours} horas. Y todavía se hablan, qué milagro."
      }
     },
     {
@@ -3108,7 +3100,7 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{stuck_name}: {stuck_years} años y sigue en {medal_name}. {other_name}: {other_years} años y {other_medal}. Alguien tiene que cargar el dúo."
+      "duo": "{stuck_name}: {stuck_years} años y sigue en {medal_name}. {other_name}: {other_years} años y {other_medal}. Alguien tiene que cargar la yunta."
      }
     },
     {
@@ -3170,22 +3162,22 @@
     {
      "letter": "A",
      "text": {
-      "duo": "La IA ya hace su {work}, pero todavía no logra que se compren BKB a tiempo.",
-      "solo": "La IA ya hace tu {work}, pero todavía no logra que te compres BKB a tiempo."
+      "duo": "En todo ese tiempo, la IA aprendió a hacer su {work}. Ustedes todavía no compran BKB a tiempo.",
+      "solo": "En todo ese tiempo, la IA aprendió a hacer tu {work}. Tú todavía no compras BKB a tiempo."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "La IA ya escribe código y aprueba exámenes. Pero ustedes siguen sin comprar BKB.",
-      "solo": "La IA ya escribe código y aprueba exámenes. Pero tú sigues sin comprar BKB."
+      "duo": "Horas suficientes para entrenar una IA. Ustedes no aprendieron a comprar BKB.",
+      "solo": "Horas suficientes para entrenar una IA. Tú no aprendiste a comprar BKB."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "Dicen que la IA va a reemplazar a todos. Primero que les enseñe a comprar BKB.",
-      "solo": "Dicen que la IA va a reemplazar a todos. Primero que te enseñe a comprar BKB."
+      "duo": "La IA aprende con horas de práctica. Ustedes llevan todas esas y siguen sin BKB.",
+      "solo": "La IA aprende con horas de práctica. Tú llevas todas esas y sigues sin BKB."
      }
     }
    ]
@@ -3382,7 +3374,7 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Por separado ganan al menos {wr_apart}%; juntos, {wr_together}%. Rankear en dúo es autosabotaje oficial."
+      "duo": "Por separado ganan al menos {wr_apart}%; juntos, {wr_together}%. Rankear juntos es autosabotaje oficial."
      }
     },
     {
@@ -3394,13 +3386,13 @@
     {
      "letter": "C",
      "text": {
-      "duo": "{wr_apart}% por separado, {wr_together}% juntos. Ni el dúo los salva de ustedes mismos."
+      "duo": "{wr_apart}% por separado, {wr_together}% juntos. Ni la yunta los salva de ustedes mismos."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "Cada vez que se juntan el winrate baja {wr_drop} puntos. Dos buenos jugadores, un mal dúo."
+      "duo": "Cada vez que se juntan el winrate baja {wr_drop} puntos. Dos buenos jugadores, una mala yunta."
      }
     }
    ]
@@ -3427,19 +3419,19 @@
     {
      "letter": "B",
      "text": {
-      "duo": "{revenge_streak} derrotas seguidas sin enfriar la cabeza: cada vez, de vuelta a la cola en menos de 15 minutos."
+      "duo": "{revenge_streak} derrotas seguidas sin enfriar la cabeza: cada vez, de vuelta a buscar partida en menos de 15 minutos."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "Tras cada derrota, a la cola en menos de 15 minutos. Así llegaron a {revenge_streak} seguidas. Muy zen todo."
+      "duo": "Tras cada derrota, a buscar partida en menos de 15 minutos. Así llegaron a {revenge_streak} seguidas. Muy zen todo."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "{revenge_streak} derrotas encadenadas y ni un respiro. La venganza se sirve en la siguiente cola... y también se pierde."
+      "duo": "{revenge_streak} derrotas encadenadas y ni un respiro. La venganza se sirve en la siguiente partida... y también se pierde."
      }
     }
    ]
@@ -3781,25 +3773,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "El {stack_pct}% de sus partidas fue en party de 3 o más. Ustedes no juegan dúo: organizan reuniones."
+      "duo": "Ustedes no juegan de a dos: organizan reuniones."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "{stack_pct}% de sus partidas con más gente en la party. El dúo es solo el núcleo del grupo de WhatsApp."
+      "duo": "Ustedes dos son solo el núcleo del grupo de WhatsApp."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "En el {stack_pct}% de sus partidas llevaron a alguien más. La party es una familia... numerosa."
+      "duo": "Siempre llevan a alguien más. La party es una familia... numerosa."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "{stack_pct}% en party de 3 o más. A este paso, la cola es su sala de estar."
+      "duo": "A este paso, la búsqueda es su sala de estar."
      }
     }
    ]
@@ -3820,25 +3812,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Solo el {stack_pct}% de sus partidas fue con más gente. Ustedes dos y nadie más: una relación cerrada."
+      "duo": "Casi siempre ustedes dos y nadie más: una relación cerrada."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "{pure_pct}% de sus partidas fueron solo ustedes dos. Ni un tercero: eso es exclusividad."
+      "duo": "Ni un tercero a la vista: eso es exclusividad."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "Dúo puro: el {pure_pct}% de las partidas, cero invitados. Más fieles que muchas parejas."
+      "duo": "Los dos solos, cero invitados. Más fieles que muchas parejas."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "{pure_pct}% a solas los dos. Los demás son extras en su película."
+      "duo": "Los demás son extras en su película."
      }
     }
    ]
@@ -3988,7 +3980,7 @@
     {
      "letter": "C",
      "text": {
-      "duo": "{kda_lo_who} con {kda_lo} de KDA y {kda_hi_who} con {kda_hi}. Alguien está cargando este dúo."
+      "duo": "{kda_lo_who} con {kda_lo} de KDA y {kda_hi_who} con {kda_hi}. Alguien está cargando esta yunta."
      }
     },
     {
@@ -4204,7 +4196,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Ya fue. Se pierde, se aprende y a la cola."
+      "both": "Ya fue. Se pierde, se aprende y a buscar otra."
      }
     }
    ]
@@ -4267,7 +4259,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Nos vemos en la cola, mi kingkong."
+      "both": "Nos vemos buscando partida, mi kingkong."
      }
     }
    ]
@@ -4497,25 +4489,6 @@
      "letter": "A",
      "text": {
       "both": "Repetir desde el inicio"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.TIPS.reroll",
-   "slide": "ui_undefined",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/action-tips.js",
-    "en": "public/action-tips.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Otro recap"
      }
     }
    ]
@@ -6307,6 +6280,63 @@
    ]
   },
   {
+   "id": "text.thanks.directThanks",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "¡Gracias por tu apoyo!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.directReady",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Tus {n} créditos de video HD están listos: abre cualquiera de tus recaps y toca «Descargar en HD»."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.thanks.myRecaps",
+   "slide": "ui_undefined",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "src/polar.ts",
+    "en": "src/polar.ts"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ir a mis recaps"
+     }
+    }
+   ]
+  },
+  {
    "id": "text.thanks.menu",
    "slide": "ui_undefined",
    "slideTypes": [],
@@ -6426,7 +6456,7 @@
     {
      "letter": "C",
      "text": {
-      "both": "{F} tiene otro dúo: {X}"
+      "both": "{F} tiene otro fijo: {X}"
      }
     },
     {
@@ -7731,7 +7761,7 @@
     {
      "letter": "D",
      "text": {
-      "both": "Tu tiempo en la cola"
+      "both": "Tu tiempo buscando partida"
      }
     },
     {
@@ -8953,7 +8983,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "La cola de la venganza"
+      "both": "La búsqueda de la venganza"
      }
     },
     {
@@ -9602,7 +9632,7 @@
    ]
   },
   {
-   "id": "text.t:tu dúo",
+   "id": "text.t:tu yunta",
    "slide": "ui_engine",
    "slideTypes": [],
    "field": "text",
@@ -9615,7 +9645,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "tu dúo"
+      "both": "tu yunta"
      }
     }
    ]
@@ -9792,7 +9822,7 @@
    ]
   },
   {
-   "id": "text.t:tu dúo",
+   "id": "text.t:tu yunta",
    "slide": "ui_engine",
    "slideTypes": [],
    "field": "text",
@@ -9805,7 +9835,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "tu dúo"
+      "both": "tu yunta"
      }
     }
    ]
@@ -10400,7 +10430,7 @@
    ]
   },
   {
-   "id": "text.units.satire_ai_bkb.0",
+   "id": "text.units.satire_ai_bkb.duo.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -10413,13 +10443,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "hora"
+      "both": "hora juntos este año"
      }
     }
    ]
   },
   {
-   "id": "text.units.satire_ai_bkb.1",
+   "id": "text.units.satire_ai_bkb.duo.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -10432,7 +10462,45 @@
     {
      "letter": "A",
      "text": {
-      "both": "horas"
+      "both": "horas juntos este año"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.solo.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "hora jugada este año"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.solo.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/es-PE/index.js",
+    "en": "public/jokes/es-PE/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "horas jugadas este año"
      }
     }
    ]
@@ -11059,7 +11127,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "de sus partidas en party de 3 o más"
+      "both": "de sus partidas, con más gente en la party"
      }
     }
    ]
@@ -11078,7 +11146,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "de sus partidas en party de 3 o más"
+      "both": "de sus partidas, con más gente en la party"
      }
     }
    ]
@@ -11990,7 +12058,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Hasta el {date} puedes entrar a descargar tus polaroids y, si donaste, tus videos HD."
+      "both": "Ya no se pueden crear recaps. Hasta el {date} los links compartidos siguen abiertos y puedes entrar a descargar tus polaroids y, si donaste, tus videos HD."
      }
     }
    ]
@@ -12581,44 +12649,6 @@
      "letter": "A",
      "text": {
       "both": "Actualizar recap"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.viewer.reroll",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/v1-reel.js",
-    "en": "public/v1-reel.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Otro recap"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.viewer.rerollFailed",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/v1-reel.js",
-    "en": "public/v1-reel.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "No pudimos armar otro recap: este es el anterior."
      }
     }
    ]
@@ -14746,7 +14776,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "En cola..."
+      "both": "Buscando partida..."
      }
     }
    ]
@@ -16461,7 +16491,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Como donador, puedes poner un negocio local pequeño en las paredes de polaroids. Se muestra al azar, como una polaroid cuyo único texto es el link de Google Maps."
+      "both": "Como donador, puedes poner un negocio local pequeño en las paredes de polaroids. Se muestra al azar, como una polaroid de amigos: tu imagen, una frase corta y el nombre del negocio."
      }
     }
    ]
@@ -16556,7 +16586,216 @@
     {
      "letter": "A",
      "text": {
-      "both": "El único texto que se muestra es el link de Google Maps."
+      "both": "La polaroid muestra tu imagen, una frase corta y el nombre del negocio, que abre el link."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.caption",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Frase corta (a mano en la polaroid)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.captionPh",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ej.: Café de barrio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.label",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Nombre del negocio (abre el link)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.labelPh",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Ej.: Café Luna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.preview",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Así se verá"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.tag",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Negocio local"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.textHint",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Sin links, teléfonos ni emojis."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errCaption",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "La frase debe tener de 1 a 15 caracteres, sin links, teléfonos ni emojis."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errLabel",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El nombre debe tener de 1 a 24 caracteres, sin links, teléfonos ni emojis."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errText",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Escribe la frase y el nombre del negocio."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.notice",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "El sitio estará abierto hasta el 31 de enero: hasta esa fecha se pueden ver los recaps y descargar las polaroids. Después se borra todo."
      }
     }
    ]
@@ -17506,7 +17745,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Ese día también dejan de funcionar los links compartidos de recaps (/r/…, imágenes y videos públicos)."
+      "both": "Después de esa fecha ya no se pueden crear ni actualizar recaps, pero los recaps ya creados y sus links compartidos (/r/…, imágenes y videos públicos) siguen abiertos hasta el {serve}."
      }
     }
    ]
@@ -17734,7 +17973,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Cómo funciona: quien donó esa cantidad ve en el menú «Apoya un negocio local», sube la imagen (una polaroid), el link de Google Maps y elige la región. Para la región rusa también se acepta el link de una página de VK. Solo se puede tener un negocio a la vez."
+      "both": "Cómo funciona: quien donó esa cantidad ve en el menú «Apoya un negocio local», sube la imagen, una frase corta (hasta 15 caracteres, sin links, teléfonos ni emojis), el nombre del negocio (hasta 24), el link de Google Maps y elige la región. Para la región rusa también se acepta el link de una página de VK. Solo se puede tener un negocio a la vez."
      }
     }
    ]
@@ -17791,7 +18030,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Los negocios aprobados aparecen al azar y repartidos de forma justa, como una polaroid pequeña cuyo único texto es el link (Google Maps; VK en la región rusa). No damos métricas."
+      "both": "Los negocios aprobados aparecen al azar y repartidos de forma justa, como una polaroid pequeña igual a la de un amigo: tu imagen, la frase corta y el nombre del negocio, que abre el link (Google Maps; VK en la región rusa), marcada como «Negocio local». No damos métricas."
      }
     }
    ]
@@ -17848,7 +18087,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Tu recap: el recap calculado (nombres, avatares, ids de cuenta de Steam y estadísticas de partidas) se guarda como JSON en Cloudflare KV para que funcione el link. Quien tenga el link lo ve, hasta el {create}."
+      "both": "Tu recap: el recap calculado (nombres, avatares, ids de cuenta de Steam y estadísticas de partidas) se guarda como JSON en Cloudflare KV para que funcione el link. Quien tenga el link lo ve, hasta el {serve}."
      }
     }
    ]
@@ -18038,7 +18277,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Negocios locales: la imagen, el link de Google Maps, la región, la fecha de aprobación, un contador agregado de impresiones y el id de Steam de quien lo envió, que guardamos en privado para aprobar el pedido y nunca mostramos. No rastreamos a quien lo ve."
+      "both": "Negocios locales: la imagen, la frase, el nombre del negocio, el link de Google Maps, la región, la fecha de aprobación, un contador agregado de impresiones y el id de Steam de quien lo envió, que guardamos en privado para aprobar el pedido y nunca mostramos. No rastreamos a quien lo ve."
      }
     }
    ]

@@ -1,7 +1,7 @@
 {
  "lang": "en",
  "exportedFrom": "app/public/jokes",
- "slots": 772,
+ "slots": 782,
  "protected": {
   "placeholders": {
    "org": "mejora.me",
@@ -136,7 +136,6 @@
   "peak_tilt_hour": "3 a.m.",
   "pension": "your 401(k)",
   "people_pl": "14 people",
-  "pure_pct": "12",
   "ranked_pct": "93",
   "ranked_share_pct": "64",
   "revenge_streak": "12",
@@ -145,7 +144,6 @@
   "shared_count_pl": "85 times",
   "since_year": "12",
   "solo_pct": "12",
-  "stack_pct": "12",
   "stuck_name": "Ale",
   "stuck_years": "9",
   "sum_years": "12",
@@ -3827,25 +3825,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "{stack_pct}% of your games were in a party of 3 or more. You two don't duo: you throw gatherings."
+      "duo": "You two don't duo: you throw gatherings."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "{stack_pct}% of your games with more people in the party. The duo is just the core of the group chat."
+      "duo": "The duo is just the core of the group chat."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "In {stack_pct}% of your games you brought someone else. The party is a family... a big one."
+      "duo": "You always bring someone else. The party is a family... a big one."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "{stack_pct}% in parties of 3 or more. At this rate the queue is your living room."
+      "duo": "At this rate the queue is your living room."
      }
     }
    ]
@@ -3866,25 +3864,25 @@
     {
      "letter": "A",
      "text": {
-      "duo": "Only {stack_pct}% of your games had more people. You two and nobody else: a closed relationship."
+      "duo": "Almost always you two and nobody else: a closed relationship."
      }
     },
     {
      "letter": "B",
      "text": {
-      "duo": "{pure_pct}% of your games were just the two of you. Not a third wheel in sight: that's exclusivity."
+      "duo": "Not a third wheel in sight: that's exclusivity."
      }
     },
     {
      "letter": "C",
      "text": {
-      "duo": "Pure duo: {pure_pct}% of the games, zero guests. More faithful than most couples."
+      "duo": "Pure duo, zero guests. More faithful than most couples."
      }
     },
     {
      "letter": "D",
      "text": {
-      "duo": "{pure_pct}% just the two of you. Everyone else is an extra in your movie."
+      "duo": "Everyone else is an extra in your movie."
      }
     }
    ]
@@ -4543,25 +4541,6 @@
      "letter": "A",
      "text": {
       "both": "Restart from the beginning"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.TIPS.reroll",
-   "slide": "ui_undefined",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/action-tips.js",
-    "en": "public/action-tips.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Another take"
      }
     }
    ]
@@ -9186,7 +9165,7 @@
    ]
   },
   {
-   "id": "text.t:tu dúo",
+   "id": "text.t:tu yunta",
    "slide": "ui_engine",
    "slideTypes": [],
    "field": "text",
@@ -9376,7 +9355,7 @@
    ]
   },
   {
-   "id": "text.t:tu dúo",
+   "id": "text.t:tu yunta",
    "slide": "ui_engine",
    "slideTypes": [],
    "field": "text",
@@ -9965,7 +9944,7 @@
    ]
   },
   {
-   "id": "text.units.satire_ai_bkb.0",
+   "id": "text.units.satire_ai_bkb.duo.0",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -9978,13 +9957,13 @@
     {
      "letter": "A",
      "text": {
-      "both": "hour"
+      "both": "hour together this year"
      }
     }
    ]
   },
   {
-   "id": "text.units.satire_ai_bkb.1",
+   "id": "text.units.satire_ai_bkb.duo.1",
    "slide": "ui_units",
    "slideTypes": [],
    "field": "text",
@@ -9997,7 +9976,45 @@
     {
      "letter": "A",
      "text": {
-      "both": "hours"
+      "both": "hours together this year"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.solo.0",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/en/index.js",
+    "en": "public/jokes/en/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "hour played this year"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.units.satire_ai_bkb.solo.1",
+   "slide": "ui_units",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/jokes/en/index.js",
+    "en": "public/jokes/en/index.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "hours played this year"
      }
     }
    ]
@@ -10624,7 +10641,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "of your games in parties of 3 or more"
+      "both": "of your games had more people in the party"
      }
     }
    ]
@@ -10643,7 +10660,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "of your games in parties of 3 or more"
+      "both": "of your games had more people in the party"
      }
     }
    ]
@@ -11555,7 +11572,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Until {date} you can sign in to download your polaroids and, if you donated, your HD videos."
+      "both": "Recaps can no longer be created. Until {date} shared links stay open and you can sign in to download your polaroids and, if you donated, your HD videos."
      }
     }
    ]
@@ -12110,44 +12127,6 @@
      "letter": "A",
      "text": {
       "both": "Update recap"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.viewer.reroll",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/v1-reel.js",
-    "en": "public/v1-reel.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Another take"
-     }
-    }
-   ]
-  },
-  {
-   "id": "text.viewer.rerollFailed",
-   "slide": "ui_interface",
-   "slideTypes": [],
-   "field": "text",
-   "mode": "both",
-   "condition": {
-    "es": "public/v1-reel.js",
-    "en": "public/v1-reel.js"
-   },
-   "variants": [
-    {
-     "letter": "A",
-     "text": {
-      "both": "Couldn't draw another take: this is the previous one."
      }
     }
    ]
@@ -15971,7 +15950,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "As a donor you can put one small local business on the polaroid walls. It shows up at random, as a polaroid whose only text is the Google Maps link."
+      "both": "As a donor you can put one small local business on the polaroid walls. It shows up at random, like a friend's polaroid: your image, a short phrase and the business name."
      }
     }
    ]
@@ -16066,7 +16045,216 @@
     {
      "letter": "A",
      "text": {
-      "both": "The only text shown is the Google Maps link."
+      "both": "The polaroid shows your image, a short phrase and the business name, which opens the link."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.caption",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Short phrase (handwritten on the polaroid)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.captionPh",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "E.g.: Corner coffee"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.label",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Business name (opens the link)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.labelPh",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "E.g.: Café Luna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.preview",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "How it will look"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.tag",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Local business"
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.textHint",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "No links, phone numbers or emoji."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errCaption",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "The phrase must have 1 to 15 characters, with no links, phone numbers or emoji."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errLabel",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "The name must have 1 to 24 characters, with no links, phone numbers or emoji."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.errText",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "Write the phrase and the business name."
+     }
+    }
+   ]
+  },
+  {
+   "id": "text.business.notice",
+   "slide": "ui_donations",
+   "slideTypes": [],
+   "field": "text",
+   "mode": "both",
+   "condition": {
+    "es": "public/business-form.js",
+    "en": "public/business-form.js"
+   },
+   "variants": [
+    {
+     "letter": "A",
+     "text": {
+      "both": "The site stays open until January 31: until then recaps can be viewed and polaroids downloaded. After that, everything is deleted."
      }
     }
    ]
@@ -16807,7 +16995,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Shared recap links (/r/…, public images and videos) stop working that day too."
+      "both": "After that date recaps can no longer be created or refreshed, but recaps already made and their shared links (/r/…, public images and videos) stay open until {serve}, and \"Another take\" keeps working."
      }
     }
    ]
@@ -17035,7 +17223,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "How it works: someone who donated that much sees \"Support a local business\" in the menu, uploads the image (a polaroid), the Google Maps link and picks the region. For the Russian region a VK page link is also accepted. Only one business at a time."
+      "both": "How it works: someone who donated that much sees \"Support a local business\" in the menu, uploads the image, a short phrase (up to 15 characters, no links, phone numbers or emoji), the business name (up to 24), the Google Maps link and picks the region. For the Russian region a VK page link is also accepted. Only one business at a time."
      }
     }
    ]
@@ -17092,7 +17280,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Approved businesses appear at random, fairly distributed, as a small polaroid whose only text is the link (Google Maps; VK in the Russian region). We provide no metrics."
+      "both": "Approved businesses appear at random, fairly distributed, as a small polaroid like a friend's: your image, the short phrase and the business name, which opens the link (Google Maps; VK in the Russian region), marked \"Local business\". We provide no metrics."
      }
     }
    ]
@@ -17149,7 +17337,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Your recap: the computed recap (names, avatars, Steam account ids and match statistics) is stored as JSON in Cloudflare KV so the link works. Anyone with the link can see it, until {create}."
+      "both": "Your recap: the computed recap (names, avatars, Steam account ids and match statistics) is stored as JSON in Cloudflare KV so the link works. Anyone with the link can see it, until {serve}."
      }
     }
    ]
@@ -17339,7 +17527,7 @@
     {
      "letter": "A",
      "text": {
-      "both": "Local businesses: the image, the Google Maps link, the region, the approval date, an aggregate impression counter and the Steam id of the submitter, kept privately to approve the request and never shown. We don't track who sees it."
+      "both": "Local businesses: the image, the phrase, the business name, the Google Maps link, the region, the approval date, an aggregate impression counter and the Steam id of the submitter, kept privately to approve the request and never shown. We don't track who sees it."
      }
     }
    ]
