@@ -31,15 +31,16 @@ const write = (name, obj) => writeFileSync(new URL(name, out), JSON.stringify(ob
 
 // 1) Site UI strings: the `es` block of UI and FAQ in app/public/app.js (browser code: evaluated as data).
 const appJs = readFileSync(join(src, "app/public/app.js"), "utf8");
+// the ru UI strings call pluralRu() (app/public/engine/text.js): load it so those rows export too
+const { pluralRu } = await import(pathToFileURL(join(src, "app/public/engine/text.js")).href);
 const grab = (re) => {
   const m = appJs.match(re);
   if (!m) throw new Error(`block not found: ${re}`);
-  return new Function(`return (${m[1]})`)();
+  return new Function("pluralRu", `return (${m[1]})`)(pluralRu);
 };
 const ui = grab(/const UI = (\{[\s\S]*?\n\})\[lang\];/);
 const faq = grab(/const FAQ = (\{[\s\S]*?\n\});/);
-// ru is left out on purpose: its UI strings call pluralRu(), which this script does not load.
-const uiLang = { "es-PE": "es", en: "en", "es-MX": "es-MX", "es-AR": "es-AR", "es-CO": "es-CO", "es-CL": "es-CL", "es-CAR": "es-CAR", "pt-BR": "pt", "pt-BR-CE": "pt-CE", "en-PH": "en-PH", "en-US-TX": "en-TX", "ru-SIB": "ru-SIB" }[lang];
+const uiLang = { "es-PE": "es", en: "en", "es-MX": "es-MX", "es-AR": "es-AR", "es-CO": "es-CO", "es-CL": "es-CL", "es-CAR": "es-CAR", "pt-BR": "pt", "pt-BR-CE": "pt-CE", "en-PH": "en-PH", "en-US-TX": "en-TX", ru: "ru", "ru-SIB": "ru-SIB" }[lang];
 const uiFlat = {};
 if (uiLang) {
 for (const [k, v] of Object.entries(ui[uiLang])) uiFlat[`ui.${k}`] = typeof v === "function" ? v("{m}") : v;
