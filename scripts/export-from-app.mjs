@@ -162,7 +162,8 @@ for (const lang of langs) {
     variants: [{ letter: "A", text: { both: phrase } }],
   }));
   for (const s of outro) for (const m of s.matchAll(/\{(\w+)\}/g)) used.add(m[1]);
-  const ui = lang === "es-PE" ? "es" : lang;
+  const UI_CODE = { "es-PE": "es", "pt-BR": "pt" };
+  const ui = UI_CODE[lang] ?? lang;
   for (const x of strings.reviewable(everything, ui)) {
     slots.push({
       id: `text.${x.id}`, slide: sectionOf(x.group), slideTypes: [], field: "text", mode: "both",

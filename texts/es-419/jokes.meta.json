@@ -1,0 +1,1331 @@
+{
+  "joke.intro.intro_duo": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "wholesome",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.intro.intro_solo": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "wholesome",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.private.private": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "neutral",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.zero.zero": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.zero_outro.zero_outro": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "wholesome",
+    "funny": 1,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.games.games_share": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "neutral",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.games.games_heroes_many": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 2,
+    "conditions": {
+      "unique_heroes": {
+        "$gt": 60
+      }
+    }
+  },
+  "joke.games.games_heroes_few": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.time.time_lotr": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 2,
+    "conditions": {
+      "lotr": {
+        "$gte": 1
+      }
+    }
+  },
+  "joke.time.time_minutes": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 2,
+    "conditions": {
+      "lotr": {
+        "$gte": 0
+      }
+    }
+  },
+  "joke.time.time_days": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.infidelity.cheated_title": {
+    "slot": "title",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 2,
+    "conditions": {
+      "friend_cheated": 1
+    }
+  },
+  "joke.infidelity.loyal_title": {
+    "slot": "title",
+    "modes": [
+      "duo"
+    ],
+    "tone": "wholesome",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {
+      "friend_cheated": 0
+    }
+  },
+  "joke.infidelity.cheated": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 2,
+    "conditions": {
+      "friend_cheated": 1
+    }
+  },
+  "joke.infidelity.loyal_none": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "wholesome",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {
+      "friend_cheated": 0,
+      "friend_people": {
+        "$lte": 0
+      }
+    }
+  },
+  "joke.infidelity.loyal_one": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "wholesome",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {
+      "friend_cheated": 0,
+      "friend_people": 1
+    }
+  },
+  "joke.infidelity.loyal": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "wholesome",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {
+      "friend_cheated": 0,
+      "friend_people": {
+        "$gte": 2
+      }
+    }
+  },
+  "joke.youtoo.youtoo_title": {
+    "slot": "title",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.youtoo.youtoo": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.words.stamp.words_stamp_shared": {
+    "slot": "stamp",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 2,
+    "conditions": {
+      "has_shared_word": 1
+    }
+  },
+  "joke.words.stamp.words_stamp": {
+    "slot": "stamp",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.words.words_me": {
+    "slot": "title",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 3,
+    "conditions": {
+      "toxic_who": "me"
+    }
+  },
+  "joke.words.words_friend": {
+    "slot": "title",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 3,
+    "conditions": {
+      "toxic_who": "friend"
+    }
+  },
+  "joke.words.words_shared": {
+    "slot": "title",
+    "modes": [
+      "duo"
+    ],
+    "tone": "neutral",
+    "funny": 2,
+    "priority": 3,
+    "conditions": {
+      "has_shared_word": 1
+    }
+  },
+  "joke.wl.wl_60": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "brag",
+    "funny": 3,
+    "priority": 6,
+    "conditions": {
+      "winrate": {
+        "$gte": 60
+      }
+    }
+  },
+  "joke.wl.wl_54": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "brag",
+    "funny": 2,
+    "priority": 5,
+    "conditions": {
+      "winrate": {
+        "$gte": 54
+      }
+    }
+  },
+  "joke.wl.wl_50": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 4,
+    "conditions": {
+      "winrate": {
+        "$gte": 50
+      }
+    }
+  },
+  "joke.wl.wl_47": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 3,
+    "conditions": {
+      "winrate": {
+        "$gte": 47
+      }
+    }
+  },
+  "joke.wl.wl_40": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 2,
+    "conditions": {
+      "winrate": {
+        "$gte": 40
+      }
+    }
+  },
+  "joke.wl.wl_0": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.modes.modes_turbo": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 12,
+    "conditions": {
+      "turbo_pct": {
+        "$gte": 70
+      }
+    }
+  },
+  "joke.modes.modes_ranked": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 11,
+    "conditions": {
+      "ranked_pct": {
+        "$gte": 90
+      },
+      "top_mode": "ranked"
+    }
+  },
+  "joke.modes.modes_ranked_hard": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 3,
+    "conditions": {
+      "top_mode": "ranked",
+      "ranked_share": {
+        "$gte": 0.8
+      }
+    }
+  },
+  "joke.modes.modes_ranked_soft": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 2,
+    "conditions": {
+      "top_mode": "ranked"
+    }
+  },
+  "joke.modes.modes_most_turbo": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 2,
+    "conditions": {
+      "top_mode": "turbo"
+    }
+  },
+  "joke.modes.modes_most_lp": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 2,
+    "conditions": {
+      "top_mode": "lowPriority"
+    }
+  },
+  "joke.modes.modes_most_normal": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {
+      "top_mode": "unranked"
+    }
+  },
+  "joke.lowprio.lowprio_multi": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 2,
+    "conditions": {
+      "lp_stints": {
+        "$gt": 1
+      }
+    }
+  },
+  "joke.lowprio.lowprio_one": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.mmr.mmr_down": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 11,
+    "conditions": {
+      "mmr_delta": {
+        "$lt": 0
+      }
+    }
+  },
+  "joke.mmr.mmr_up": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "brag",
+    "funny": 2,
+    "priority": 10,
+    "conditions": {
+      "mmr_delta": {
+        "$gte": 0
+      }
+    }
+  },
+  "joke.streaks.streak_tilt": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 2,
+    "conditions": {
+      "loss_streak": {
+        "$gte": 5
+      }
+    }
+  },
+  "joke.streaks.streak_calm": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.streaks.streak_solo": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "neutral",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.streaks.late.late_night_tilt": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 12,
+    "conditions": {
+      "late_night_loss_streak": {
+        "$gte": 3
+      }
+    }
+  },
+  "joke.combo.combo_works": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "brag",
+    "funny": 2,
+    "priority": 2,
+    "conditions": {
+      "combo_share": {
+        "$gte": 0.5
+      }
+    }
+  },
+  "joke.combo.combo_fails": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 2,
+    "conditions": {
+      "combo_share": {
+        "$lt": 0.5
+      }
+    }
+  },
+  "joke.goto.goto": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "neutral",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.heroes.heroes_solo": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "neutral",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.deaths.deaths_duo": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.schedule.schedule_night": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 14,
+    "conditions": {
+      "schedule_part": "night"
+    }
+  },
+  "joke.schedule.schedule_evening": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 13,
+    "conditions": {
+      "schedule_part": "evening"
+    }
+  },
+  "joke.schedule.schedule_morning": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 12,
+    "conditions": {
+      "schedule_part": "morning"
+    }
+  },
+  "joke.schedule.schedule_afternoon": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 11,
+    "conditions": {
+      "schedule_part": "afternoon"
+    }
+  },
+  "joke.schedule.schedule_late_count": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 15,
+    "conditions": {
+      "late_share": {
+        "$gte": 0.25
+      }
+    }
+  },
+  "joke.break.break_friend_never": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "break_blame": "friend",
+      "break_back": 0
+    }
+  },
+  "joke.break.break_friend_back": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "break_blame": "friend",
+      "break_back": 1
+    }
+  },
+  "joke.break.break_me_never": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "break_blame": "me",
+      "break_back": 0
+    }
+  },
+  "joke.break.break_me_back": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "break_blame": "me",
+      "break_back": 1
+    }
+  },
+  "joke.longestLost.longestLost": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 2,
+    "conditions": {}
+  },
+  "joke.longestLost.stamp.longestLost_stamp": {
+    "slot": "stamp",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.faced.faced_brag": {
+    "slot": "title",
+    "modes": [
+      "duo"
+    ],
+    "tone": "brag",
+    "funny": 1,
+    "priority": 1,
+    "conditions": {
+      "faced_diff": {
+        "$gte": 1
+      }
+    }
+  },
+  "joke.rank.rank_climbed": {
+    "slot": "title",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 2,
+    "conditions": {
+      "climb_diff": {
+        "$gt": 0
+      }
+    }
+  },
+  "joke.rank.rank_same": {
+    "slot": "title",
+    "modes": [
+      "duo"
+    ],
+    "tone": "neutral",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.rank.solo.rank_up": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "brag",
+    "funny": 2,
+    "priority": 2,
+    "conditions": {
+      "solo_climb": {
+        "$gt": 0
+      }
+    }
+  },
+  "joke.rank.solo.rank_down": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 2,
+    "conditions": {
+      "solo_climb": {
+        "$lt": 0
+      }
+    }
+  },
+  "joke.rank.solo.rank_stable": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "neutral",
+    "funny": 2,
+    "priority": 1,
+    "conditions": {}
+  },
+  "joke.account_age.account_age_A": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 12,
+    "conditions": {
+      "years_playing": {
+        "$gte": 10
+      }
+    }
+  },
+  "joke.account_age.account_age_B": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 12,
+    "conditions": {
+      "first_match_year": {
+        "$lte": 2014
+      }
+    }
+  },
+  "joke.account_age.couple_years_long": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "wholesome",
+    "funny": 2,
+    "priority": 12,
+    "conditions": {
+      "years_together": {
+        "$gte": 8
+      }
+    }
+  },
+  "joke.account_age.couple_years": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "wholesome",
+    "funny": 2,
+    "priority": 11,
+    "conditions": {
+      "years_together": {
+        "$gte": 1
+      }
+    }
+  },
+  "joke.lifetime_hours.lifetime_hours": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 11,
+    "conditions": {
+      "lifetime_hours": {
+        "$gte": 2000
+      }
+    }
+  },
+  "joke.lifetime_hours.lifetime_together_big": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 12,
+    "conditions": {
+      "alltime_hours": {
+        "$gte": 2000
+      }
+    }
+  },
+  "joke.lifetime_hours.lifetime_together": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 2,
+    "priority": 11,
+    "conditions": {
+      "alltime_hours": {
+        "$gte": 150
+      }
+    }
+  },
+  "joke.stuck_veteran.stuck_veteran": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 11,
+    "conditions": {
+      "stuck_veteran": 1
+    }
+  },
+  "joke.stuck_veteran.stuck_veteran_both": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 12,
+    "conditions": {
+      "stuck_pair": 1,
+      "stuck_both": 1
+    }
+  },
+  "joke.stuck_veteran.stuck_veteran_one": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 11,
+    "conditions": {
+      "stuck_pair": 1,
+      "stuck_both": 0
+    }
+  },
+  "joke.satire_gta.satire_gta": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "satire",
+    "funny": 3,
+    "priority": 14,
+    "conditions": {
+      "hours": {
+        "$gte": 100
+      },
+      "year": 2026
+    }
+  },
+  "joke.satire_ai_bkb.satire_ai_bkb": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "satire",
+    "funny": 1,
+    "priority": 11,
+    "conditions": {}
+  },
+  "joke.satire_climate.flights.satire_climate_flights": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "satire",
+    "funny": 2,
+    "priority": 13,
+    "conditions": {
+      "hours": {
+        "$gte": 150
+      },
+      "flights": {
+        "$gte": 1
+      }
+    }
+  },
+  "joke.satire_climate.flights.satire_climate_flights_solo": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "satire",
+    "funny": 2,
+    "priority": 13,
+    "conditions": {
+      "hours": {
+        "$gte": 300
+      },
+      "flights": {
+        "$gte": 1
+      }
+    }
+  },
+  "joke.satire_climate.satire_climate_glacier": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "satire",
+    "funny": 2,
+    "priority": 12,
+    "conditions": {
+      "hours": {
+        "$gte": 150
+      }
+    }
+  },
+  "joke.satire_climate.satire_climate_glacier_solo": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "satire",
+    "funny": 2,
+    "priority": 12,
+    "conditions": {
+      "hours": {
+        "$gte": 300
+      }
+    }
+  },
+  "joke.satire_therapy.satire_therapy": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "satire",
+    "funny": 2,
+    "priority": 12,
+    "conditions": {
+      "winrate": {
+        "$lt": 50
+      },
+      "hours": {
+        "$gte": 80
+      }
+    }
+  },
+  "joke.miracleWins.miracle_wins": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "miracle_wins": {
+        "$gte": 5
+      }
+    }
+  },
+  "joke.anchorEffect.anchor_effect": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "anchor_drop": {
+        "$gte": 5
+      }
+    }
+  },
+  "joke.revengeQueue.revenge_queue": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "revenge_streak": {
+        "$gte": 4
+      }
+    }
+  },
+  "joke.killsInLoss.kills_in_loss": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "kil_kills": {
+        "$gte": 27
+      }
+    }
+  },
+  "joke.creepBusiness.creep_business": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "creep_gpm": {
+        "$gte": 1000
+      }
+    }
+  },
+  "joke.worstFeed.worst_feed": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "feed_deaths": {
+        "$gte": 23
+      }
+    }
+  },
+  "joke.cursedPick.cursed_pick": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "cursed_wr": {
+        "$lt": 35
+      }
+    }
+  },
+  "joke.neverThere.never_there": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "never_apm": {
+        "$lt": 120
+      }
+    }
+  },
+  "joke.busiestDay.busiest_day": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "busiest_games": {
+        "$gte": 5
+      }
+    }
+  },
+  "joke.abandons.abandons": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "leave_games": {
+        "$gte": 3
+      }
+    }
+  },
+  "joke.fastestLoss.fastest_loss": {
+    "slot": "sub",
+    "modes": [
+      "duo",
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "fast_min": {
+        "$lt": 20
+      }
+    }
+  },
+  "joke.partyStack.party_stack": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 2,
+    "conditions": {
+      "stack_pct": {
+        "$gte": 25
+      }
+    }
+  },
+  "joke.partyStack.party_pure": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "stack_pct": {
+        "$lte": 6
+      }
+    }
+  },
+  "joke.soloQueue.solo_queue_high": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 2,
+    "conditions": {
+      "solo_pct": {
+        "$gte": 65
+      }
+    }
+  },
+  "joke.soloQueue.solo_queue_low": {
+    "slot": "sub",
+    "modes": [
+      "solo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "solo_pct": {
+        "$lte": 30
+      }
+    }
+  },
+  "joke.heroDuel.hero_duel": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "hero_ratio": {
+        "$gte": 1.3
+      }
+    }
+  },
+  "joke.kdaDuel.kda_duel": {
+    "slot": "sub",
+    "modes": [
+      "duo"
+    ],
+    "tone": "roast",
+    "funny": 3,
+    "priority": 1,
+    "conditions": {
+      "kda_gap": {
+        "$gte": 0.4
+      }
+    }
+  }
+}
