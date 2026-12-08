@@ -1,7 +1,7 @@
 # Dota Recap: texts, translations and feedback
 
-> **What:** public repo of the texts, translations and feedback of Dota Recap, with a static text-review app per language ([`docs/review/`](docs/review/)).
-> **Next:** get one native reviewer each for `en` and `ru` to read their culture guide and send a first PR (landing leads are the easiest start).
+> **What:** public repo of the texts, translations and feedback of Dota Recap in 14 regional languages, with a static text-review app per language ([`docs/review/`](docs/review/)).
+> **Next:** get one native reviewer per regional language (Bolivia, the Caribbean and Siberia first) to read its culture guide and send a first PR; landing leads are the easiest start.
 
 This repo is written **for AI agents (translators and maintainers) first**, and for human contributors second. It is in English on purpose. Read this file, then [`AGENTS.md`](AGENTS.md), then the culture guide of the language you touch (`texts/<lang>/README.md`).
 
@@ -11,7 +11,16 @@ Dota Recap is a yearly Dota 2 recap reel: it turns your year of Dota 2 with a fr
 
 Site: <https://dota.recap.here>
 
-**It is an experiment built with AI.** Only the Spanish (Peru, `es-PE`) texts were reviewed by a human: the developer is Peruvian and lacks the context to approve another region's jokes. The `en` and `ru` texts are **AI-localized and need native eyes**. That is what this repo is for.
+**It is an experiment built with AI.** Only the Spanish (Peru, `es-PE`) texts were reviewed by a human: the developer is Peruvian and lacks the context to approve another region's jokes. Every other language was **AI-written from research and needs native eyes**. That is what this repo is for.
+
+**The 14 languages** (one folder each in [`texts/`](texts/), each with its culture guide):
+
+| Language | Packs |
+|---|---|
+| Spanish | `es-PE` Peru (default, human-reviewed), `es-MX` Mexico, `es-AR` Argentina, `es-CO` Colombia, `es-CL` Chile, `es-BO` Bolivia, `es-CAR` Caribbean |
+| English | `en` global, `en-PH` Philippines, `en-US-TX` Texas |
+| Portuguese | `pt-BR` Brazil, `pt-BR-CE` Ceará |
+| Russian | `ru` Russia, `ru-SIB` Siberia |
 
 ## The season
 
@@ -88,10 +97,10 @@ If you do not use Git, you can still send feedback through **[Issues -> New issu
 
 ## Landing leads: your free space
 
-The **landing** (the first page) shows the title and, under it, a **lead**: a short line that cycles through a list. Every language has its own list.
+The **landing** (the first page) plays a short demo: a solo reel and two duo reels of well-known regional players (public data only), and **each demo reel ends on a lead card**: a short line drawn in the reel's own style. Every language has its own list of leads.
 
-- **The FIRST lead of each language must stay serious and plain.** It is also the page's meta description and the default link preview, so it must **not reveal the reel's content** (no deaths, tilt, cheating...). Example (es-PE): *"Tu Dota 2026, partida por partida."*; en: *"Your 2026 in Dota, match by match."*
-- **EVERY OTHER LEAD IS FREE.** Put whatever local, absurd, deadpan observation fits your region: weather complaints, something you did not do last night, a game you have not played yet, "news nobody cares about", a local reference only your region gets. They are random, dumb and local on purpose: the landing glitches through them in a fresh order on each visit. Real examples from es-PE:
+- **The FIRST lead of each language must stay serious and plain.** It is never drawn in the demo: it is the page's meta description and the default link preview, so it must **not reveal the reel's content** (no deaths, tilt, cheating...). Example (es-PE): *"Tu Dota 2026, partida por partida."*; en: *"Your 2026 in Dota, match by match."*
+- **EVERY OTHER LEAD IS FREE.** Put whatever local, absurd, deadpan observation fits your region: weather complaints, something you did not do last night, a game you have not played yet, "news nobody cares about", a local reference only your region gets. They are random, dumb and local on purpose: the landing deals them from a shuffled deck (every lead shows once before any repeats, and a returning visitor continues the deck), so every lead gets the same airtime. Real examples from es-PE:
   - `Qué caloooooor.`
   - `Anoche no cené.`
   - `Todavía no he jugado GTA VI.`
@@ -120,7 +129,7 @@ The issue forms can be opened with prefilled fields through the query string. Th
 
 | Form | Base URL | Parameters |
 |---|---|---|
-| Translation | `https://github.com/mejorame/dota-recap-i18n/issues/new?template=traduccion.yml` | `language` (one of: `es-PE`, `es-CL`, `es-AR`, `es-MX`, `es-419`, `en`, `pt-BR`, `ru`, `zh-CN`, `other`), `text_id`, `current_text` |
+| Translation | `https://github.com/mejorame/dota-recap-i18n/issues/new?template=traduccion.yml` | `language` (one of: `es-PE`, `es-MX`, `es-AR`, `es-CO`, `es-CL`, `es-BO`, `es-CAR`, `en`, `en-PH`, `en-US-TX`, `pt-BR`, `pt-BR-CE`, `ru`, `ru-SIB`, `other`), `text_id`, `current_text` |
 | Music | `...issues/new?template=musica.yml` | `song` (song id), `second` (second of the reel), `pool` (country/pool, for example `PE`) |
 | Joke | `...issues/new?template=chiste.yml` | `language`, `trigger` |
 | Bug | `...issues/new?template=bug.yml` | `device`, `what` (do not put the recap link in the prefill: it is public) |

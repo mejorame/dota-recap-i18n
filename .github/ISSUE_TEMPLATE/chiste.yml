@@ -14,14 +14,19 @@ body:
       label: Idioma / Language
       options:
         - es-PE
-        - es-CL
-        - es-AR
         - es-MX
-        - es-419
+        - es-AR
+        - es-CO
+        - es-CL
+        - es-BO
+        - es-CAR
         - en
+        - en-PH
+        - en-US-TX
         - pt-BR
+        - pt-BR-CE
         - ru
-        - zh-CN
+        - ru-SIB
         - other
     validations:
       required: true

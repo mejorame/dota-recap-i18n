@@ -79,7 +79,7 @@
   "joke.break.break_me_never.sub": "Jugaste {break_mine_pl} ese mes y con {F}, {break_together_just}. ¿Quién dejó a quién?",
   "joke.break.break_me_back.sub": "Jugaste {break_mine_pl} ese mes y con {F}, {break_together_just}. ¿Quién dejó a quién? Pero volvieron.",
   "joke.longestLost.longestLost.sub": "{longest_date}. Más de una hora para perderla. El Ancient enemigo manda.",
-  "joke.longestLost.stamp.longestLost_stamp.stamp": "DERROTA",
+  "joke.longestLost.stamp.longestLost_stamp.stamp": "PERDIERON",
   "joke.faced.faced_brag.title": "{brag_who} manda en la casa",
   "joke.rank.rank_climbed.title": "{climb_who} subió más. Alguien tiene que ir primero.",
   "joke.rank.rank_same.title": "Mismo camino: suben o caen juntos.",

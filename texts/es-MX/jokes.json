@@ -79,7 +79,7 @@
   "joke.break.break_me_never.sub": "Jugaste {break_mine_pl} ese mes y con {F}, {break_together_just}. ¿Quién dejó a quién? Y ya no volvió a ser igual.",
   "joke.break.break_me_back.sub": "Jugaste {break_mine_pl} ese mes y con {F}, {break_together_just}. ¿Quién dejó a quién? Pero regresaron. El amor en tiempos de Dota.",
   "joke.longestLost.longestLost.sub": "{longest_date}. Más de una hora de partida para perderla. Rehenes del Ancient, de plano.",
-  "joke.longestLost.stamp.longestLost_stamp.stamp": "DERROTA",
+  "joke.longestLost.stamp.longestLost_stamp.stamp": "PERDIERON",
   "joke.faced.faced_brag.title": "{brag_who} manda aquí en casa",
   "joke.rank.rank_climbed.title": "{climb_who} subió más. Alguien tiene que ir adelante.",
   "joke.rank.rank_same.title": "El mismo camino: suben o se hunden juntos.",

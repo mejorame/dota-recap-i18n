@@ -99,6 +99,7 @@
   "slide.fastestLoss.receipt": "{fast_date} · {fast_min} мин",
   "slide.partyStack.kicker": "Пати",
   "slide.soloQueue.kicker": "Соло или пати",
+  "slide.true_story.kicker": "История слишком похожая на правду",
   "tokens.work": "работа",
   "tokens.pension": "ипотека",
   "tokens.license": "права",
