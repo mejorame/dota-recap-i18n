@@ -100,6 +100,8 @@
   "slide.partyStack.kicker": "Пати",
   "slide.soloQueue.kicker": "Соло или пати",
   "slide.true_story.kicker": "История слишком похожая на правду",
+  "slide.true_story.titleSolo": "Помнишь {date}?",
+  "slide.true_story.titleDuo": "Помните {date}?",
   "tokens.work": "работа",
   "tokens.pension": "ипотека",
   "tokens.license": "права",

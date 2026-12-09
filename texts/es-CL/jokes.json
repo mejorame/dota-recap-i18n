@@ -110,7 +110,7 @@
   "joke.anchorEffect.anchor_effect.sub": "Separados {wr_apart}%, juntos {wr_together}%: háganse un favor.",
   "joke.revengeQueue.revenge_queue.sub": "Perdieron {revenge_streak} y volvieron al toque.",
   "joke.killsInLoss.kills_in_loss.sub": "{kil_kills_pl} con {kil_hero} y derrota. Un 1v9.",
-  "joke.creepBusiness.creep_business.sub": "{creep_gpm} GPM y {creep_assists_pl}: granja pura, la raja.",
+  "joke.creepBusiness.creep_business.sub": "{creep_gpm} GPM y {creep_assists_pl}: farm puro, la raja.",
   "joke.worstFeed.worst_feed.sub": "{feed_deaths_pl} con {feed_hero}: récord.",
   "joke.cursedPick.cursed_pick.sub": "{cursed_wr}% con {cursed_hero} y lo sigues eligiendo.",
   "joke.neverThere.never_there.sub": "{never_apm} APM: estabas en otra.",

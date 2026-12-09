@@ -110,7 +110,7 @@
   "joke.anchorEffect.anchor_effect.sub": "Separados ganan al menos {wr_apart}%; juntos, {wr_together}%. Rankear juntos es autosabotaje, güey.",
   "joke.revengeQueue.revenge_queue.sub": "Perdieron {revenge_streak} seguidas y a los 15 minutos ya buscaban otra. \"La última y nos vamos\".",
   "joke.killsInLoss.kills_in_loss.sub": "{kil_kills_pl} con {kil_hero} y perdiste igual. Un 1v9 que nadie te va a reconocer, güey.",
-  "joke.creepBusiness.creep_business.sub": "{creep_gpm} GPM y apenas {creep_assists_pl} con {creep_hero}. Jugaste a la granja mientras tu equipo moría, güey.",
+  "joke.creepBusiness.creep_business.sub": "{creep_gpm} GPM y apenas {creep_assists_pl} con {creep_hero}. Jugaste al farm mientras tu equipo moría, güey.",
   "joke.worstFeed.worst_feed.sub": "{feed_deaths_pl} con {feed_hero} en una sola partida. En la fuente ya hay silla con tu nombre, güey.",
   "joke.cursedPick.cursed_pick.sub": "{cursed_wr}% de victorias con {cursed_hero} en {cursed_games_pl} y ahí sigues pickeándolo. Estocolmo puro, güey.",
   "joke.neverThere.never_there.sub": "{never_apm} APM con {never_hero}. ¿Jugabas Dota o veías TikTok mientras te mataban, güey?",

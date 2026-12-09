@@ -100,6 +100,8 @@
   "slide.partyStack.kicker": "The party",
   "slide.soloQueue.kicker": "Solo or party",
   "slide.true_story.kicker": "A story a little too real",
+  "slide.true_story.titleSolo": "Remember {date}?",
+  "slide.true_story.titleDuo": "Y'all remember {date}?",
   "tokens.work": "work",
   "tokens.pension": "your 401(k)",
   "tokens.license": "a driver's license",

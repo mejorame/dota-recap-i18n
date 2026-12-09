@@ -7,7 +7,7 @@ This repo is written **for AI agents (translators and maintainers) first**, and 
 
 ## What is Dota Recap?
 
-Dota Recap is a yearly Dota 2 recap reel: it turns your year of Dota 2 with a friend (a **duo**: you + one friend) or alone (a **solo** recap) into a short shareable reel: hours together, streaks, late nights, who cheated on whom in the queue, with jokes and music. It is fan-made and **not affiliated with Valve**. Dota 2 is a trademark of Valve Corporation. Data comes from public sources: OpenDota and the Steam Web API.
+Dota Recap is a yearly Dota 2 recap reel: it turns your year of Dota 2 with a friend (a **duo**: you + one friend) or alone (a **solo** recap) into a short shareable reel: hours together, streaks, late nights, who cheated on whom in the queue, with jokes and music. It is fan-made and **not affiliated with Valve**. Dota 2 is a trademark of Valve Corporation. Data comes from public sources: OpenDota and the Steam Web API. There is **no Steam login**: a player pastes their Dota ID (or a Dotabuff / OpenDota link) and that is all; donors get a donor code instead of an account.
 
 Site: <https://dota.recap.here>
 
